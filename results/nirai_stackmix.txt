@@ -1,0 +1,29 @@
+
+=== STACK on kleb_r6: triage D=5 (all pairs) keeps 13992 of 16774 reads ===
+signals 16757 of 16774
+  bank 0/16757 28s
+  bank 4000/16757 459s
+  bank 8000/16757 1086s
+  bank 12000/16757 1887s
+  bank 16000/16757 2977s
+  read 0/60 3109s partners (10, 7)
+  read 5/60 3237s partners (17, 11)
+  read 10/60 3338s partners (9, 8)
+  read 15/60 3450s partners (32, 22)
+  read 20/60 3552s partners (31, 17)
+  read 25/60 3654s partners (12, 7)
+  read 30/60 3784s partners (5, 0)
+  read 35/60 3892s partners (7, 6)
+  read 40/60 4008s partners (15, 7)
+  read 45/60 4109s partners (16, 10)
+  read 50/60 4217s partners (24, 19)
+  read 55/60 4297s partners (15, 11)
+60 backbone pathogen reads (0.51 Mb); partners per read: mean 11.1, of which other species 59%
+single                             identity of aligned part 79.21%, aligned share of called bases 105.6%, reads mapped 58, mean partners used per window 0.00
+all partners                       identity of aligned part 84.91%, aligned share of called bases 103.3%, reads mapped 59, mean partners used per window 2.57
+same-species partners              identity of aligned part 84.04%, aligned share of called bases 103.7%, reads mapped 59, mean partners used per window 1.86
+other-species partners             identity of aligned part 82.45%, aligned share of called bases 103.5%, reads mapped 58, mean partners used per window 1.99
+triage-kept partners (D=5)         identity of aligned part 84.46%, aligned share of called bases 103.5%, reads mapped 59, mean partners used per window 2.48
+triage-skipped partners (D=5)      identity of aligned part 82.18%, aligned share of called bases 104.7%, reads mapped 59, mean partners used per window 1.38
+hac (public calls)                 identity of aligned part 96.72%, aligned share of called bases 99.9%, reads mapped 60
+STACKMIX_DONE kleb_r6

@@ -1,0 +1,33 @@
+
+=== STACK on kleb_r20: triage D=5 (all pairs) keeps 18359 of 23966 reads ===
+signals 23892 of 23966
+  bank 0/23892 8s
+  bank 4000/23892 272s
+  bank 8000/23892 885s
+  bank 12000/23892 1835s
+  bank 16000/23892 3107s
+  bank 20000/23892 4764s
+  read 0/60 6494s partners (17, 5)
+  read 5/60 6662s partners (20, 3)
+  read 10/60 6812s partners (15, 0)
+  read 15/60 6962s partners (12, 2)
+  read 20/60 7197s partners (7, 2)
+  read 25/60 7333s partners (17, 5)
+  read 30/60 7530s partners (10, 2)
+  read 35/60 7653s partners (25, 4)
+  read 40/60 7785s partners (13, 0)
+  read 45/60 7965s partners (21, 3)
+  read 50/60 8111s partners (21, 6)
+  read 55/60 8230s partners (16, 1)
+seconds per read: partner search 1.61; m=0 2.67; m=2 3.28; m=4 3.68; m=8 4.63; m=16 5.05; m=32 5.12; m=all 5.09
+bases per read 8472
+60 backbone pathogen reads (0.51 Mb); partners per read: mean 17.4, of which other species 22%
+m=0                                identity of aligned part 79.09%, aligned share of called bases 102.1%, reads mapped 57, mean partners used per window 0.00
+m=2                                identity of aligned part 83.12%, aligned share of called bases 101.0%, reads mapped 58, mean partners used per window 1.54
+m=4                                identity of aligned part 84.68%, aligned share of called bases 101.1%, reads mapped 58, mean partners used per window 2.51
+m=8                                identity of aligned part 85.82%, aligned share of called bases 100.7%, reads mapped 58, mean partners used per window 2.70
+m=16                               identity of aligned part 86.21%, aligned share of called bases 100.6%, reads mapped 58, mean partners used per window 2.76
+m=32                               identity of aligned part 86.26%, aligned share of called bases 100.5%, reads mapped 58, mean partners used per window 2.76
+m=all                              identity of aligned part 86.26%, aligned share of called bases 100.5%, reads mapped 58, mean partners used per window 2.76
+hac (public calls)                 identity of aligned part 96.90%, aligned share of called bases 97.7%, reads mapped 60
+STACKMIX_DONE kleb_r20

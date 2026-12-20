@@ -1,0 +1,8 @@
+
+=== Stack with partners from the triage overlap pass, kleb_r6, 60 reads ===
+triage-pass pairs S>=0.5       identity 84.78%, reads mapped 59, partners per read 12.6, per window 2.56
+triage-pass pairs S>=1.0       identity 84.53%, reads mapped 59, partners per read 7.7, per window 2.35
+only weak pairs 0.5<=S<1.0     identity 81.33%, reads mapped 59, partners per read 4.8, per window 1.33
+hac (public calls)             identity 96.72%, reads mapped 60
+(earlier, separate search at S>=0.5: single 79.21, all partners 84.91, hac 96.72)
+REUSEACCDONE
