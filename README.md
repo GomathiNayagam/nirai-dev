@@ -25,6 +25,10 @@ All numbers are from `results/`. Variant calling uses minimap2 + bcftools (a gen
 - RDH275 (Melbourne; 1.79 Mb genome, stream about 34x deep): the original triage rule was about equal to first-come, not better (`triage_length_fix_rdh275.txt`). Cause: 66% of its reads are under 2 kb and Rawsamble sees only 5% (under 1 kb) to 57% (2-4 kb) of their true depth, so the rule keeps reads it does not need (`triage_underperformance_check_rdh275_vs_kpc2.txt`). It is not a kit effect: at equal read length RDH275 and KPC2 behave alike.
 - Length-corrected depth estimate (recall by read length frozen from KPC2; `triage_length_fix_rdh275_and_kpc2.txt`): at D=10 it keeps 9 to 15 points fewer bases and beats first-come at the same bases by 1.5 to 5.8 points of genome at >=10x (RDH275, KPC2). At D=3 it hurts (KPC2 -9 points). Use D of about 10 or more with it.
 
+## Merge and one-command run (22 Dec 2026)
+
+The package here is now the same code as the release repo (github.com/GomathiNayagam/nirai, 0.6.0). `nirai run POD5 -o out --dorado PATH --model fast` does gate, triage, Dorado on the kept reads and merge; `nirai merge` does the last step alone. Merge = overlapping reads vote on each other's base calls, with partners found by the seeder. It replaces Stack as the way to use overlaps (Stack 85.9%, fast + merge 95-96%, hac + merge 99.3-99.5% on 40 deep KPC2 reads; 91.6 -> 95.0% vs hac 97.6% on a shallow 10,000-read strep mix). Results: `results/nirai_merge_calls_and_small_nets.txt`, `results/nirai_merge_e2e_strep10k.txt`. Not measured yet: variant calling, energy.
+
 ## Install and use
 
 ```

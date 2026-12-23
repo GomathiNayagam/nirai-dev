@@ -1,0 +1,31 @@
+Fast + merge, whole path, 10,000 strep reads (500 M samples, 38.3 Mb; 8,428 S. dysgalactiae + 1,572 S. pyogenes, ~90% ANI), 2026-12-22, 4 threads on 2 physical cores, index benchmark running on other threads. Partners = earlier reads kept by triage D=5 unless the row says otherwise.
+FAST+moves 829.74 s, cpu 2902.99 s, peak RSS 3032144 kB
+SEEDER 380.2 s (of which reading signal 0.9), peak RSS 2.17 GB, reads kept 9460/10000
+MERGE max 3, kept partners, causal: reading calls 0.9 s, merging 11.7 s, 10000 reads 38.3 Mb, mean partners per base 1.09, peak RSS 0.42 GB
+MERGE max 8, kept partners, causal: reading calls 0.9 s, merging 12.1 s, 10000 reads 38.3 Mb, mean partners per base 1.29, peak RSS 0.42 GB
+MERGE max 8, all partners, causal: reading calls 0.9 s, merging 12.8 s, 10000 reads 38.3 Mb, mean partners per base 1.36, peak RSS 0.42 GB
+MERGE max 8, kept partners, both: reading calls 0.9 s, merging 20.3 s, 10000 reads 38.3 Mb, mean partners per base 2.17, peak RSS 0.42 GB
+E2EEND
+300-read set, same reads in every row (our own hac calls):
+  fast            dys 91.58% (n=271)  pyo 92.04% (n=28)  all 91.62%
+  m3_kept_causal  dys 93.97% (n=271)  pyo 92.82% (n=28)  all 93.86%
+  m8_kept_causal  dys 94.16% (n=271)  pyo 92.87% (n=28)  all 94.04%
+  m8_all_causal   dys 94.23% (n=271)  pyo 92.87% (n=28)  all 94.10%
+  m8_kept_both    dys 95.15% (n=271)  pyo 93.13% (n=28)  all 94.96%
+  hac             dys 97.53%  pyo 97.83%  all 97.56%
+all 10,000 reads, common to all arms:
+  fast            dys 91.37% (n=8194)  pyo 91.81% (n=1514)  
+  m3_kept_causal  dys 93.13% (n=8194)  pyo 92.19% (n=1514)  | 0-0.5 partners: 6132 reads 89.7->89.8 | 0.5-1.5 partners: 1661 reads 92.0->93.7 | 1.5-3 partners: 1915 reads 92.7->95.7 | 3-99 partners: 0 reads 0.0->0.0 
+  m8_kept_causal  dys 93.25% (n=8194)  pyo 92.20% (n=1514)  | 0-0.5 partners: 6130 reads 89.7->89.8 | 0.5-1.5 partners: 1644 reads 92.0->93.7 | 1.5-3 partners: 1258 reads 92.6->95.6 | 3-99 partners: 676 reads 92.7->96.6 
+  m8_all_causal   dys 93.29% (n=8194)  pyo 92.20% (n=1514)  | 0-0.5 partners: 6109 reads 89.7->89.8 | 0.5-1.5 partners: 1622 reads 92.0->93.6 | 1.5-3 partners: 1207 reads 92.5->95.6 | 3-99 partners: 770 reads 92.8->96.7 
+  m8_kept_both    dys 94.25% (n=8194)  pyo 92.52% (n=1514)  | 0-0.5 partners: 4946 reads 87.3->87.4 | 0.5-1.5 partners: 1280 reads 91.2->93.0 | 1.5-3 partners: 1777 reads 92.3->95.5 | 3-99 partners: 1705 reads 92.9->96.7 
+species mixing (partners = all pairs triage uses, S >= 1.0, earlier kept reads):
+  dys: 15372 partners, 1.2% from the other species; reads with >=1 wrong-species partner 156: 92.77 -> 95.33%; reads with only right partners 3597: 91.66 -> 94.03%
+     of the reads with a wrong-species partner, 0.0% got worse by more than 0.5 points; worst -0.5
+  pyo: 464 partners, 33.0% from the other species; reads with >=1 wrong-species partner 87: 92.52 -> 93.36%; reads with only right partners 164: 92.04 -> 93.04%
+     of the reads with a wrong-species partner, 5.7% got worse by more than 0.5 points; worst -0.9
+  fast: dys reads that match the OTHER species better: 16 of 8194
+  fast: pyo reads that match the OTHER species better: 1 of 1514
+  m8_kept_causal: dys reads that match the OTHER species better: 18 of 8194
+  m8_kept_causal: pyo reads that match the OTHER species better: 2 of 1514
+Total fast 830 + seeder 380 + merge 12 = 1,222 s; hac ESTIMATE 500 M samples / 0.059 M/s = 8,470 s. Pre-set rule 'within 2 points of hac on both organisms': NOT met on this shallow stream (94.0 vs 97.6).

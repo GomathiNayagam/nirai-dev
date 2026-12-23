@@ -90,8 +90,7 @@ class CalibratedGate:
       rolling : after warm-up the threshold is recomputed every `update` reads from the last `window` scores (follows slow drift within a run).
     anchor='median' (opt-in, default 'quantile'): the cutoff is the rolling MEDIAN of recent scores (logit scale) minus a fixed offset, where offset = median - (1 - keep) quantile of the
     first `offset_warmup` scores (re-learned until that many scores are in, then frozen). The cutoff then follows a shift of the bulk of good reads but not a growing tail of fail reads,
-    so it keeps catching fails when quality really degrades (the quantile rule would skip a fixed ~(1 - keep) of reads whatever the fail rate). On five runs (melb2 whole run, E. coli, RDH275,
-    two KPC2) it caught 5 to 9 points more low-quality reads than 'quantile' at the same or higher good-read retention (results/nirai_gate_threshold_rules_median_anchor.txt).
+    so it keeps catching fails when quality really degrades (the quantile rule would skip a fixed ~(1 - keep) of reads whatever the fail rate). On five runs (a Vibrio run, E. coli, two Klebsiella flow cells and a clinical isolate) it caught 5 to 9 points more low-quality reads than 'quantile' at the same or higher good-read retention.
     No labels and no basecalls are used. Reads too short to score (score NaN) are always 'basecall'."""
     def __init__(self, keep=0.98, warmup=300, window=1000, update=100, rolling=True, anchor="quantile", offset_warmup=3000):
         if anchor not in ("quantile", "median"): raise ValueError("anchor must be 'quantile' or 'median'")
