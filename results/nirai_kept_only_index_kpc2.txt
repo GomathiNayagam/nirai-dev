@@ -1,0 +1,25 @@
+Kept-only index, CLOSED loop (decisions feed the index, as in the release --index-chosen-only), KPC2 31,422 reads, 2026-12-23. Supersedes the open-loop 57.5% kept figure of nirai_deep_frontend_cost.txt.
+
+all D=5: index 24.8 ms/read (last 1000 reads 26.6), stored windows 7.01 M, peak RSS 4.0 GB; kept 68.1% of reads, 50.9% of samples; true overlaps with earlier KEPT reads found 52.7% (precision 98.5%); loop 937 s
+kept D=5: index 12.9 ms/read (last 1000 reads 7.3), stored windows 3.75 M, peak RSS 2.7 GB; kept 66.2% of reads, 53.7% of samples; true overlaps with earlier KEPT reads found 58.4% (precision 98.2%); loop 523 s
+all D=10: index 23.7 ms/read (last 1000 reads 25.4), stored windows 7.01 M, peak RSS 3.9 GB; kept 80.4% of reads, 70.0% of samples; true overlaps with earlier KEPT reads found 54.0% (precision 98.7%); loop 889 s
+kept D=10: index 16.5 ms/read (last 1000 reads 9.4), stored windows 5.01 M, peak RSS 2.9 GB; kept 79.1% of reads, 71.6% of samples; true overlaps with earlier KEPT reads found 57.1% (precision 98.6%); loop 654 s
+31422 reads, 21891 with a chromosome alignment; truth = same-strand reference overlap >= 500 bases with a read of an earlier block
+all5         reported 233485, true 98.7%; found of all true overlaps 54.7% (query <1 kb/1-2/2-5/5+: 0.8/8.2/40.0/64.6); same decision as all5 100.0%
+kept5        reported 163762, true 98.2%; found of all true overlaps 38.1% (query <1 kb/1-2/2-5/5+: 1.0/8.7/34.5/43.5); same decision as all5 95.0%
+all           270.7 Mb   44.6x  >=10x 100.0%  SNP F1  99.97  indel F1  92.41
+all5          135.8 Mb   21.0x  >=10x 100.0%  SNP F1  99.97  indel F1  89.44
+kept5         143.5 Mb   22.4x  >=10x 100.0%  SNP F1  99.98  indel F1  89.85
+random1       135.8 Mb   22.3x  >=10x  99.6%  SNP F1  99.97  indel F1  88.34
+random2       135.8 Mb   22.3x  >=10x  99.0%  SNP F1  99.97  indel F1  86.34
+random3       135.8 Mb   22.4x  >=10x  99.6%  SNP F1  99.97  indel F1  88.40
+31422 reads, 21891 with a chromosome alignment; truth = same-strand reference overlap >= 500 bases with a read of an earlier block
+all10        reported 233485, true 98.7%; found of all true overlaps 54.7% (query <1 kb/1-2/2-5/5+: 0.8/8.2/40.0/64.6); same decision as all10 100.0%
+kept10       reported 203684, true 98.6%; found of all true overlaps 47.6% (query <1 kb/1-2/2-5/5+: 0.9/8.9/39.1/55.3); same decision as all10 96.8%
+all           270.7 Mb   44.6x  >=10x 100.0%  SNP F1  99.97  indel F1  92.41
+all10         188.1 Mb   30.2x  >=10x 100.0%  SNP F1  99.97  indel F1  92.79
+kept10        192.4 Mb   30.9x  >=10x 100.0%  SNP F1  99.97  indel F1  92.45
+random1       188.2 Mb   31.0x  >=10x 100.0%  SNP F1  99.97  indel F1  90.68
+random2       188.1 Mb   30.9x  >=10x 100.0%  SNP F1  99.97  indel F1  89.72
+random3       188.1 Mb   31.0x  >=10x 100.0%  SNP F1  99.97  indel F1  92.41
+EXIT 0
