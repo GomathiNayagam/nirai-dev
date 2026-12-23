@@ -1,0 +1,65 @@
+Assembly of hac reads, KPC2 pooled stream, 2026-12-23. Shipped 0.6.1 seeder decisions; random and first-come use the same bases as the triage set. One Flye run per set.
+Read: no clear gain or harm for the main genome. Foreign contigs = under 50% aligned to KPC2; almost all match S. aureus (sylph vs GTDB r232: S. aureus DSM 20231, ANI 99.95 from reads; minimap2 to an S. aureus assembly we hold).
+Reads kept at D=5: KPC2-matching 55% of reads / 47% of bases; reads matching neither KPC2 nor the 8-species panel 97% / 99%.
+
+=== Flye --nano-hq ===
+D=5 replay same decision as the shipped run: 100.00%
+all             270.7 Mb reads | chromosome closed yes plasmids closed 3/3 longest 5.40 Mb | contigs   5, matching genome   5 | covered 100.00% | errors: letters     6 indels    22 =   0.49 per 100 kb |  142 s, 1.4 GB
+triage D5       135.8 Mb reads | chromosome closed yes plasmids closed 1/3 longest 5.40 Mb | contigs  18, matching genome   4 | covered 100.00% | errors: letters    37 indels    86 =   2.15 per 100 kb |   81 s, 1.4 GB
+random1 D5      135.8 Mb reads | chromosome closed yes plasmids closed 2/3 longest 5.40 Mb | contigs   5, matching genome   5 | covered 100.00% | errors: letters    10 indels    52 =   1.09 per 100 kb |   78 s, 1.1 GB
+random2 D5      135.8 Mb reads | chromosome closed yes plasmids closed 2/3 longest 5.40 Mb | contigs   4, matching genome   4 | covered 100.00% | errors: letters    54 indels    81 =   2.38 per 100 kb |   72 s, 1.0 GB
+random3 D5      135.8 Mb reads | chromosome closed yes plasmids closed 2/3 longest 5.40 Mb | contigs   4, matching genome   4 | covered  99.96% | errors: letters     8 indels    52 =   1.06 per 100 kb |   70 s, 1.1 GB
+first-come D5   135.8 Mb reads | chromosome closed yes plasmids closed 3/3 longest 5.40 Mb | contigs   4, matching genome   4 | covered 100.00% | errors: letters     9 indels    34 =   0.76 per 100 kb |   70 s, 1.1 GB
+triage D3       109.8 Mb reads | chromosome closed yes plasmids closed 3/3 longest 5.40 Mb | contigs  23, matching genome   4 | covered 100.00% | errors: letters     7 indels    47 =   0.95 per 100 kb |   57 s, 1.5 GB
+random1 D3      109.9 Mb reads | chromosome closed yes plasmids closed 3/3 longest 5.40 Mb | contigs   5, matching genome   4 | covered 100.00% | errors: letters    41 indels   101 =   2.51 per 100 kb |   63 s, 1.1 GB
+random2 D3      109.9 Mb reads | chromosome closed yes plasmids closed 2/3 longest 5.40 Mb | contigs   5, matching genome   5 | covered  99.97% | errors: letters    36 indels    84 =   2.12 per 100 kb |   70 s, 1.4 GB
+random3 D3      109.9 Mb reads | chromosome closed yes plasmids closed 2/3 longest 5.40 Mb | contigs   4, matching genome   4 | covered 100.00% | errors: letters    36 indels    73 =   1.92 per 100 kb |   62 s, 1.1 GB
+first-come D3   109.9 Mb reads | chromosome closed yes plasmids closed 3/3 longest 5.40 Mb | contigs   4, matching genome   4 | covered 100.00% | errors: letters    14 indels    72 =   1.52 per 100 kb |   59 s, 1.1 GB
+TRIASMEND
+EXIT 0
+
+=== Flye --meta --nano-hq ===
+D=5 replay same decision as the shipped run: 100.00%
+all             270.7 Mb reads | chromosome closed yes plasmids closed 3/3 longest 5.40 Mb | contigs  17, matching genome   6 | covered 100.00% | errors: letters   215 indels    26 =   4.25 per 100 kb |  147 s, 1.7 GB
+triage D5       135.8 Mb reads | chromosome closed yes plasmids closed 3/3 longest 5.40 Mb | contigs  25, matching genome   5 | covered  99.99% | errors: letters   217 indels    32 =   4.39 per 100 kb |   73 s, 1.3 GB
+random1 D5      135.8 Mb reads | chromosome closed yes plasmids closed 3/3 longest 5.40 Mb | contigs   8, matching genome   4 | covered 100.00% | errors: letters    10 indels    52 =   1.09 per 100 kb |   78 s, 1.1 GB
+random2 D5      135.8 Mb reads | chromosome closed yes plasmids closed 2/3 longest 5.40 Mb | contigs   6, matching genome   4 | covered 100.00% | errors: letters     9 indels    41 =   0.88 per 100 kb |   78 s, 1.2 GB
+random3 D5      135.8 Mb reads | chromosome closed yes plasmids closed 2/3 longest 5.40 Mb | contigs   8, matching genome   4 | covered 100.00% | errors: letters    51 indels    71 =   2.15 per 100 kb |   74 s, 1.2 GB
+triage D3       109.8 Mb reads | chromosome closed yes plasmids closed 3/3 longest 5.40 Mb | contigs  29, matching genome   5 | covered 100.00% | errors: letters   222 indels    55 =   4.89 per 100 kb |   62 s, 1.2 GB
+random1 D3      109.9 Mb reads | chromosome closed yes plasmids closed 3/3 longest 5.40 Mb | contigs   4, matching genome   4 | covered 100.00% | errors: letters    28 indels    94 =   2.15 per 100 kb |   62 s, 1.1 GB
+random2 D3      109.9 Mb reads | chromosome closed yes plasmids closed 3/3 longest 5.40 Mb | contigs   5, matching genome   4 | covered 100.00% | errors: letters    17 indels    72 =   1.57 per 100 kb |   60 s, 1.1 GB
+random3 D3      109.9 Mb reads | chromosome closed yes plasmids closed 3/3 longest 5.40 Mb | contigs   6, matching genome   4 | covered 100.00% | errors: letters    25 indels    65 =   1.59 per 100 kb |   64 s, 1.1 GB
+META all          foreign contigs  12, 0.57 Mb, longest 114 kb
+META triage_D5    foreign contigs  21, 1.13 Mb, longest 171 kb
+META random1_D5   foreign contigs   4, 0.10 Mb, longest 36 kb
+META random2_D5   foreign contigs   2, 0.10 Mb, longest 72 kb
+META random3_D5   foreign contigs   4, 0.13 Mb, longest 66 kb
+META triage_D3    foreign contigs  25, 0.90 Mb, longest 145 kb
+META random1_D3   foreign contigs   0, 0.00 Mb, longest 0 kb
+META random2_D3   foreign contigs   1, 0.02 Mb, longest 16 kb
+META random3_D3   foreign contigs   2, 0.09 Mb, longest 66 kb
+METAEND
+EXIT 0
+
+=== foreign contigs, both modes (meta_ = --meta) ===
+S. aureus genome ../mockmix/saur_asm/assembly.fasta
+all                    foreign   0 contigs
+triage_D5              foreign  14 contigs  0.77 Mb | S. aureus  14 contigs  0.77 Mb, identity 93.88% | other lengths []
+random1_D5             foreign   0 contigs
+random2_D5             foreign   0 contigs
+random3_D5             foreign   0 contigs
+first-come_D5          foreign   0 contigs
+triage_D3              foreign  19 contigs  1.12 Mb | S. aureus  19 contigs  1.12 Mb, identity 93.50% | other lengths []
+random1_D3             foreign   1 contigs  0.02 Mb | S. aureus   1 contigs  0.02 Mb, identity 96.02% | other lengths []
+random2_D3             foreign   0 contigs
+random3_D3             foreign   0 contigs
+first-come_D3          foreign   0 contigs
+meta_all               foreign  12 contigs  0.57 Mb | S. aureus  11 contigs  0.56 Mb, identity 94.29% | other lengths [9713]
+meta_triage_D5         foreign  21 contigs  1.13 Mb | S. aureus  19 contigs  1.11 Mb, identity 92.58% | other lengths [9713, 7509]
+meta_random1_D5        foreign   4 contigs  0.10 Mb | S. aureus   4 contigs  0.10 Mb, identity 85.58% | other lengths []
+meta_random2_D5        foreign   2 contigs  0.10 Mb | S. aureus   2 contigs  0.10 Mb, identity 99.17% | other lengths []
+meta_random3_D5        foreign   4 contigs  0.13 Mb | S. aureus   4 contigs  0.13 Mb, identity 96.16% | other lengths []
+meta_triage_D3         foreign  25 contigs  0.90 Mb | S. aureus  22 contigs  0.86 Mb, identity 96.97% | other lengths [25830, 9713, 7509]
+meta_random1_D3        foreign   0 contigs
+meta_random2_D3        foreign   1 contigs  0.02 Mb | S. aureus   1 contigs  0.02 Mb, identity 98.30% | other lengths []
+meta_random3_D3        foreign   2 contigs  0.09 Mb | S. aureus   2 contigs  0.09 Mb, identity 95.67% | other lengths []
