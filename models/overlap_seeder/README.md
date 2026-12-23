@@ -15,3 +15,7 @@ Research weights, not a packaged tool. Each file is a 333k-parameter 1D CNN (cla
 - `overlap_enc_cv{0..3}.pt`: v2 settings with quarter q of EVERY chromosome held out (cross-fitting for the triage payoff test).
 
 Status: research prototype. Results are in `results/nirai_overlap_seeder_*.txt`, `results/nirai_seeder_*.txt` and `results/nirai_triage_seeder_*.txt`.
+
+## Small encoder (`overlap_enc_small.pt`, 2026-12-23)
+
+Half-width copy of v4 (153,648 parameters instead of 333,472), trained to give the same vectors as v4 (`scripts/small_encoder_train.py`, 60,000 steps; network in `scripts/student.py`). The encoder is 2.1x faster and the whole seeder about 1.25x faster on CPU. It finds about 1 point fewer overlaps, with the same precision and nearly the same data saved, on KPC2, *S. dysgalactiae* and *K. variicola*. Experimental: v4 is still the default. Numbers: `results/nirai_small_encoder_long.txt`.
