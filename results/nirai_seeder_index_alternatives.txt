@@ -1,0 +1,10 @@
+Cheaper nearest-neighbour index for the seeder, 2026-12-22, 4 threads on 2 physical cores.
+A. KPC2 first 10,000 reads, search + add ms/read; agreement is with the CURRENT HNSW, not with true overlaps
+current HNSW (M16 efC100 ef128)      39.4   100%   of pairs   100%  same decisions
+HNSW 8-bit, efC40 ef64               13.8   94.2             97.4
+IVF 4096 lists, probe 48             24.3   96.9             98.5   (centroids from other reads of the run: 24.1, same accuracy)
+IVF 4096 lists, probe 96             45.2   98.7             98.7
+DiskANN in-memory, degree 32 L64     20.8   98.9             99.2
+DiskANN in-memory, degree 24 L32     14.3   93.3             97.0
+Every 2nd window or M=8 (1,800-read test): 23-36% of pairs lost, rejected.
+B. All 31,422 KPC2 reads (seeder_index_bench.py), IN PROGRESS: current 46.0 ms/read, 51.1% of samples kept; float HNSW efC40 ef64 20.1 ms/read, 49.3% kept. So lighter graph settings give much of the speed-up without 8-bit storage. 8-bit settings and scoring on true overlaps / variant calling pending.

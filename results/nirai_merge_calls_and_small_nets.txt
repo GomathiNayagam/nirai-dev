@@ -1,0 +1,21 @@
+Late merging of base calls (PoreOver-inspired) and speed ceilings of smaller networks (RUBICON-inspired). 2026-12-22, 40 KPC2 reads (targets40.pkl, 2.9 M samples), one run.
+Method: each read called once; per-base probabilities kept; partner calls aligned to the backbone call (banded, profile score) and combined per position. Partners and coarse positions from the seeder. No training, no raw-signal DTW. Rules fixed before the results. Star consensus, NOT PoreOver's exact joint CTC decoding.
+                              identity   sub   ins   del (per 100)   homopolymer >=4 correct
+Stack network, single read     80.09
+Stack network, merge 3 / 8     82.99 / 83.51
+current Stack (DTW + network)  85.85     6.43  2.32  5.40            31.6%
+Dorado fast                    91.78     3.73  1.59  2.90            60.3%
+Dorado fast + merge 3          95.33     1.59  0.76  2.32            68.0%
+Dorado fast + merge 8          96.17     1.32  0.48  2.03            70.2%
+control (wrong positions)      91.80     3.71  1.59  2.90            60.4%   (0.015 partners used)
+Dorado hac                     97.70     1.06  0.48  0.76            88.3%
+Merge time 4.2 s for the 40 reads, one run, index benchmark running on other cores.
+Smaller Stack networks (random weights, speed only, ms/window, 4 threads on 2 physical cores): whole net now 3.83 (encoder on 4 reads 1.35, GRU 1.93); int8 GRU+linear 3.60; GRU 64x2 0.96; separable conv x6 0.72; encoder 16/32/64 0.40.
+Smaller seeder encoders (random weights, speed only, ms per 109k-sample read, conv layers): v4 24.8; half width 8.5; stride 4 first 10.5; stride 4 first + half width 4.8.
+
+C version (merge_calls.c, cmerge.py), same 40 reads: identical output to Python on 40/40 reads at the wide band (+-400). Python was NOT the bottleneck (4.3 s vs 4.5 s); the wide-band alignment was. With exact 10-letter anchors + band 48: identity 95.32 (3 partners) / 96.15 (8), 0.63-0.65 s on 1 thread, 0.22-0.25 s on 4 threads for 2.93 M samples (background job running). Band 48 was picked on these reads; confirm on new reads.
+ESTIMATE for the 25.5 M sample set (4 threads on 2 physical cores): fast 32 s (measured) + merge ~2 s + partner search ~19 s (78 ms per 107k-sample read: embedding ~32 + search/add 46, KPC2 31k reads) = ~53 s vs hac 432 s (measured). Not an end-to-end run. The benchmarks labelled "4 cores" with taskset 0-3 used 4 threads on 2 physical cores.
+
+hac + merge, same 40 KPC2 reads (stack_merge_hac.py; calls for 285 of 288 reads; hac calls have no move table, base positions spread evenly and corrected by exact matches; same shortcut on fast gives 95.29 / 96.08, i.e. the shortcut is sound):
+Dorado hac alone 97.70 | + merge 3 partners 99.30 | + merge 8 partners 99.51
+Limits: 40 reads, one organism, 44x stream, partners not restricted to triage-kept reads, identity of the aligned part only, no variant calling yet.

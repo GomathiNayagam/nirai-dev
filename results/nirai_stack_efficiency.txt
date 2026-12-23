@@ -1,0 +1,22 @@
+Stack efficiency tests without retraining, 2026-12-22, 40 KPC2 reads (median 7 partners), 4 cores. Scripts: scripts/stack_eff.py, build_targets (livetest).
+TEST 2: DTW band (ERR0) and decimation (DEC); 3 partners, stride 900
+  ERR0 1200 DEC 3: identity 85.85% (40/40 mapped), 14.6 s (1.00x of default)
+  ERR0 800 DEC 3: identity 85.58% (40/40 mapped), 13.8 s (0.95x of default)
+  ERR0 500 DEC 3: identity 85.05% (40/40 mapped), 13.2 s (0.90x of default)
+  ERR0 300 DEC 3: identity 84.26% (40/40 mapped), 12.8 s (0.88x of default)
+  ERR0 150 DEC 3: identity 83.35% (40/40 mapped), 12.6 s (0.86x of default)
+  ERR0 1200 DEC 6: identity 84.75% (40/40 mapped), 12.7 s (0.87x of default)
+  ERR0 500 DEC 6: identity 84.02% (40/40 mapped), 12.5 s (0.86x of default)
+TEST 1: per-window choice between single-read call and stacked call (3 partners)
+  per window: DTW+prep 5 ms, single-read net 2 ms, stacked net 2 ms (3250 windows, 95% with a partner)
+  always single: identity 80.09%
+  always stack (partners where available): identity 85.85%
+  confidence=meanmax, stack the least-confident 20% of windows: identity 81.76%, windows stacked 19%, estimated time 44% of full stack (single pass for all + stack for those)
+  confidence=meanmax, stack the least-confident 40% of windows: identity 83.04%, windows stacked 38%, estimated time 63% of full stack (single pass for all + stack for those)
+  confidence=meanmax, stack the least-confident 60% of windows: identity 84.20%, windows stacked 57%, estimated time 82% of full stack (single pass for all + stack for those)
+  confidence=meanmax, stack the least-confident 80% of windows: identity 85.15%, windows stacked 76%, estimated time 101% of full stack (single pass for all + stack for those)
+  confidence=nonblank, stack the least-confident 20% of windows: identity 81.70%, windows stacked 18%, estimated time 44% of full stack (single pass for all + stack for those)
+  confidence=nonblank, stack the least-confident 40% of windows: identity 82.99%, windows stacked 37%, estimated time 62% of full stack (single pass for all + stack for those)
+  confidence=nonblank, stack the least-confident 60% of windows: identity 84.08%, windows stacked 56%, estimated time 82% of full stack (single pass for all + stack for those)
+  confidence=nonblank, stack the least-confident 80% of windows: identity 85.06%, windows stacked 76%, estimated time 101% of full stack (single pass for all + stack for those)
+Profile of ST.align (374 calls): 2.5 ms per call; C dtw_band 52%, np.interp 22%, astype+arange 13% (the last interpolation builds arange(len(partner)) and casts the whole partner read per window).
