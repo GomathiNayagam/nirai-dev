@@ -7,7 +7,7 @@ IVF 4096 lists, probe 96             45.2   98.7             98.7
 DiskANN in-memory, degree 32 L64     20.8   98.9             99.2
 DiskANN in-memory, degree 24 L32     14.3   93.3             97.0
 Every 2nd window or M=8 (1,800-read test): 23-36% of pairs lost, rejected.
-B. All 31,422 KPC2 reads (seeder_index_bench.py; scored on true overlaps by seeder_index_bench_eval.py). flat = float vectors, sq8 = 8-bit; light = efC40 ef64, cur/full = efC100 ef128. Variant calling part still running.
+B. All 31,422 KPC2 reads (seeder_index_bench.py; scored on true overlaps by seeder_index_bench_eval.py). flat = float vectors, sq8 = 8-bit; light = efC40 ef64, cur/full = efC100 ef128.
 cur          search 16.3 + add 29.7 = 46.0 ms/read (last 1000 reads 44.4); loop 1590 s; reads chosen 68.2%, samples kept 51.1%; peak RSS 5.5 GB; chunks 7007100
 flat_light   search 7.7 + add 12.4 = 20.1 ms/read (last 1000 reads 20.1); loop 761 s; reads chosen 69.9%, samples kept 49.3%; peak RSS 5.6 GB; chunks 7007100
 sq8_light    search 6.7 + add 11.8 = 18.5 ms/read (last 1000 reads 19.9); loop 718 s; reads chosen 69.9%, samples kept 49.1%; peak RSS 3.8 GB; chunks 7007100
@@ -18,3 +18,17 @@ flat_light   reported 217735, true 98.8%; found of all true overlaps 51.0% (quer
 sq8_light    reported 217541, true 98.7%; found of all true overlaps 50.9% (query <1 kb/1-2/2-5/5+: 0.5/5.3/33.3/61.2); same decision as cur 95.3%
 sq8_full     reported 233454, true 98.7%; found of all true overlaps 54.7% (query <1 kb/1-2/2-5/5+: 0.8/8.2/40.0/64.6); same decision as cur 98.6%
 Reading: 8-bit storage at the current settings loses no overlaps (54.7 vs 54.6%), uses 3.8 instead of 5.5 GB and is ~10% faster. The light settings are 2.3x faster but lose 3.6 points of overlap recall (6.5 points for 2-5 kb reads), beyond the 2-point limit.
+Variant calling on the chosen reads (hac calls, D=5, KPC2 truth; randomN = random reads with the same bases as cur):
+all           270.7 Mb   44.6x  >=10x 100.0%  SNP F1  99.97  indel F1  92.41
+cur           136.2 Mb   21.1x  >=10x 100.0%  SNP F1  99.98  indel F1  89.85
+flat_light    131.4 Mb   20.2x  >=10x 100.0%  SNP F1  99.97  indel F1  86.85
+sq8_light     131.0 Mb   20.2x  >=10x 100.0%  SNP F1  99.98  indel F1  88.00
+sq8_full      135.8 Mb   21.0x  >=10x 100.0%  SNP F1  99.97  indel F1  90.40
+random1       136.2 Mb   22.4x  >=10x  99.6%  SNP F1  99.97  indel F1  88.34
+random2       136.2 Mb   22.4x  >=10x  99.0%  SNP F1  99.97  indel F1  86.34
+random3       136.2 Mb   22.4x  >=10x  99.6%  SNP F1  99.97  indel F1  88.40
+
+C. Release default since 0.6.1: 8-bit, current graph settings, scale fixed to [-1, 1] (A and B fitted the scale on the first 400 reads). 12 threads, other jobs running, so times are not comparable:
+release      search 6.3 + add 34.2 = 40.5 ms/read (last 1000 reads 27.2); loop 1470 s; reads chosen 68.1%, samples kept 50.9%; peak RSS 3.9 GB; chunks 7007100
+release      reported 233485, true 98.7%; found of all true overlaps 54.7% (query <1 kb/1-2/2-5/5+: 0.8/8.2/40.0/64.6); same decision as cur 98.4%
+PASS (limits: recall within 2 points, precision within 1).
