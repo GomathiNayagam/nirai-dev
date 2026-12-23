@@ -1,0 +1,44 @@
+
+=== triangle check, human chr20 v4: edges with S >= 0.2: 10261; true region pairs 3938 ===
+-- edge threshold S>=0.2: candidate pairs 5086; share with >=1 common partner: true 46% false 83%; with >=1 consistent: true 37% false 73%
+   Tc=0: pairs 2032, precision 55.8%
+   Tc=1: pairs 777, precision 59.3%
+   Tc=2: pairs 351, precision 35.3%
+   Tc=3+: pairs 1926, precision 3.9%
+   Ti>=1 and Tc=0: pairs 503, precision 32.6%
+-- edge threshold S>=0.4: candidate pairs 5086; share with >=1 common partner: true 41% false 68%; with >=1 consistent: true 33% false 59%
+   Tc=0: pairs 2563, precision 46.7%
+   Tc=1: pairs 892, precision 49.1%
+   Tc=2: pairs 383, precision 28.7%
+   Tc=3+: pairs 1248, precision 3.8%
+   Ti>=1 and Tc=0: pairs 473, precision 31.1%
+precision>=70% E0.2     : S>=1.0 (no triangle) -> precision 72.2% recall 500-1k/1-2k/2-4k/4k+ 1/10/50/85 (reported 1691)
+precision>=70% E0.4     : S>=1.0 (no triangle) -> precision 72.2% recall 500-1k/1-2k/2-4k/4k+ 1/10/50/85 (reported 1691)
+precision>=70% E0.2+fan : S>=0.6+0.2*log2(1+fan_i) & Tc>=1 -> precision 73.0% recall 500-1k/1-2k/2-4k/4k+ 0/4/18/40 (reported 701)
+precision>=70% E0.4+fan : S>=0.6+0.2*log2(1+fan_i) & Tc>=1 -> precision 73.1% recall 500-1k/1-2k/2-4k/4k+ 0/3/16/38 (reported 655)
+TRIANGLE_DONE
+
+=== triangle check, human chr20 v4: edges with S >= 0.2: 10261; true region pairs 3938 ===
+-- edge threshold S>=0.2: candidate pairs 5086; share with >=1 common partner: true 46% false 83%; with >=1 consistent: true 37% false 73%
+   Tc=0: pairs 2032, precision 55.8%
+   Tc=1: pairs 777, precision 59.3%
+   Tc=2: pairs 351, precision 35.3%
+   Tc=3+: pairs 1926, precision 3.9%
+   Ti>=1 and Tc=0: pairs 503, precision 32.6%
+-- edge threshold S>=0.4: candidate pairs 5086; share with >=1 common partner: true 41% false 68%; with >=1 consistent: true 33% false 59%
+   Tc=0: pairs 2563, precision 46.7%
+   Tc=1: pairs 892, precision 49.1%
+   Tc=2: pairs 383, precision 28.7%
+   Tc=3+: pairs 1248, precision 3.8%
+   Ti>=1 and Tc=0: pairs 473, precision 31.1%
+REVERSE precision>=70% E0.2 : REVERSE S>=0.6 & Tc+Ti<=5 -> precision 71.2% recall 7/30/78/87 (reported 2134)
+REVERSE precision>=70% E0.4 : REVERSE S>=0.8 & Tc<=5 -> precision 71.5% recall 3/16/64/86 (reported 1885)
+REVERSE precision>=80% E0.2 : REVERSE S>=1.0 & Tc+Ti<=3 -> precision 80.7% recall 1/10/49/80 (reported 1445)
+REVERSE precision>=80% E0.4 : REVERSE S>=1.0 & Tc+Ti<=2 -> precision 80.2% recall 1/10/49/79 (reported 1437)
+precision>=70% E0.2     : REVERSE S>=0.6 & Tc+Ti<=5 -> precision 71.2% recall 500-1k/1-2k/2-4k/4k+ 7/30/78/87 (reported 2134)
+precision>=70% E0.4     : REVERSE S>=0.8 & Tc<=5 -> precision 71.5% recall 500-1k/1-2k/2-4k/4k+ 3/16/64/86 (reported 1885)
+precision>=70% E0.2+fan : S>=0.6+0.2*log2(1+fan_i) & Tc>=1 -> precision 73.0% recall 500-1k/1-2k/2-4k/4k+ 0/4/18/40 (reported 701)
+precision>=70% E0.4+fan : S>=0.6+0.2*log2(1+fan_i) & Tc>=1 -> precision 73.1% recall 500-1k/1-2k/2-4k/4k+ 0/3/16/38 (reported 655)
+precision>=80% E0.2     : REVERSE S>=1.0 & Tc+Ti<=3 -> precision 80.7% recall 500-1k/1-2k/2-4k/4k+ 1/10/49/80 (reported 1445)
+precision>=80% E0.4     : REVERSE S>=1.0 & Tc+Ti<=2 -> precision 80.2% recall 500-1k/1-2k/2-4k/4k+ 1/10/49/79 (reported 1437)
+TRIANGLE_DONE

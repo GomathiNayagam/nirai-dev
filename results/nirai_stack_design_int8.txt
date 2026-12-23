@@ -1,0 +1,9 @@
+
+=== Stack design test: stride and top-3 alignment, 60 reads, 4 cores, triage-pass partners (kleb_r6) ===
+SHIPPED fp32: stride 600, up to 8 aligned    identity 84.89% (mapped 59); partners/window 2.56; time per 98k-sample read: align 0.75 s + network 0.56 s = 1.31 s
+NEW fp32: stride 900, top 3 per window       identity 84.07% (mapped 59); partners/window 2.55; time per 98k-sample read: align 0.25 s + network 0.37 s = 0.62 s
+NEW int8: stride 900, top 3 per window       identity 83.94% (mapped 60); partners/window 2.55; time per 98k-sample read: align 0.25 s + network 0.33 s = 0.58 s
+NEW int8: stride 900, top 4 per window       identity 84.21% (mapped 60); partners/window 2.55; time per 98k-sample read: align 0.31 s + network 0.33 s = 0.65 s
+int8 only: stride 600, up to 8 aligned       identity 84.75% (mapped 60); partners/window 2.56; time per 98k-sample read: align 0.74 s + network 0.51 s = 1.25 s
+(Dorado fast, same 4 cores: 0.40 s per 98k-sample read; accuracy 90.2-90.4%)
+DESIGNSTRIDEDONE

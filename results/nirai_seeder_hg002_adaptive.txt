@@ -1,0 +1,10 @@
+
+=== adaptive rules, human chr20 v4 sim>=0.70: candidate pairs 12522, true region pairs 3938; fan_i quantiles (true / false pairs): 1/1 1/3 3/9 5/14 ===
+precision>=70% S             : S>=1.0 -> precision 72.2% recall 500-1k/1-2k/2-4k/4k+ 1/10/50/85 (reported 1691)
+precision>=70% S+fan_i       : S>=0.4+0.2*log2(1+fan_i) -> precision 71.6% recall 500-1k/1-2k/2-4k/4k+ 5/22/70/88 (reported 2028)
+precision>=70% S+fan_i+fan_j : S>=0.4+0.1*log2(1+fan_i)+0.1*log2(1+fan_j) -> precision 73.0% recall 500-1k/1-2k/2-4k/4k+ 4/20/67/88 (reported 1941)
+precision>=70% S+gap         : S>=0.6 & meangap>=0.15 -> precision 73.6% recall 500-1k/1-2k/2-4k/4k+ 5/14/37/36 (reported 900)
+precision>=80% S             : S>=2.0 -> precision 81.9% recall 500-1k/1-2k/2-4k/4k+ 0/1/17/72 (reported 1099)
+precision>=80% S+fan_i       : S>=0.6+0.5*log2(1+fan_i) -> precision 80.5% recall 500-1k/1-2k/2-4k/4k+ 0/4/33/80 (reported 1330)
+precision>=80% S+fan_i+fan_j : S>=0.4+0.3*log2(1+fan_i)+0.3*log2(1+fan_j) -> precision 81.3% recall 500-1k/1-2k/2-4k/4k+ 0/4/32/80 (reported 1317)
+ADAPTIVE_DONE

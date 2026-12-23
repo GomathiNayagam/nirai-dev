@@ -1,7 +1,7 @@
 """Variant-calling accuracy of a read subset against the NanoVarBench KPC2 truth set (reads come from the isolate; aligned to mutreference.fna; truth.vcf = variants that restore the isolate).
 Caller = bcftools (pysam 0.23 bundled), haploid.  score(fastq) -> dict(SNP/indel precision, recall, F1, mean depth)."""
 import pysam, pysam.bcftools, pysam.samtools, gzip, subprocess, os, tempfile, numpy as np
-T = "/home/sgomathi/rawsamble_work/kpc2_truth/KPC2__202310/"; MREF = T + "mutreference.fna"
+T = os.environ.get("VAR_TRUTH", "/home/sgomathi/rawsamble_work/kpc2_truth/KPC2__202310/"); MREF = T + "mutreference.fna"   # VAR_TRUTH = other NanoVarBench truth dir (ends with /)
 def norm_vcf_to_set(path, filt=None):
     s = {}
     for rec in pysam.VariantFile(path):

@@ -1,0 +1,176 @@
+
+=== close-pair mix kleb_r6: 16774 reads; dominant K. variicola 13688 reads 109 Mb (20.0x); rare K. pneumoniae 3086 reads 34.0 Mb (6.0x), 23.8% of bases ===
+signals loaded 16757 of 16774; exact search stride 500, blocks of 400
+  block 0/41: bank 74961 chunks, pairs 0
+  block 20/41: bank 1742524 chunks, pairs 32945
+  block 40/41: bank 3391585 chunks, pairs 118091
+pairs with score>=1.0: 66754; between the two species 13369 (20.03%)
+  rare (pathogen) query reads: 1884 of 3086 have an overlap; 1334 have a cross-species overlap (43.2%)
+  dominant query reads: 7060 of 13688 have an overlap; 2931 have a cross-species overlap (21.4%)
+ALL reads                          pathogen kept  34.0 of 34.0 Mb: depth 5.8x, >=1x 99.6% >=3x 90.4% >=5x 65.4% >=10x 8.9% | dominant kept   109 of 109 Mb: depth 18.3x, >=10x 97.9%  | pathogen SNP F1 95.26 indel F1 62.76
+-- score>=1.0 (all pairs), D=5: chosen 83.4% of reads, saving 24.7% of all bases; pathogen bases kept 77.7%, dominant bases kept 74.6%
+  seeder                           pathogen kept  26.4 of 34.0 Mb: depth 4.4x, >=1x 98.9% >=3x 81.7% >=5x 45.3% >=10x 1.8% | dominant kept    81 of 109 Mb: depth 13.3x, >=10x 89.9%  | pathogen SNP F1 89.81 indel F1 52.40
+  first-come, same bases           pathogen kept  26.2 of 34.0 Mb: depth 4.4x, >=1x 98.7% >=3x 77.8% >=5x 45.0% >=10x 3.2% | dominant kept    81 of 109 Mb: depth 13.7x, >=10x 85.8%  | pathogen SNP F1 88.20 indel F1 57.25
+  random 0, same bases             pathogen kept  25.7 of 34.0 Mb: depth 4.4x, >=1x 98.6% >=3x 80.1% >=5x 43.9% >=10x 2.0% | dominant kept    82 of 109 Mb: depth 13.7x, >=10x 85.1%  | pathogen SNP F1 88.43 indel F1 56.39
+  random 1, same bases             pathogen kept  25.2 of 34.0 Mb: depth 4.3x, >=1x 98.5% >=3x 78.5% >=5x 40.9% >=10x 2.1% | dominant kept    82 of 109 Mb: depth 13.9x, >=10x 86.3%  | pathogen SNP F1 88.42 indel F1 54.55
+-- score>=1.0 (same-species pairs only), D=5: chosen 88.1% of reads, saving 13.1% of all bases; pathogen bases kept 98.6%, dominant bases kept 83.2%
+  seeder                           pathogen kept  33.5 of 34.0 Mb: depth 5.7x, >=1x 99.6% >=3x 90.4% >=5x 65.3% >=10x 7.9% | dominant kept    91 of 109 Mb: depth 15.0x, >=10x 95.7%  | pathogen SNP F1 95.25 indel F1 62.76
+-- score>=1.0 (all pairs), D=10: chosen 96.6% of reads, saving 4.5% of all bases; pathogen bases kept 96.7%, dominant bases kept 95.1%
+  seeder                           pathogen kept  32.9 of 34.0 Mb: depth 5.6x, >=1x 99.6% >=3x 90.0% >=5x 63.8% >=10x 6.7% | dominant kept   104 of 109 Mb: depth 17.3x, >=10x 97.8%  | pathogen SNP F1 94.92 indel F1 61.05
+  first-come, same bases           pathogen kept  32.4 of 34.0 Mb: depth 5.5x, >=1x 99.4% >=3x 88.4% >=5x 61.3% >=10x 7.3% | dominant kept   104 of 109 Mb: depth 17.5x, >=10x 97.0%  | pathogen SNP F1 93.65 indel F1 61.48
+  random 0, same bases             pathogen kept  32.5 of 34.0 Mb: depth 5.5x, >=1x 99.4% >=3x 88.4% >=5x 61.8% >=10x 7.7% | dominant kept   104 of 109 Mb: depth 17.5x, >=10x 96.5%  | pathogen SNP F1 93.96 indel F1 62.72
+  random 1, same bases             pathogen kept  32.1 of 34.0 Mb: depth 5.4x, >=1x 99.4% >=3x 88.4% >=5x 60.7% >=10x 7.2% | dominant kept   104 of 109 Mb: depth 17.5x, >=10x 96.6%  | pathogen SNP F1 93.80 indel F1 62.14
+-- score>=1.0 (same-species pairs only), D=10: chosen 98.1% of reads, saving 1.8% of all bases; pathogen bases kept 99.9%, dominant bases kept 97.7%
+  seeder                           pathogen kept  34.0 of 34.0 Mb: depth 5.8x, >=1x 99.6% >=3x 90.4% >=5x 65.4% >=10x 8.9% | dominant kept   106 of 109 Mb: depth 17.8x, >=10x 97.9%  | pathogen SNP F1 95.26 indel F1 62.76
+PAIRMIX_DONE kleb_r6
+
+=== close-pair mix kleb_r20: 23966 reads; dominant K. variicola 13688 reads 109 Mb (20.0x); rare K. pneumoniae 10278 reads 113.3 Mb (20.0x), 51.0% of bases ===
+signals loaded 23892 of 23966; exact search stride 500, blocks of 400
+  block 0/59: bank 85651 chunks, pairs 0
+  block 20/59: bank 1896306 chunks, pairs 37765
+  block 40/59: bank 3676104 chunks, pairs 131792
+pairs with score>=1.0: 137722; between the two species 36840 (26.75%)
+  rare (pathogen) query reads: 7207 of 10278 have an overlap; 4118 have a cross-species overlap (40.1%)
+  dominant query reads: 7120 of 13688 have an overlap; 4049 have a cross-species overlap (29.6%)
+ALL reads                          pathogen kept 113.3 of 113.3 Mb: depth 19.2x, >=1x 100.0% >=3x 100.0% >=5x 100.0% >=10x 98.5% | dominant kept   109 of 109 Mb: depth 18.3x, >=10x 97.9%  | pathogen SNP F1 99.98 indel F1 86.59
+-- score>=1.0 (all pairs), D=5: chosen 76.6% of reads, saving 39.1% of all bases; pathogen bases kept 58.8%, dominant bases kept 63.1%
+  seeder                           pathogen kept  66.6 of 113.3 Mb: depth 11.1x, >=1x 100.0% >=3x 99.9% >=5x 98.8% >=10x 64.4% | dominant kept    69 of 109 Mb: depth 11.0x, >=10x 67.5%  | pathogen SNP F1 99.91 indel F1 80.62
+  first-come, same bases           pathogen kept  68.9 of 113.3 Mb: depth 11.7x, >=1x 100.0% >=3x 99.9% >=5x 98.3% >=10x 67.1% | dominant kept    66 of 109 Mb: depth 11.2x, >=10x 67.2%  | pathogen SNP F1 99.87 indel F1 83.28
+  random 0, same bases             pathogen kept  68.7 of 113.3 Mb: depth 11.6x, >=1x 100.0% >=3x 99.9% >=5x 97.9% >=10x 67.3% | dominant kept    67 of 109 Mb: depth 11.2x, >=10x 66.5%  | pathogen SNP F1 99.84 indel F1 84.31
+  random 1, same bases             pathogen kept  68.5 of 113.3 Mb: depth 11.6x, >=1x 100.0% >=3x 99.9% >=5x 98.2% >=10x 65.4% | dominant kept    67 of 109 Mb: depth 11.3x, >=10x 67.4%  | pathogen SNP F1 99.88 indel F1 81.15
+-- score>=1.0 (same-species pairs only), D=5: chosen 82.5% of reads, saving 20.3% of all bases; pathogen bases kept 77.6%, dominant bases kept 81.8%
+  seeder                           pathogen kept  87.9 of 113.3 Mb: depth 14.8x, >=1x 100.0% >=3x 100.0% >=5x 100.0% >=10x 96.0% | dominant kept    89 of 109 Mb: depth 14.7x, >=10x 95.6%  | pathogen SNP F1 99.98 indel F1 85.03
+-- score>=1.0 (all pairs), D=10: chosen 91.3% of reads, saving 15.5% of all bases; pathogen bases kept 83.4%, dominant bases kept 85.7%
+  seeder                           pathogen kept  94.5 of 113.3 Mb: depth 15.9x, >=1x 100.0% >=3x 100.0% >=5x 100.0% >=10x 95.3% | dominant kept    93 of 109 Mb: depth 15.5x, >=10x 95.0%  | pathogen SNP F1 99.98 indel F1 84.94
+  first-come, same bases           pathogen kept  95.7 of 113.3 Mb: depth 16.2x, >=1x 100.0% >=3x 100.0% >=5x 99.9% >=10x 92.3% | dominant kept    92 of 109 Mb: depth 15.4x, >=10x 92.8%  | pathogen SNP F1 99.97 indel F1 86.24
+  random 0, same bases             pathogen kept  95.7 of 113.3 Mb: depth 16.2x, >=1x 100.0% >=3x 100.0% >=5x 100.0% >=10x 92.6% | dominant kept    92 of 109 Mb: depth 15.5x, >=10x 92.6%  | pathogen SNP F1 99.97 indel F1 88.13
+  random 1, same bases             pathogen kept  95.6 of 113.3 Mb: depth 16.2x, >=1x 100.0% >=3x 100.0% >=5x 100.0% >=10x 92.5% | dominant kept    92 of 109 Mb: depth 15.5x, >=10x 93.2%  | pathogen SNP F1 99.97 indel F1 84.43
+-- score>=1.0 (same-species pairs only), D=10: chosen 96.6% of reads, saving 3.4% of all bases; pathogen bases kept 95.6%, dominant bases kept 97.6%
+  seeder                           pathogen kept 108.3 of 113.3 Mb: depth 18.4x, >=1x 100.0% >=3x 100.0% >=5x 100.0% >=10x 98.4% | dominant kept   106 of 109 Mb: depth 17.8x, >=10x 97.9%  | pathogen SNP F1 99.97 indel F1 86.32
+PAIRMIX_DONE kleb_r20
+
+=== close-pair mix kleb_r20: 23966 reads; dominant K. variicola 13688 reads 109 Mb (20.0x); rare K. pneumoniae 10278 reads 113.3 Mb (20.0x), 51.0% of bases ===
+pairs with score>=1.0: 137722; between the two species 36840 (26.75%)
+  rare (pathogen) query reads: 7207 of 10278 have an overlap; 4118 have a cross-species overlap (40.1%)
+  dominant query reads: 7120 of 13688 have an overlap; 4049 have a cross-species overlap (29.6%)
+-- score>=1.0 (all pairs), D=5: chosen 76.6% of reads, saving 39.1% of all bases; pathogen bases kept 58.8%, dominant bases kept 63.1%
+-- score>=1.0 (same-species pairs only), D=5: chosen 82.5% of reads, saving 20.3% of all bases; pathogen bases kept 77.6%, dominant bases kept 81.8%
+-- score>=1.0 (all pairs), D=10: chosen 91.3% of reads, saving 15.5% of all bases; pathogen bases kept 83.4%, dominant bases kept 85.7%
+-- score>=1.0 (same-species pairs only), D=10: chosen 96.6% of reads, saving 3.4% of all bases; pathogen bases kept 95.6%, dominant bases kept 97.6%
+-- ASSEMBLY of pathogen reads only (Flye --nano-hq, labelled species)
+ALL reads                          pathogen  113.3 Mb (20.0x): contigs 4, total 5.68 Mb, N50 5.40 Mb, reference covered 95.3%, errors per 100 kb aligned 2.0 (identity 99.998%)
+D=5 triage (all pairs)             pathogen   66.6 Mb (11.8x): contigs 6, total 5.68 Mb, N50 5.40 Mb, reference covered 95.3%, errors per 100 kb aligned 22.0 (identity 99.978%)
+D=5 first-come, same bases         pathogen   68.9 Mb (12.2x): contigs 4, total 5.66 Mb, N50 5.40 Mb, reference covered 95.2%, errors per 100 kb aligned 15.7 (identity 99.984%)
+D=5 random, same bases             pathogen   68.7 Mb (12.1x): contigs 4, total 5.68 Mb, N50 5.40 Mb, reference covered 95.3%, errors per 100 kb aligned 16.1 (identity 99.984%)
+D=5 triage (same-species oracle)   pathogen   87.9 Mb (15.5x): contigs 4, total 5.66 Mb, N50 5.40 Mb, reference covered 95.3%, errors per 100 kb aligned 2.1 (identity 99.998%)
+D=10 triage (all pairs)            pathogen   94.5 Mb (16.7x): contigs 4, total 5.66 Mb, N50 5.40 Mb, reference covered 95.3%, errors per 100 kb aligned 2.6 (identity 99.997%)
+D=10 first-come, same bases        pathogen   95.7 Mb (16.9x): contigs 4, total 5.66 Mb, N50 5.40 Mb, reference covered 95.3%, errors per 100 kb aligned 3.2 (identity 99.997%)
+D=10 random, same bases            pathogen   95.4 Mb (16.8x): contigs 4, total 5.66 Mb, N50 5.40 Mb, reference covered 95.3%, errors per 100 kb aligned 2.7 (identity 99.997%)
+D=10 triage (same-species oracle)  pathogen  108.3 Mb (19.1x): contigs 4, total 5.66 Mb, N50 5.40 Mb, reference covered 95.3%, errors per 100 kb aligned 1.2 (identity 99.999%)
+PAIRMIX_DONE kleb_r20
+
+=== close-pair mix kleb_r6: 16774 reads; dominant K. variicola 13688 reads 109 Mb (20.0x); rare K. pneumoniae 3086 reads 34.0 Mb (6.0x), 23.8% of bases ===
+pairs with score>=1.0: 66754; between the two species 13369 (20.03%)
+  rare (pathogen) query reads: 1884 of 3086 have an overlap; 1334 have a cross-species overlap (43.2%)
+  dominant query reads: 7060 of 13688 have an overlap; 2931 have a cross-species overlap (21.4%)
+-- ADAPTIVE target-only enrichment (eject all but pathogen), prefix-classified: accepted 35.3% of reads; basecalled 33.1% of all bases (kept 29.4% + ejected prefixes 3.7%, prefix 500 bases) = saving 66.9%; pathogen bases kept 98.8%, dominant kept 7.7%; misclassified 168, unclassified 2867
+  adaptive                         pathogen kept  33.6 of 34.0 Mb: depth 5.7x, >=1x 99.5% >=3x 90.1% >=5x 65.0% >=10x 8.5% | dominant kept     8 of 109 Mb: depth 0.5x, >=10x 0.0%  | pathogen SNP F1 95.36 indel F1 62.76
+  first-come, same basecalled bases pathogen kept  11.2 of 34.0 Mb: depth 1.9x, >=1x 85.1% >=3x 29.2% >=5x 5.4% >=10x 0.1% | dominant kept    36 of 109 Mb: depth 6.1x, >=10x 8.5%  | pathogen SNP F1 39.85 indel F1 24.39
+-- ADAPTIVE target-only enrichment, species known: accepted 18.4% of reads; basecalled 28.4% of all bases (kept 23.8% + ejected prefixes 4.6%, prefix 500 bases) = saving 71.6%; pathogen bases kept 100.0%, dominant kept 0.0%; misclassified 0, unclassified 0
+  adaptive                         pathogen kept  34.0 of 34.0 Mb: depth 5.8x, >=1x 99.6% >=3x 90.4% >=5x 65.4% >=10x 8.9% | dominant kept     0 of 109 Mb: depth nanx, >=10x nan%  | pathogen SNP F1 95.26 indel F1 62.76
+  first-come, same basecalled bases pathogen kept   9.7 of 34.0 Mb: depth 1.6x, >=1x 80.8% >=3x 21.7% >=5x 3.1% >=10x 0.1% | dominant kept    31 of 109 Mb: depth 5.2x, >=10x 3.4%  | pathogen SNP F1 31.04 indel F1 19.00
+-- ADAPTIVE depth-capped adaptive D=5, prefix-classified: accepted 46.4% of reads; basecalled 41.9% of all bases (kept 38.9% + ejected prefixes 3.1%, prefix 500 bases) = saving 58.1%; pathogen bases kept 69.3%, dominant kept 29.3%; misclassified 168, unclassified 2867
+  adaptive                         pathogen kept  23.6 of 34.0 Mb: depth 4.0x, >=1x 99.6% >=3x 87.1% >=5x 35.1% >=10x 0.0% | dominant kept    32 of 109 Mb: depth 4.7x, >=10x 0.5%  | pathogen SNP F1 92.24 indel F1 50.18
+  first-come, same basecalled bases pathogen kept  13.7 of 34.0 Mb: depth 2.3x, >=1x 89.6% >=3x 40.1% >=5x 10.5% >=10x 0.2% | dominant kept    46 of 109 Mb: depth 7.8x, >=10x 24.9%  | pathogen SNP F1 55.82 indel F1 30.70
+-- ADAPTIVE depth-capped adaptive D=10, prefix-classified: accepted 63.9% of reads; basecalled 60.9% of all bases (kept 58.9% + ejected prefixes 2.1%, prefix 500 bases) = saving 39.1%; pathogen bases kept 94.5%, dominant kept 47.7%; misclassified 168, unclassified 2867
+  adaptive                         pathogen kept  32.1 of 34.0 Mb: depth 5.5x, >=1x 99.6% >=3x 90.4% >=5x 65.1% >=10x 3.4% | dominant kept    52 of 109 Mb: depth 8.2x, >=10x 19.6%  | pathogen SNP F1 95.28 indel F1 62.50
+  first-come, same basecalled bases pathogen kept  20.9 of 34.0 Mb: depth 3.5x, >=1x 96.6% >=3x 65.1% >=5x 29.5% >=10x 1.1% | dominant kept    66 of 109 Mb: depth 11.2x, >=10x 66.9%  | pathogen SNP F1 81.73 indel F1 53.70
+-- ADAPTIVE depth-capped adaptive D=5, species known: accepted 46.0% of reads; basecalled 40.8% of all bases (kept 37.7% + ejected prefixes 3.1%, prefix 500 bases) = saving 59.2%; pathogen bases kept 69.0%, dominant kept 27.9%; misclassified 0, unclassified 0
+  adaptive                         pathogen kept  23.5 of 34.0 Mb: depth 4.0x, >=1x 99.6% >=3x 87.8% >=5x 35.0% >=10x 0.1% | dominant kept    30 of 109 Mb: depth 4.4x, >=10x 0.0%  | pathogen SNP F1 92.26 indel F1 54.09
+  first-come, same basecalled bases pathogen kept  13.4 of 34.0 Mb: depth 2.3x, >=1x 89.0% >=3x 38.2% >=5x 10.2% >=10x 0.2% | dominant kept    45 of 109 Mb: depth 7.5x, >=10x 22.4%  | pathogen SNP F1 52.08 indel F1 30.19
+-- ADAPTIVE depth-capped adaptive D=10, species known: accepted 63.3% of reads; basecalled 59.8% of all bases (kept 57.7% + ejected prefixes 2.1%, prefix 500 bases) = saving 40.2%; pathogen bases kept 94.7%, dominant kept 46.2%; misclassified 0, unclassified 0
+  adaptive                         pathogen kept  32.2 of 34.0 Mb: depth 5.5x, >=1x 99.6% >=3x 90.4% >=5x 65.2% >=10x 2.8% | dominant kept    50 of 109 Mb: depth 7.9x, >=10x 12.7%  | pathogen SNP F1 95.26 indel F1 62.50
+  first-come, same basecalled bases pathogen kept  20.6 of 34.0 Mb: depth 3.5x, >=1x 96.4% >=3x 64.1% >=5x 28.1% >=10x 1.0% | dominant kept    65 of 109 Mb: depth 11.0x, >=10x 65.1%  | pathogen SNP F1 81.01 indel F1 52.76
+PAIRMIX_DONE kleb_r6
+
+=== close-pair mix kleb_r20: 23966 reads; dominant K. variicola 13688 reads 109 Mb (20.0x); rare K. pneumoniae 10278 reads 113.3 Mb (20.0x), 51.0% of bases ===
+pairs with score>=1.0: 137722; between the two species 36840 (26.75%)
+  rare (pathogen) query reads: 7207 of 10278 have an overlap; 4118 have a cross-species overlap (40.1%)
+  dominant query reads: 7120 of 13688 have an overlap; 4049 have a cross-species overlap (29.6%)
+-- ADAPTIVE target-only enrichment (eject all but pathogen), prefix-classified: accepted 54.4% of reads; basecalled 56.8% of all bases (kept 54.4% + ejected prefixes 2.4%, prefix 500 bases) = saving 43.2%; pathogen bases kept 99.3%, dominant kept 7.7%; misclassified 248, unclassified 3099
+  adaptive                         pathogen kept 112.5 of 113.3 Mb: depth 19.1x, >=1x 100.0% >=3x 100.0% >=5x 100.0% >=10x 98.3% | dominant kept     8 of 109 Mb: depth 0.5x, >=10x 0.0%  | pathogen SNP F1 99.98 indel F1 86.85
+  first-come, same basecalled bases pathogen kept  64.2 of 113.3 Mb: depth 10.9x, >=1x 100.0% >=3x 99.8% >=5x 97.4% >=10x 59.0% | dominant kept    62 of 109 Mb: depth 10.5x, >=10x 59.8%  | pathogen SNP F1 99.85 indel F1 82.50
+-- ADAPTIVE target-only enrichment, species known: accepted 42.9% of reads; basecalled 53.9% of all bases (kept 51.0% + ejected prefixes 2.9%, prefix 500 bases) = saving 46.1%; pathogen bases kept 100.0%, dominant kept 0.0%; misclassified 0, unclassified 0
+  adaptive                         pathogen kept 113.3 of 113.3 Mb: depth 19.2x, >=1x 100.0% >=3x 100.0% >=5x 100.0% >=10x 98.5% | dominant kept     0 of 109 Mb: depth nanx, >=10x nan%  | pathogen SNP F1 99.98 indel F1 86.59
+  first-come, same basecalled bases pathogen kept  60.8 of 113.3 Mb: depth 10.3x, >=1x 100.0% >=3x 99.8% >=5x 96.6% >=10x 53.0% | dominant kept    59 of 109 Mb: depth 10.0x, >=10x 53.2%  | pathogen SNP F1 99.81 indel F1 82.02
+-- ADAPTIVE depth-capped adaptive D=5, prefix-classified: accepted 35.5% of reads; basecalled 30.3% of all bases (kept 26.9% + ejected prefixes 3.4%, prefix 500 bases) = saving 69.7%; pathogen bases kept 25.2%, dominant kept 28.7%; misclassified 248, unclassified 3099
+  adaptive                         pathogen kept  28.6 of 113.3 Mb: depth 4.7x, >=1x 100.0% >=3x 97.9% >=5x 53.2% >=10x 0.5% | dominant kept    31 of 109 Mb: depth 4.6x, >=10x 0.5%  | pathogen SNP F1 96.55 indel F1 61.70
+  first-come, same basecalled bases pathogen kept  34.5 of 113.3 Mb: depth 5.8x, >=1x 99.3% >=3x 91.1% >=5x 66.2% >=10x 9.2% | dominant kept    33 of 109 Mb: depth 5.5x, >=10x 4.7%  | pathogen SNP F1 94.25 indel F1 64.36
+-- ADAPTIVE depth-capped adaptive D=10, prefix-classified: accepted 52.6% of reads; basecalled 47.7% of all bases (kept 45.2% + ejected prefixes 2.5%, prefix 500 bases) = saving 52.3%; pathogen bases kept 43.5%, dominant kept 46.9%; misclassified 248, unclassified 3099
+  adaptive                         pathogen kept  49.3 of 113.3 Mb: depth 8.3x, >=1x 100.0% >=3x 100.0% >=5x 99.4% >=10x 19.0% | dominant kept    51 of 109 Mb: depth 8.1x, >=10x 16.9%  | pathogen SNP F1 99.81 indel F1 78.71
+  first-come, same basecalled bases pathogen kept  53.3 of 113.3 Mb: depth 9.0x, >=1x 99.9% >=3x 98.9% >=5x 92.7% >=10x 39.1% | dominant kept    53 of 109 Mb: depth 8.9x, >=10x 39.4%  | pathogen SNP F1 99.49 indel F1 79.61
+-- ADAPTIVE depth-capped adaptive D=5, species known: accepted 34.8% of reads; basecalled 29.2% of all bases (kept 25.8% + ejected prefixes 3.4%, prefix 500 bases) = saving 70.8%; pathogen bases kept 23.7%, dominant kept 27.9%; misclassified 0, unclassified 0
+  adaptive                         pathogen kept  26.9 of 113.3 Mb: depth 4.5x, >=1x 100.0% >=3x 97.8% >=5x 45.0% >=10x 0.0% | dominant kept    30 of 109 Mb: depth 4.4x, >=10x 0.0%  | pathogen SNP F1 96.56 indel F1 61.75
+  first-come, same basecalled bases pathogen kept  33.2 of 113.3 Mb: depth 5.6x, >=1x 99.2% >=3x 89.8% >=5x 63.1% >=10x 7.7% | dominant kept    32 of 109 Mb: depth 5.3x, >=10x 3.9%  | pathogen SNP F1 93.31 indel F1 63.41
+-- ADAPTIVE depth-capped adaptive D=10, species known: accepted 52.0% of reads; basecalled 46.6% of all bases (kept 44.1% + ejected prefixes 2.5%, prefix 500 bases) = saving 53.4%; pathogen bases kept 42.0%, dominant kept 46.2%; misclassified 0, unclassified 0
+  adaptive                         pathogen kept  47.6 of 113.3 Mb: depth 8.0x, >=1x 100.0% >=3x 100.0% >=5x 99.4% >=10x 13.5% | dominant kept    50 of 109 Mb: depth 7.9x, >=10x 12.7%  | pathogen SNP F1 99.79 indel F1 78.46
+  first-come, same basecalled bases pathogen kept  52.3 of 113.3 Mb: depth 8.8x, >=1x 99.9% >=3x 98.6% >=5x 91.6% >=10x 37.3% | dominant kept    51 of 109 Mb: depth 8.6x, >=10x 36.4%  | pathogen SNP F1 99.38 indel F1 77.92
+PAIRMIX_DONE kleb_r20
+
+=== close-pair mix kleb_r6: 16774 reads; dominant K. variicola 13688 reads 109 Mb (20.0x); rare K. pneumoniae 3086 reads 34.0 Mb (6.0x), 23.8% of bases ===
+pairs with score>=1.0: 66754; between the two species 13369 (20.03%)
+  rare (pathogen) query reads: 1884 of 3086 have an overlap; 1334 have a cross-species overlap (43.2%)
+  dominant query reads: 7060 of 13688 have an overlap; 2931 have a cross-species overlap (21.4%)
+gate windows: 15322 of 16774 reads have >= 1.0 s of signal (shorter reads are always basecalled)
+  gate on pathogen reads: 3086 reads, Q<10 1.5%; skipped 4.3% of reads (4.7% of bases); caught 20.0% of the low reads; good reads kept 95.9%; precision of skips 6.8%
+  gate on abundant reads: 13688 reads, Q<10 5.0%; skipped 1.3% of reads (1.3% of bases); caught 16.3% of the low reads; good reads kept 99.5%; precision of skips 61.2%
+-- GATE gate alone (median anchor, keep 0.98): basecalled 97.9% of bases (saving 2.1%); pathogen bases kept 95.3%; low-Q reads kept in pathogen set 36
+  gate alone (median anchor, keep 0.98) pathogen kept  32.4 of 34.0 Mb: depth 5.5x, >=1x 99.0% >=3x 88.0% >=5x 61.7% >=10x 7.4% | dominant kept   108 of 109 Mb: depth 18.1x, >=10x 97.6%  | pathogen SNP F1 94.15 indel F1 63.67
+  first-come, same bases           pathogen kept  33.3 of 34.0 Mb: depth 5.6x, >=1x 99.6% >=3x 89.9% >=5x 63.7% >=10x 8.4% | dominant kept   107 of 109 Mb: depth 17.9x, >=10x 97.5%  | pathogen SNP F1 94.65 indel F1 61.54
+  random, same bases               pathogen kept  33.3 of 34.0 Mb: depth 5.6x, >=1x 99.6% >=3x 89.9% >=5x 63.8% >=10x 8.0% | dominant kept   107 of 109 Mb: depth 17.9x, >=10x 97.4%  | pathogen SNP F1 95.00 indel F1 62.98
+-- GATE triage D=5 alone: basecalled 75.3% of bases (saving 24.7%); pathogen bases kept 77.7%; low-Q reads kept in pathogen set 43
+  triage D=5 alone                 pathogen kept  26.4 of 34.0 Mb: depth 4.4x, >=1x 98.9% >=3x 81.7% >=5x 45.3% >=10x 1.8% | dominant kept    81 of 109 Mb: depth 13.3x, >=10x 89.9%  | pathogen SNP F1 89.81 indel F1 52.40
+  first-come, same bases           pathogen kept  26.2 of 34.0 Mb: depth 4.4x, >=1x 98.7% >=3x 77.8% >=5x 45.0% >=10x 3.2% | dominant kept    81 of 109 Mb: depth 13.7x, >=10x 85.8%  | pathogen SNP F1 88.20 indel F1 57.25
+  random, same bases               pathogen kept  26.1 of 34.0 Mb: depth 4.4x, >=1x 98.5% >=3x 78.9% >=5x 44.4% >=10x 3.0% | dominant kept    82 of 109 Mb: depth 13.7x, >=10x 84.5%  | pathogen SNP F1 89.60 indel F1 58.39
+-- GATE gate + triage D=5: basecalled 74.5% of bases (saving 25.5%); pathogen bases kept 74.4%; low-Q reads kept in pathogen set 34
+  gate + triage D=5                pathogen kept  25.3 of 34.0 Mb: depth 4.3x, >=1x 98.4% >=3x 78.7% >=5x 42.4% >=10x 1.3% | dominant kept    81 of 109 Mb: depth 13.3x, >=10x 89.6%  | pathogen SNP F1 87.97 indel F1 52.99
+  first-come, same bases           pathogen kept  26.0 of 34.0 Mb: depth 4.4x, >=1x 98.5% >=3x 77.4% >=5x 44.3% >=10x 3.1% | dominant kept    81 of 109 Mb: depth 13.5x, >=10x 85.2%  | pathogen SNP F1 88.12 indel F1 57.04
+  random, same bases               pathogen kept  25.9 of 34.0 Mb: depth 4.4x, >=1x 98.8% >=3x 78.1% >=5x 43.4% >=10x 3.0% | dominant kept    81 of 109 Mb: depth 13.5x, >=10x 84.9%  | pathogen SNP F1 88.47 indel F1 54.96
+-- GATE triage D=10 alone: basecalled 95.5% of bases (saving 4.5%); pathogen bases kept 96.7%; low-Q reads kept in pathogen set 45
+  triage D=10 alone                pathogen kept  32.9 of 34.0 Mb: depth 5.6x, >=1x 99.6% >=3x 90.0% >=5x 63.8% >=10x 6.7% | dominant kept   104 of 109 Mb: depth 17.3x, >=10x 97.8%  | pathogen SNP F1 94.92 indel F1 61.05
+  first-come, same bases           pathogen kept  32.4 of 34.0 Mb: depth 5.5x, >=1x 99.4% >=3x 88.4% >=5x 61.3% >=10x 7.3% | dominant kept   104 of 109 Mb: depth 17.5x, >=10x 97.0%  | pathogen SNP F1 93.65 indel F1 61.48
+  random, same bases               pathogen kept  32.2 of 34.0 Mb: depth 5.4x, >=1x 99.4% >=3x 88.5% >=5x 59.9% >=10x 7.3% | dominant kept   104 of 109 Mb: depth 17.5x, >=10x 96.9%  | pathogen SNP F1 94.39 indel F1 58.82
+-- GATE gate + triage D=10: basecalled 93.8% of bases (saving 6.2%); pathogen bases kept 92.3%; low-Q reads kept in pathogen set 36
+  gate + triage D=10               pathogen kept  31.4 of 34.0 Mb: depth 5.3x, >=1x 99.0% >=3x 87.5% >=5x 60.2% >=10x 5.4% | dominant kept   103 of 109 Mb: depth 17.2x, >=10x 97.5%  | pathogen SNP F1 93.82 indel F1 61.70
+  first-come, same bases           pathogen kept  31.9 of 34.0 Mb: depth 5.4x, >=1x 99.4% >=3x 87.9% >=5x 59.9% >=10x 6.9% | dominant kept   102 of 109 Mb: depth 17.1x, >=10x 96.5%  | pathogen SNP F1 93.46 indel F1 60.99
+  random, same bases               pathogen kept  32.0 of 34.0 Mb: depth 5.4x, >=1x 99.5% >=3x 88.0% >=5x 60.6% >=10x 7.2% | dominant kept   102 of 109 Mb: depth 17.1x, >=10x 96.3%  | pathogen SNP F1 94.40 indel F1 61.48
+PAIRMIX_DONE kleb_r6
+
+=== close-pair mix kleb_r20: 23966 reads; dominant K. variicola 13688 reads 109 Mb (20.0x); rare K. pneumoniae 10278 reads 113.3 Mb (20.0x), 51.0% of bases ===
+pairs with score>=1.0: 137722; between the two species 36840 (26.75%)
+  rare (pathogen) query reads: 7207 of 10278 have an overlap; 4118 have a cross-species overlap (40.1%)
+  dominant query reads: 7120 of 13688 have an overlap; 4049 have a cross-species overlap (29.6%)
+gate windows: 22187 of 23966 reads have >= 1.0 s of signal (shorter reads are always basecalled)
+  gate on pathogen reads: 10278 reads, Q<10 1.4%; skipped 3.5% of reads (3.9% of bases); caught 18.3% of the low reads; good reads kept 96.8%; precision of skips 7.3%
+  gate on abundant reads: 13688 reads, Q<10 5.0%; skipped 1.2% of reads (1.1% of bases); caught 14.1% of the low reads; good reads kept 99.5%; precision of skips 61.0%
+-- GATE gate alone (median anchor, keep 0.98): basecalled 97.5% of bases (saving 2.5%); pathogen bases kept 96.1%; low-Q reads kept in pathogen set 116
+  gate alone (median anchor, keep 0.98) pathogen kept 108.9 of 113.3 Mb: depth 18.4x, >=1x 100.0% >=3x 100.0% >=5x 100.0% >=10x 96.9% | dominant kept   108 of 109 Mb: depth 18.1x, >=10x 97.6%  | pathogen SNP F1 99.98 indel F1 88.34
+  first-come, same bases           pathogen kept 110.6 of 113.3 Mb: depth 18.7x, >=1x 100.0% >=3x 100.0% >=5x 100.0% >=10x 98.0% | dominant kept   106 of 109 Mb: depth 17.8x, >=10x 97.2%  | pathogen SNP F1 99.98 indel F1 86.85
+  random, same bases               pathogen kept 110.8 of 113.3 Mb: depth 18.8x, >=1x 100.0% >=3x 100.0% >=5x 100.0% >=10x 98.1% | dominant kept   106 of 109 Mb: depth 17.7x, >=10x 96.9%  | pathogen SNP F1 99.98 indel F1 86.93
+-- GATE triage D=5 alone: basecalled 60.9% of bases (saving 39.1%); pathogen bases kept 58.8%; low-Q reads kept in pathogen set 138
+  triage D=5 alone                 pathogen kept  66.6 of 113.3 Mb: depth 11.1x, >=1x 100.0% >=3x 99.9% >=5x 98.8% >=10x 64.4% | dominant kept    69 of 109 Mb: depth 11.0x, >=10x 67.5%  | pathogen SNP F1 99.91 indel F1 80.62
+  first-come, same bases           pathogen kept  68.9 of 113.3 Mb: depth 11.7x, >=1x 100.0% >=3x 99.9% >=5x 98.3% >=10x 67.1% | dominant kept    66 of 109 Mb: depth 11.2x, >=10x 67.2%  | pathogen SNP F1 99.87 indel F1 83.28
+  random, same bases               pathogen kept  69.1 of 113.3 Mb: depth 11.7x, >=1x 100.0% >=3x 99.8% >=5x 98.3% >=10x 66.2% | dominant kept    66 of 109 Mb: depth 11.1x, >=10x 66.6%  | pathogen SNP F1 99.91 indel F1 79.51
+-- GATE gate + triage D=5: basecalled 59.9% of bases (saving 40.1%); pathogen bases kept 57.0%; low-Q reads kept in pathogen set 112
+  gate + triage D=5                pathogen kept  64.5 of 113.3 Mb: depth 10.8x, >=1x 100.0% >=3x 99.9% >=5x 98.2% >=10x 61.1% | dominant kept    69 of 109 Mb: depth 11.0x, >=10x 68.0%  | pathogen SNP F1 99.89 indel F1 80.25
+  first-come, same bases           pathogen kept  67.9 of 113.3 Mb: depth 11.5x, >=1x 100.0% >=3x 99.9% >=5x 98.2% >=10x 65.1% | dominant kept    65 of 109 Mb: depth 11.0x, >=10x 65.6%  | pathogen SNP F1 99.87 indel F1 83.02
+  random, same bases               pathogen kept  69.0 of 113.3 Mb: depth 11.7x, >=1x 100.0% >=3x 99.8% >=5x 98.3% >=10x 67.1% | dominant kept    64 of 109 Mb: depth 10.8x, >=10x 61.3%  | pathogen SNP F1 99.91 indel F1 82.10
+-- GATE triage D=10 alone: basecalled 84.5% of bases (saving 15.5%); pathogen bases kept 83.4%; low-Q reads kept in pathogen set 139
+  triage D=10 alone                pathogen kept  94.5 of 113.3 Mb: depth 15.9x, >=1x 100.0% >=3x 100.0% >=5x 100.0% >=10x 95.3% | dominant kept    93 of 109 Mb: depth 15.5x, >=10x 95.0%  | pathogen SNP F1 99.98 indel F1 84.94
+  first-come, same bases           pathogen kept  95.7 of 113.3 Mb: depth 16.2x, >=1x 100.0% >=3x 100.0% >=5x 99.9% >=10x 92.3% | dominant kept    92 of 109 Mb: depth 15.4x, >=10x 92.8%  | pathogen SNP F1 99.97 indel F1 86.24
+  random, same bases               pathogen kept  95.2 of 113.3 Mb: depth 16.2x, >=1x 100.0% >=3x 100.0% >=5x 99.9% >=10x 91.4% | dominant kept    93 of 109 Mb: depth 15.5x, >=10x 92.9%  | pathogen SNP F1 99.97 indel F1 86.59
+-- GATE gate + triage D=10: basecalled 83.5% of bases (saving 16.5%); pathogen bases kept 81.3%; low-Q reads kept in pathogen set 113
+  gate + triage D=10               pathogen kept  92.2 of 113.3 Mb: depth 15.6x, >=1x 100.0% >=3x 100.0% >=5x 100.0% >=10x 93.8% | dominant kept    93 of 109 Mb: depth 15.5x, >=10x 94.9%  | pathogen SNP F1 99.97 indel F1 86.75
+  first-come, same bases           pathogen kept  94.4 of 113.3 Mb: depth 16.0x, >=1x 100.0% >=3x 100.0% >=5x 99.8% >=10x 91.7% | dominant kept    91 of 109 Mb: depth 15.3x, >=10x 92.3%  | pathogen SNP F1 99.97 indel F1 85.98
+  random, same bases               pathogen kept  94.0 of 113.3 Mb: depth 16.0x, >=1x 100.0% >=3x 100.0% >=5x 99.9% >=10x 91.3% | dominant kept    91 of 109 Mb: depth 15.3x, >=10x 92.4%  | pathogen SNP F1 99.96 indel F1 87.54
+PAIRMIX_DONE kleb_r20

@@ -1,0 +1,51 @@
+
+=== SIMULATED chr20 layout, v4 frozen, region chr20, 25492 reads (7568 region), threads 6 ===
+  read 0/25492: bank 3, 0s
+  read 2000/25492: bank 408931, 312s
+  read 4000/25492: bank 915109, 722s
+  read 6000/25492: bank 1465039, 1180s
+  read 8000/25492: bank 1924723, 1565s
+  read 10000/25492: bank 2227024, 1831s
+  read 12000/25492: bank 2547431, 2111s
+  read 14000/25492: bank 2952028, 2466s
+  read 16000/25492: bank 3384664, 2856s
+  read 18000/25492: bank 3672575, 3114s
+  read 20000/25492: bank 4005097, 3412s
+  read 22000/25492: bank 4344817, 3721s
+  read 24000/25492: bank 4761971, 4101s
+reads 25492; pairs with >=3 raw votes 147737; samples median 12807
+SIMCHR20_DONE
+
+=== SIMULATED chr20 layout, v4 frozen, region chr20, 25492 reads (7568 region), threads 12 ===
+  read 0/25492: bank 9, 0s
+  read 2000/25492: bank 18009, 3s
+  read 4000/25492: bank 36009, 6s
+  read 6000/25492: bank 54009, 10s
+  read 8000/25492: bank 72009, 13s
+  read 10000/25492: bank 90009, 17s
+  read 12000/25492: bank 108009, 20s
+  read 14000/25492: bank 126009, 23s
+  read 16000/25492: bank 144009, 27s
+  read 18000/25492: bank 162009, 31s
+  read 20000/25492: bank 180009, 35s
+  read 22000/25492: bank 198009, 38s
+  read 24000/25492: bank 216009, 41s
+reads 25492; pairs with >=3 raw votes 3646; samples median nan
+SIMCHR20_DONE
+
+=== SIMULATED chr20 layout, v4 frozen, region chr20, 25492 reads (7568 region), threads 12 ===
+  read 0/25492: bank 3, 0s
+  read 2000/25492: bank 425914, 56s
+  read 4000/25492: bank 953131, 141s
+  read 6000/25492: bank 1525960, 241s
+  read 8000/25492: bank 2004777, 330s
+  read 10000/25492: bank 2319625, 393s
+  read 12000/25492: bank 2653385, 461s
+  read 14000/25492: bank 3074782, 546s
+  read 16000/25492: bank 3525437, 639s
+  read 18000/25492: bank 3825301, 705s
+  read 20000/25492: bank 4171652, 783s
+  read 22000/25492: bank 4525496, 862s
+  read 24000/25492: bank 4959986, 959s
+reads 25492; pairs with >=3 raw votes 163224; samples median 12807
+SIMCHR20_DONE

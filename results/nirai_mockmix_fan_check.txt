@@ -1,0 +1,29 @@
+
+=== fan-out check, mix r6: 368824 candidate pairs S>=0.4, true 351592 (95.3%); true overlap pairs in mix 543963; fan_i quantiles 25/50/75/90 true 16/27/45/69 false 17/31/48/73 ===
+  KPC2 queries       S>=0.5                                       reported 336710  precision  96.4%  recall 500-1k/1-2k/2-4k/4k+ 11/38/73/92
+  KPC2 queries       S>=1.0                                       reported 251428  precision  97.9%  recall 500-1k/1-2k/2-4k/4k+ 1/9/42/85
+  KPC2 queries       S>=2.0                                       reported 155961  precision  98.6%  recall 500-1k/1-2k/2-4k/4k+ 0/0/7/64
+  KPC2 queries       S>=0.4+0.2*log2(1+fan)  [human setting]      reported 213438  precision  98.3%  recall 500-1k/1-2k/2-4k/4k+ 1/6/27/77
+  KPC2 queries       S>=0.4+0.1*log2(1+fan)                       reported 272555  precision  97.8%  recall 500-1k/1-2k/2-4k/4k+ 4/17/50/87
+  KPC2 queries       S>=0.6+0.5*log2(1+fan)  [human 80% setting]  reported 101319  precision  98.9%  recall 500-1k/1-2k/2-4k/4k+ 0/0/3/43
+  S. aureus queries  S>=0.5                                       reported   6747  precision  84.7%  recall 500-1k/1-2k/2-4k/4k+ 19/56/85/95
+  S. aureus queries  S>=1.0                                       reported   3742  precision  90.8%  recall 500-1k/1-2k/2-4k/4k+ 2/19/60/92
+  S. aureus queries  S>=2.0                                       reported   1841  precision  94.0%  recall 500-1k/1-2k/2-4k/4k+ 0/1/17/77
+  S. aureus queries  S>=0.4+0.2*log2(1+fan)  [human setting]      reported   4039  precision  92.3%  recall 500-1k/1-2k/2-4k/4k+ 5/24/62/92
+  S. aureus queries  S>=0.4+0.1*log2(1+fan)                       reported   5335  precision  89.5%  recall 500-1k/1-2k/2-4k/4k+ 11/41/77/94
+  S. aureus queries  S>=0.6+0.5*log2(1+fan)  [human 80% setting]  reported   1861  precision  96.6%  recall 500-1k/1-2k/2-4k/4k+ 0/3/20/73
+
+=== fan-out check, mix r20: 431496 candidate pairs S>=0.4, true 409897 (95.0%); true overlap pairs in mix 698661; fan_i quantiles 25/50/75/90 true 14/25/43/67 false 17/32/47/73 ===
+  KPC2 queries       S>=0.5                                       reported 337977  precision  96.4%  recall 500-1k/1-2k/2-4k/4k+ 11/38/73/93
+  KPC2 queries       S>=1.0                                       reported 252251  precision  97.9%  recall 500-1k/1-2k/2-4k/4k+ 1/9/42/85
+  KPC2 queries       S>=2.0                                       reported 156385  precision  98.6%  recall 500-1k/1-2k/2-4k/4k+ 0/0/7/64
+  KPC2 queries       S>=0.4+0.2*log2(1+fan)  [human setting]      reported 214092  precision  98.3%  recall 500-1k/1-2k/2-4k/4k+ 1/6/27/77
+  KPC2 queries       S>=0.4+0.1*log2(1+fan)                       reported 273380  precision  97.8%  recall 500-1k/1-2k/2-4k/4k+ 4/17/50/87
+  KPC2 queries       S>=0.6+0.5*log2(1+fan)  [human 80% setting]  reported 101503  precision  98.9%  recall 500-1k/1-2k/2-4k/4k+ 0/0/3/43
+  S. aureus queries  S>=0.5                                       reported  60012  precision  92.6%  recall 500-1k/1-2k/2-4k/4k+ 13/45/79/96
+  S. aureus queries  S>=1.0                                       reported  34838  precision  94.9%  recall 500-1k/1-2k/2-4k/4k+ 1/13/52/91
+  S. aureus queries  S>=2.0                                       reported  17081  precision  96.8%  recall 500-1k/1-2k/2-4k/4k+ 0/0/12/74
+  S. aureus queries  S>=0.4+0.2*log2(1+fan)  [human setting]      reported  31780  precision  96.2%  recall 500-1k/1-2k/2-4k/4k+ 2/11/44/88
+  S. aureus queries  S>=0.4+0.1*log2(1+fan)                       reported  44698  precision  94.8%  recall 500-1k/1-2k/2-4k/4k+ 6/26/64/93
+  S. aureus queries  S>=0.6+0.5*log2(1+fan)  [human 80% setting]  reported  12155  precision  98.3%  recall 500-1k/1-2k/2-4k/4k+ 0/1/7/54
+FANCHECK_DONE

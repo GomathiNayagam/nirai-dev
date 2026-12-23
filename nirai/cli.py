@@ -15,6 +15,8 @@ def main(argv=None):
     g.add_argument("--keep", type=float, default=None, help="label-free per-run threshold: keep this fraction of reads (e.g. 0.98). Overrides --threshold")
     g.add_argument("--warmup", type=int, default=300, help="with --keep: reads scored before the first decision (decisions then released)")
     g.add_argument("--no-rolling", action="store_true", help="with --keep: do not update the threshold along the run")
+    g.add_argument("--anchor", choices=["quantile", "median"], default="quantile", help="with --keep: 'quantile' (default) cuts at the (1-keep) quantile of recent scores; 'median' cuts at the recent median minus a fixed offset, so it still catches fails when quality really degrades")
+    g.add_argument("--offset-warmup", type=int, default=3000, help="with --anchor median: reads used to learn the offset")
     r = sub.add_parser("triage", help="redundancy triage from an online Rawsamble/RawHash2 PAF (reads in arrival order)")
     r.add_argument("--paf", required=True); r.add_argument("-D", type=int, default=5, help="wanted same-strand depth"); r.add_argument("--tau", type=float, default=0.25)
     r.add_argument("--window", type=int, default=1000)
@@ -36,7 +38,7 @@ def main(argv=None):
             o.write("read_id\tscore\tdecision\n")
             if a.keep:
                 from .gate import CalibratedGate
-                cg = CalibratedGate(a.keep, a.warmup, rolling=not a.no_rolling); stream = (x for rid, s, _ in score_pod5(m, a.pod5, -1e9) for x in cg.push(rid, s))
+                cg = CalibratedGate(a.keep, a.warmup, rolling=not a.no_rolling, anchor=a.anchor, offset_warmup=a.offset_warmup); stream = (x for rid, s, _ in score_pod5(m, a.pod5, -1e9) for x in cg.push(rid, s))
                 import itertools
                 for rid, s, d in itertools.chain(stream, cg.flush()):
                     o.write(f"{rid}\t{s:.4f}\t{d}\n"); n += 1; k += d == "skip"

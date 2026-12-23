@@ -7,7 +7,7 @@ usage: hg002_zeroshot_pairs.py [CHROM] [DISTR] [NFILES] -> results/nirai_seeder_
 import os, sys, re, glob, time, pickle, collections, numpy as np, pod5, torch
 sys.path.append(os.path.expanduser('~/rawsamble_work/pylibs')); import faiss
 CHROM = sys.argv[1] if len(sys.argv) > 1 else 'chr20'; DISTR = float(sys.argv[2]) if len(sys.argv) > 2 else 0.1; NF = int(sys.argv[3]) if len(sys.argv) > 3 else 10 ** 9
-TH = int(os.environ.get('THREADS', 20)); torch.set_num_threads(TH); faiss.omp_set_num_threads(TH); CH = 2000; STRIDE = int(os.environ.get('STRIDE', 500)); K = 10; KEEP = 5; V = 3; TOL = 0.1; rng = np.random.default_rng(0)
+TH = int(os.environ.get('THREADS', 20)); torch.set_num_threads(TH); faiss.omp_set_num_threads(TH); CH = 2000; STRIDE = int(os.environ.get('STRIDE', 500)); RUNONCE = os.environ.get('RUNONCE') == '1'; K = 10; KEEP = 5; V = 3; TOL = 0.1; rng = np.random.default_rng(0)
 LAB = '/data/nirai/hg002_labels_0428/'; POD = '/data/nirai/hg002_0428/pod5_pass/'; ENC = os.path.expanduser('~/rawsamble_work/melb2/moves/' + os.environ.get('ENC', 'overlap_enc_v2.pt'))
 OUT = open(os.path.expanduser('~/thusumbu_repo/results/nirai_seeder_hg002_zeroshot.txt'), 'a')
 def P(*a):
@@ -51,9 +51,17 @@ for fi, lf in enumerate(files):
             r = str(rec.read_id); v = lab[r]; n += 1; x = rec.signal.astype(np.float32); m = np.median(x); x = np.clip((x - m) / (1.4826 * np.median(np.abs(x - m)) + 1e-6), -4, 4).astype(np.float32)
             ext.append((v['chrom'], v['strand'], int(v['ref'].min()), int(v['ref'].max()))); inreg.append(v['chrom'] == CHROM); tot_len.append(len(x))
             if v['chrom'] == CHROM: nreg_bases += int(v['ref'].max() - v['ref'].min())
-            cs = np.arange(CH // 2, len(x) - CH // 2, STRIDE)
-            if len(cs) == 0: continue
-            with torch.no_grad(): E = net(torch.tensor(np.stack([x[c - CH // 2: c + CH // 2] for c in cs]))[:, None]).numpy()
+            if RUNONCE:   # option-3 test: frozen v4 conv stack run once per read, windows pooled from frame features (stride 480)
+                if len(x) < 2016: continue
+                with torch.no_grad():
+                    f = net.f[:15](torch.tensor(x.astype(np.float32))[None, None])[0]; st = [a for a in range(0, f.shape[1] - 63 + 1, 15) if a * 32 + CH <= len(x)]
+                    if not st: continue
+                    w = torch.stack([torch.nn.functional.adaptive_avg_pool1d(f[:, a:a + 63][None], 8)[0].flatten() for a in st]); cs = np.array(st) * 32 + CH // 2
+                    E = torch.nn.functional.normalize(net.f[17](w), dim=1).numpy()
+            else:
+                cs = np.arange(CH // 2, len(x) - CH // 2, STRIDE)
+                if len(cs) == 0: continue
+                with torch.no_grad(): E = net(torch.tensor(np.stack([x[c - CH // 2: c + CH // 2] for c in cs]))[:, None]).numpy()
             if index.ntotal:
                 S, I = index.search(E, K); votes = collections.defaultdict(list)
                 for qi in range(len(cs)):

@@ -1,0 +1,82 @@
+
+=== KPC2 pooled 31422 reads, v4 zero-shot: signals loaded 31422; exact search stride 500, blocks of 400 ===
+  block 0/78: bank 76673 chunks, pairs crowd-ON 0 OFF 0
+  block 5/78: bank 510354 chunks, pairs crowd-ON 2778 OFF 4660
+  block 10/78: bank 954162 chunks, pairs crowd-ON 10280 OFF 13372
+  block 15/78: bank 1422352 chunks, pairs crowd-ON 22058 OFF 26207
+  block 20/78: bank 1862940 chunks, pairs crowd-ON 37626 OFF 42985
+  block 25/78: bank 2315705 chunks, pairs crowd-ON 56308 OFF 63207
+  block 30/78: bank 2781674 chunks, pairs crowd-ON 79342 OFF 88084
+  block 35/78: bank 3206518 chunks, pairs crowd-ON 103597 OFF 114460
+  block 40/78: bank 3622144 chunks, pairs crowd-ON 131217 OFF 144483
+  block 45/78: bank 4062420 chunks, pairs crowd-ON 162526 OFF 178807
+  block 50/78: bank 4497608 chunks, pairs crowd-ON 196084 OFF 215344
+  block 55/78: bank 4921889 chunks, pairs crowd-ON 231871 OFF 254677
+  block 60/78: bank 5298789 chunks, pairs crowd-ON 268031 OFF 294411
+  block 65/78: bank 5701288 chunks, pairs crowd-ON 306545 OFF 336902
+  block 70/78: bank 6119594 chunks, pairs crowd-ON 347347 OFF 382236
+  block 75/78: bank 6526089 chunks, pairs crowd-ON 389783 OFF 428846
+pairs per arm: old rule (sim>=0.85, chain>=3, crowd ON): 208591; score>=0.5 (crowd ON): 343033; score>=1.0 (crowd ON): 255804; adaptive S>=0.4+0.2*log2(1+fan_i) (crowd ON): 217062; score>=0.5 (crowd OFF): 372679
+31222 reads with basecalls, 271 Mb
+(reference: all reads 271 Mb 44.6x SNP F1 99.97 indel F1 92.41; v2 + 0.85 numbers in nirai_triage_seeder_payoff_kpc2.txt)
+-- v4 old rule (sim>=0.85, chain>=3, crowd ON), D=3: chosen 68.3% of reads, saving 52.9% of bases
+  seeder                       127 Mb  depth  19.6x | SNP F1  99.97 | indel P  85.62 R  81.55 F1  83.54
+  first-come, same bases       127 Mb  depth  20.9x | SNP F1  99.98 | indel P  89.38 R  85.12 F1  87.20
+  random, same bases (mean 2)   127 Mb  depth  20.9x | SNP F1  99.97 | indel F1  88.03
+-- v4 score>=0.5 (crowd ON), D=3: chosen 56.2% of reads, saving 62.3% of bases
+  seeder                       102 Mb  depth  15.2x | SNP F1  99.97 | indel P  84.47 R  80.95 F1  82.67
+  first-come, same bases       102 Mb  depth  16.7x | SNP F1  99.96 | indel P  86.79 R  82.14 F1  84.40
+  random, same bases (mean 2)   102 Mb  depth  16.9x | SNP F1  99.92 | indel F1  84.84
+-- v4 score>=1.0 (crowd ON), D=3: chosen 62.7% of reads, saving 59.1% of bases
+  seeder                       111 Mb  depth  16.7x | SNP F1  99.97 | indel P  85.19 R  82.14 F1  83.64
+  first-come, same bases       111 Mb  depth  18.2x | SNP F1  99.97 | indel P  87.65 R  84.52 F1  86.06
+  random, same bases (mean 2)   111 Mb  depth  18.3x | SNP F1  99.97 | indel F1  87.78
+-- v4 adaptive S>=0.4+0.2*log2(1+fan_i) (crowd ON), D=3: chosen 64.6% of reads, saving 56.1% of bases
+  seeder                       119 Mb  depth  18.1x | SNP F1  99.97 | indel P  85.28 R  82.74 F1  83.99
+  first-come, same bases       119 Mb  depth  19.5x | SNP F1  99.97 | indel P  88.68 R  83.93 F1  86.24
+  random, same bases (mean 2)   119 Mb  depth  19.6x | SNP F1  99.97 | indel F1  85.31
+-- v4 score>=0.5 (crowd OFF), D=3: chosen 55.2% of reads, saving 62.7% of bases
+  seeder                       101 Mb  depth  15.0x | SNP F1  99.96 | indel P  86.34 R  82.74 F1  84.50
+  first-come, same bases       101 Mb  depth  16.5x | SNP F1  99.96 | indel P  87.74 R  80.95 F1  84.21
+  random, same bases (mean 2)   101 Mb  depth  16.7x | SNP F1  99.95 | indel F1  85.04
+-- v4 old rule (sim>=0.85, chain>=3, crowd ON), D=5: chosen 74.4% of reads, saving 42.8% of bases
+  seeder                       155 Mb  depth  24.3x | SNP F1  99.98 | indel P  94.74 R  85.71 F1  90.00
+  first-come, same bases       155 Mb  depth  25.5x | SNP F1  99.98 | indel P  92.90 R  85.71 F1  89.16
+  random, same bases (mean 2)   155 Mb  depth  25.5x | SNP F1  99.97 | indel F1  88.75
+-- v4 score>=0.5 (crowd ON), D=5: chosen 61.5% of reads, saving 53.1% of bases
+  seeder                       127 Mb  depth  19.5x | SNP F1  99.98 | indel P  88.89 R  85.71 F1  87.27
+  first-come, same bases       127 Mb  depth  20.9x | SNP F1  99.98 | indel P  89.38 R  85.12 F1  87.20
+  random, same bases (mean 2)   127 Mb  depth  20.9x | SNP F1  99.97 | indel F1  87.90
+-- v4 score>=1.0 (crowd ON), D=5: chosen 68.2% of reads, saving 49.4% of bases
+  seeder                       137 Mb  depth  21.2x | SNP F1  99.98 | indel P  93.55 R  86.31 F1  89.78
+  first-come, same bases       137 Mb  depth  22.5x | SNP F1  99.98 | indel P  90.51 R  85.12 F1  87.73
+  random, same bases (mean 2)   137 Mb  depth  22.5x | SNP F1  99.97 | indel F1  88.91
+-- v4 adaptive S>=0.4+0.2*log2(1+fan_i) (crowd ON), D=5: chosen 70.5% of reads, saving 45.8% of bases
+  seeder                       147 Mb  depth  22.9x | SNP F1  99.98 | indel P  94.19 R  86.90 F1  90.40
+  first-come, same bases       147 Mb  depth  24.1x | SNP F1  99.98 | indel P  93.46 R  85.12 F1  89.10
+  random, same bases (mean 2)   147 Mb  depth  24.1x | SNP F1  99.97 | indel F1  88.41
+-- v4 score>=0.5 (crowd OFF), D=5: chosen 60.5% of reads, saving 52.7% of bases
+  seeder                       128 Mb  depth  19.7x | SNP F1  99.98 | indel P  86.75 R  85.71 F1  86.23
+  first-come, same bases       128 Mb  depth  21.0x | SNP F1  99.98 | indel P  88.82 R  85.12 F1  86.93
+  random, same bases (mean 2)   128 Mb  depth  21.1x | SNP F1  99.97 | indel F1  87.29
+-- v4 old rule (sim>=0.85, chain>=3, crowd ON), D=10: chosen 86.0% of reads, saving 24.2% of bases
+  seeder                       205 Mb  depth  33.1x | SNP F1  99.97 | indel P  97.99 R  86.90 F1  92.11
+  first-come, same bases       205 Mb  depth  33.7x | SNP F1  99.97 | indel P  96.03 R  86.31 F1  90.91
+  random, same bases (mean 2)   205 Mb  depth  33.8x | SNP F1  99.97 | indel F1  91.34
+-- v4 score>=0.5 (crowd ON), D=10: chosen 73.9% of reads, saving 34.7% of bases
+  seeder                       177 Mb  depth  28.2x | SNP F1  99.97 | indel P  98.03 R  88.69 F1  93.12
+  first-come, same bases       177 Mb  depth  29.1x | SNP F1  99.98 | indel P  94.77 R  86.31 F1  90.34
+  random, same bases (mean 2)   177 Mb  depth  29.1x | SNP F1  99.97 | indel F1  91.45
+-- v4 score>=1.0 (crowd ON), D=10: chosen 80.4% of reads, saving 30.2% of bases
+  seeder                       189 Mb  depth  30.3x | SNP F1  99.97 | indel P  98.01 R  88.10 F1  92.79
+  first-come, same bases       189 Mb  depth  31.1x | SNP F1  99.98 | indel P  96.05 R  86.90 F1  91.25
+  random, same bases (mean 2)   189 Mb  depth  31.1x | SNP F1  99.97 | indel F1  90.17
+-- v4 adaptive S>=0.4+0.2*log2(1+fan_i) (crowd ON), D=10: chosen 83.5% of reads, saving 25.9% of bases
+  seeder                       201 Mb  depth  32.3x | SNP F1  99.97 | indel P  98.00 R  87.50 F1  92.45
+  first-come, same bases       201 Mb  depth  33.0x | SNP F1  99.98 | indel P  96.05 R  86.90 F1  91.25
+  random, same bases (mean 2)   201 Mb  depth  33.1x | SNP F1  99.97 | indel F1  91.51
+-- v4 score>=0.5 (crowd OFF), D=10: chosen 72.9% of reads, saving 34.0% of bases
+  seeder                       179 Mb  depth  28.6x | SNP F1  99.97 | indel P  97.35 R  87.50 F1  92.16
+  first-come, same bases       179 Mb  depth  29.4x | SNP F1  99.98 | indel P  95.42 R  86.90 F1  90.97
+  random, same bases (mean 2)   179 Mb  depth  29.4x | SNP F1  99.97 | indel F1  89.86
+KPC2_V4_PAYOFF_DONE

@@ -1,0 +1,9 @@
+
+=== KPC2 assembly check (v4 zero-shot), Flye nano-hq, reference 5.66 Mb ===
+all reads                          273.0 Mb reads | contigs   4  total  5.72 Mb  N50  5.40 Mb | reference covered 100.0%  identity 99.968%
+v4 old rule 0.85, D=5              154.8 Mb reads | contigs   8  total  5.76 Mb  N50  5.40 Mb | reference covered 100.0%  identity 99.990%
+v4 score>=0.5, D=5                 126.9 Mb reads | contigs  12  total  6.13 Mb  N50  5.40 Mb | reference covered 100.0%  identity 99.996%
+  first-come, same bases           126.9 Mb reads | contigs   4  total  5.66 Mb  N50  5.40 Mb | reference covered 100.0%  identity 99.991%
+  random, same bases               126.9 Mb reads | contigs   4  total  5.66 Mb  N50  5.40 Mb | reference covered 100.0%  identity 99.988%
+v4 adaptive fan-out, D=5           146.8 Mb reads | contigs  13  total  6.17 Mb  N50  5.40 Mb | reference covered 100.0%  identity 99.985%
+ASSEMBLY_DONE

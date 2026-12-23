@@ -1,0 +1,42 @@
+
+=== depth-normalised fan rule, fit on human only, precision floor 70.0% ===
+human-real: pairs 5086, median fan 3, median normalised fan 3.00
+human-sim: pairs 16396, median fan 10, median normalised fan 5.33
+r6-KPC2: pairs 360944, median fan 27, median normalised fan 1.86
+r6-Saur: pairs 7880, median fan 6, median normalised fan 0.43
+r20-KPC2: pairs 362305, median fan 27, median normalised fan 2.26
+r20-Saur: pairs 69191, median fan 13, median normalised fan 1.07
+best [nf] on human: (np.float64(71.15020536516494), 0.8, 0.5)
+  nf T=0.8 a=0.5  human-real   reported   1233 precision  81.8%  recall 500-1k/1-2k/2-4k/4k+ 0/3/27/77
+  nf T=0.8 a=0.5  human-sim    reported   2770 precision  73.6%  recall 500-1k/1-2k/2-4k/4k+ 24/58/83/97
+  nf T=0.8 a=0.5  r6-KPC2      reported 193751 precision  98.7%  recall 500-1k/1-2k/2-4k/4k+ 0/4/21/73
+  nf T=0.8 a=0.5  r6-Saur      reported   3503 precision  92.9%  recall 500-1k/1-2k/2-4k/4k+ 2/17/56/91
+  nf T=0.8 a=0.5  r20-KPC2     reported 185947 precision  98.7%  recall 500-1k/1-2k/2-4k/4k+ 0/3/18/71
+  nf T=0.8 a=0.5  r20-Saur     reported  26446 precision  97.2%  recall 500-1k/1-2k/2-4k/4k+ 1/7/34/84
+best [fan] on human: (np.float64(76.80272108843538), 0.4, 0.5)
+  fan T=0.4 a=0.5  human-real   reported   1462 precision  79.8%  recall 500-1k/1-2k/2-4k/4k+ 2/7/41/83
+  fan T=0.4 a=0.5  human-sim    reported   2903 precision  76.2%  recall 500-1k/1-2k/2-4k/4k+ 31/64/86/97
+  fan T=0.4 a=0.5  r6-KPC2      reported 111744 precision  98.8%  recall 500-1k/1-2k/2-4k/4k+ 0/0/4/47
+  fan T=0.4 a=0.5  r6-Saur      reported   2148 precision  96.1%  recall 500-1k/1-2k/2-4k/4k+ 1/5/27/77
+  fan T=0.4 a=0.5  r20-KPC2     reported 111877 precision  98.9%  recall 500-1k/1-2k/2-4k/4k+ 0/0/4/47
+  fan T=0.4 a=0.5  r20-Saur     reported  14208 precision  98.1%  recall 500-1k/1-2k/2-4k/4k+ 0/1/10/60
+reference rules (no fan):
+  S>=0.5  human-real   reported   3659 precision  44.7%  recall 10/38/82/90
+  S>=0.5  human-sim    reported  13257 precision  21.7%  recall 57/79/93/100
+  S>=0.5  r6-KPC2      reported 336710 precision  96.4%  recall 11/38/73/92
+  S>=0.5  r6-Saur      reported   6747 precision  84.7%  recall 19/56/85/95
+  S>=0.5  r20-KPC2     reported 337977 precision  96.4%  recall 11/38/73/93
+  S>=0.5  r20-Saur     reported  60012 precision  92.6%  recall 13/45/79/96
+  S>=1.0  human-real   reported   1691 precision  72.2%  recall 1/10/50/85
+  S>=1.0  human-sim    reported   5865 precision  41.1%  recall 42/69/89/99
+  S>=1.0  r6-KPC2      reported 251428 precision  97.9%  recall 1/9/42/85
+  S>=1.0  r6-Saur      reported   3742 precision  90.8%  recall 2/19/60/92
+  S>=1.0  r20-KPC2     reported 252251 precision  97.9%  recall 1/9/42/85
+  S>=1.0  r20-Saur     reported  34838 precision  94.9%  recall 1/13/52/91
+  S>=2.0  human-real   reported   1099 precision  81.9%  recall 0/1/17/72
+  S>=2.0  human-sim    reported   2822 precision  66.8%  recall 19/52/82/97
+  S>=2.0  r6-KPC2      reported 155961 precision  98.6%  recall 0/0/7/64
+  S>=2.0  r6-Saur      reported   1841 precision  94.0%  recall 0/1/17/77
+  S>=2.0  r20-KPC2     reported 156385 precision  98.6%  recall 0/0/7/64
+  S>=2.0  r20-Saur     reported  17081 precision  96.8%  recall 0/0/12/74
+FANNORM_DONE

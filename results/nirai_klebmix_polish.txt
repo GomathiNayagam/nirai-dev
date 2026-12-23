@@ -1,0 +1,11 @@
+
+=== polishing (dorado polish 2.1.2, CPU, --bacteria, model hac@v5.0.0 polish_rl) of Flye drafts; kleb_r20 pathogen reads, labelled ===
+ALL reads                          contigs 4->4, errors per 100 kb: 2.0 -> 1.5, ref covered 95.3->95.3%
+D=5 triage (all pairs)             contigs 6->6, errors per 100 kb: 22.0 -> 8.4, ref covered 95.3->95.3%
+D=5 first-come, same bases         contigs 4->4, errors per 100 kb: 15.7 -> 8.1, ref covered 95.2->95.3%
+D=5 random, same bases             contigs 4->4, errors per 100 kb: 16.1 -> 8.0, ref covered 95.3->95.3%
+D=5 same-species oracle            contigs 4->4, errors per 100 kb: 2.1 -> 0.7, ref covered 95.3->95.3%
+D=10 triage (all pairs)            contigs 4->4, errors per 100 kb: 2.6 -> 0.7, ref covered 95.3->95.3%
+D=10 first-come                    contigs 4->4, errors per 100 kb: 3.2 -> 1.2, ref covered 95.3->95.3%
+D=10 random                        contigs 4->4, errors per 100 kb: 2.7 -> 1.0, ref covered 95.3->95.3%
+POLISH_DONE

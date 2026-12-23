@@ -1,0 +1,22 @@
+
+=== fixed score threshold (v4_mix); candidate pairs 105642; votes /data/nirai/mix/votes_sim70.pkl ===
+(P = precision %, R = recall % at overlap 500-1k / 1-2k / 2-4k / 4k+)
+cutoff0.85 V=3     bacteria(M1): P 99.4 R 2/8/26/57 | KPC2(K2,K3): P 99.1 R 4/11/35/76 | human(H4,H5): P 83.2 R 2/10/26/64
+score>=0.5         bacteria(M1): P 99.4 R 13/43/80/96 | KPC2(K2,K3): P 98.8 R 18/56/87/98 | human(H4,H5): P 83.2 R 14/50/85/97
+score>=0.75        bacteria(M1): P 99.7 R 4/22/64/93 | KPC2(K2,K3): P 99.0 R 6/33/76/97 | human(H4,H5): P 82.7 R 4/31/75/96
+score>=1.0         bacteria(M1): P 99.8 R 1/11/47/88 | KPC2(K2,K3): P 99.1 R 2/18/62/96 | human(H4,H5): P 82.1 R 1/16/58/95
+score>=1.5         bacteria(M1): P 99.9 R 0/2/22/73 | KPC2(K2,K3): P 99.3 R 0/4/36/91 | human(H4,H5): P 81.3 R 0/4/34/91
+score>=2.0         bacteria(M1): P 99.9 R 0/0/8/57 | KPC2(K2,K3): P 99.4 R 0/1/17/84 | human(H4,H5): P 81.7 R 0/1/20/87
+score>=3.0         bacteria(M1): P 99.9 R 0/0/1/28 | KPC2(K2,K3): P 99.4 R 0/0/2/60 | human(H4,H5): P 83.7 R 0/0/4/57
+MIXCHAIN_DONE
+
+=== fixed score threshold (v4_yeast); candidate pairs 23094; votes /data/nirai/mix/votes_yeast_v4.pkl ===
+(P = precision %, R = recall % at overlap 500-1k / 1-2k / 2-4k / 4k+)
+cutoff0.85 V=3     yeast(Y6): P 99.4 R 4/14/37/71
+score>=0.5         yeast(Y6): P 99.2 R 19/58/87/98
+score>=0.75        yeast(Y6): P 99.3 R 7/37/76/96
+score>=1.0         yeast(Y6): P 99.4 R 2/21/63/94
+score>=1.5         yeast(Y6): P 99.5 R 0/5/37/86
+score>=2.0         yeast(Y6): P 99.6 R 0/1/18/74
+score>=3.0         yeast(Y6): P 99.8 R 0/0/2/39
+MIXCHAIN_DONE

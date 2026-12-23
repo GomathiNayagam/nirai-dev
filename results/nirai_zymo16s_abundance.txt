@@ -1,0 +1,358 @@
+
+=== Zymo 16S, barcode04, first 6000 labelled reads in arrival order, D in [5, 20], crowd filter 1 ===
+  400/6000
+all reads: 6000 reads; L1 vs certificate 28.9
+species        certificate  all-reads
+  Pseudomonas_aeruginosa       4.2      3.3
+  Escherichia_coli            10.1      5.6
+  Salmonella_enterica         10.4      6.5
+  Lactobacillus_fermentum     18.4     13.4
+  Enterococcus_faecalis        9.9      9.7
+  Staphylococcus_aureus       15.5     17.3
+  Listeria_monocytogenes      14.1     14.4
+  Bacillus_subtilis           17.4     29.7
+
+-- D=5: kept 5992 reads (99.9%), 99.9% of bases (skipped 0.1%)
+   abundance error (sum of |diff|, points): kept-only vs all-reads 0.2; corrected vs all-reads 0.0; kept-only vs certificate 28.8; corrected vs certificate 28.9; all-reads vs certificate 28.9
+   skipped reads: species assigned from partners wrong for 1; no kept partner found for 0 of 8
+   species                   certificate all-reads kept-only corrected
+   Pseudomonas_aeruginosa         4.2       3.3       3.3       3.3
+   Escherichia_coli              10.1       5.6       5.6       5.6
+   Salmonella_enterica           10.4       6.5       6.6       6.5
+   Lactobacillus_fermentum       18.4      13.4      13.4      13.4
+   Enterococcus_faecalis          9.9       9.7       9.7       9.7
+   Staphylococcus_aureus         15.5      17.3      17.2      17.3
+   Listeria_monocytogenes        14.1      14.4      14.4      14.4
+   Bacillus_subtilis             17.4      29.7      29.8      29.7
+
+-- D=20: kept 6000 reads (100.0%), 100.0% of bases (skipped 0.0%)
+   abundance error (sum of |diff|, points): kept-only vs all-reads 0.0; corrected vs all-reads 0.0; kept-only vs certificate 28.9; corrected vs certificate 28.9; all-reads vs certificate 28.9
+   skipped reads: species assigned from partners wrong for 0; no kept partner found for 0 of 0
+   species                   certificate all-reads kept-only corrected
+   Pseudomonas_aeruginosa         4.2       3.3       3.3       3.3
+   Escherichia_coli              10.1       5.6       5.6       5.6
+   Salmonella_enterica           10.4       6.5       6.5       6.5
+   Lactobacillus_fermentum       18.4      13.4      13.4      13.4
+   Enterococcus_faecalis          9.9       9.7       9.7       9.7
+   Staphylococcus_aureus         15.5      17.3      17.3      17.3
+   Listeria_monocytogenes        14.1      14.4      14.4      14.4
+   Bacillus_subtilis             17.4      29.7      29.7      29.7
+ZYMOEND
+
+=== Zymo 16S, barcode04, first 6000 labelled reads in arrival order, D in [5, 20], crowd filter 0 ===
+  400/6000
+all reads: 6000 reads; L1 vs certificate 28.9
+species        certificate  all-reads
+  Pseudomonas_aeruginosa       4.2      3.3
+  Escherichia_coli            10.1      5.6
+  Salmonella_enterica         10.4      6.5
+  Lactobacillus_fermentum     18.4     13.4
+  Enterococcus_faecalis        9.9      9.7
+  Staphylococcus_aureus       15.5     17.3
+  Listeria_monocytogenes      14.1     14.4
+  Bacillus_subtilis           17.4     29.7
+
+-- D=5: kept 5990 reads (99.8%), 99.8% of bases (skipped 0.2%)
+   abundance error (sum of |diff|, points): kept-only vs all-reads 0.2; corrected vs all-reads 0.0; kept-only vs certificate 28.9; corrected vs certificate 28.9; all-reads vs certificate 28.9
+   skipped reads: species assigned from partners wrong for 1; no kept partner found for 0 of 10
+   species                   certificate all-reads kept-only corrected
+   Pseudomonas_aeruginosa         4.2       3.3       3.3       3.3
+   Escherichia_coli              10.1       5.6       5.6       5.6
+   Salmonella_enterica           10.4       6.5       6.6       6.5
+   Lactobacillus_fermentum       18.4      13.4      13.4      13.4
+   Enterococcus_faecalis          9.9       9.7       9.7       9.7
+   Staphylococcus_aureus         15.5      17.3      17.2      17.3
+   Listeria_monocytogenes        14.1      14.4      14.4      14.4
+   Bacillus_subtilis             17.4      29.7      29.8      29.7
+
+-- D=20: kept 6000 reads (100.0%), 100.0% of bases (skipped 0.0%)
+   abundance error (sum of |diff|, points): kept-only vs all-reads 0.0; corrected vs all-reads 0.0; kept-only vs certificate 28.9; corrected vs certificate 28.9; all-reads vs certificate 28.9
+   skipped reads: species assigned from partners wrong for 0; no kept partner found for 0 of 0
+   species                   certificate all-reads kept-only corrected
+   Pseudomonas_aeruginosa         4.2       3.3       3.3       3.3
+   Escherichia_coli              10.1       5.6       5.6       5.6
+   Salmonella_enterica           10.4       6.5       6.5       6.5
+   Lactobacillus_fermentum       18.4      13.4      13.4      13.4
+   Enterococcus_faecalis          9.9       9.7       9.7       9.7
+   Staphylococcus_aureus         15.5      17.3      17.3      17.3
+   Listeria_monocytogenes        14.1      14.4      14.4      14.4
+   Bacillus_subtilis             17.4      29.7      29.7      29.7
+ZYMOEND
+
+=== Zymo 16S, barcode04, first 6000 labelled reads in arrival order, D in [5, 20, 50], crowd filter 0, K 10, RANK 3 ===
+  400/6000
+all reads: 6000 reads; L1 vs certificate 28.9
+species        certificate  all-reads
+  Pseudomonas_aeruginosa       4.2      3.3
+  Escherichia_coli            10.1      5.6
+  Salmonella_enterica         10.4      6.5
+  Lactobacillus_fermentum     18.4     13.4
+  Enterococcus_faecalis        9.9      9.7
+  Staphylococcus_aureus       15.5     17.3
+  Listeria_monocytogenes      14.1     14.4
+  Bacillus_subtilis           17.4     29.7
+
+-- D=5: kept 3674 reads (61.2%), 60.8% of bases (skipped 39.2%)
+   abundance error (sum of |diff|, points): kept-only vs all-reads 7.0; corrected vs all-reads 0.8; kept-only vs certificate 24.5; corrected vs certificate 29.5; all-reads vs certificate 28.9
+   skipped reads: species assigned from partners wrong for 46; no kept partner found for 0 of 2326
+   species                   certificate all-reads kept-only corrected
+   Pseudomonas_aeruginosa         4.2       3.3       4.1       3.4
+   Escherichia_coli              10.1       5.6       6.1       5.4
+   Salmonella_enterica           10.4       6.5       6.5       6.5
+   Lactobacillus_fermentum       18.4      13.4      14.2      13.4
+   Enterococcus_faecalis          9.9       9.7      11.1       9.6
+   Staphylococcus_aureus         15.5      17.3      16.6      17.2
+   Listeria_monocytogenes        14.1      14.4      14.6      14.4
+   Bacillus_subtilis             17.4      29.7      26.9      30.1
+
+-- D=20: kept 5250 reads (87.5%), 87.3% of bases (skipped 12.7%)
+   abundance error (sum of |diff|, points): kept-only vs all-reads 3.8; corrected vs all-reads 0.3; kept-only vs certificate 26.4; corrected vs certificate 28.9; all-reads vs certificate 28.9
+   skipped reads: species assigned from partners wrong for 9; no kept partner found for 0 of 750
+   species                   certificate all-reads kept-only corrected
+   Pseudomonas_aeruginosa         4.2       3.3       3.8       3.4
+   Escherichia_coli              10.1       5.6       5.8       5.6
+   Salmonella_enterica           10.4       6.5       6.5       6.5
+   Lactobacillus_fermentum       18.4      13.4      13.8      13.4
+   Enterococcus_faecalis          9.9       9.7      10.4       9.7
+   Staphylococcus_aureus         15.5      17.3      16.9      17.2
+   Listeria_monocytogenes        14.1      14.4      14.6      14.4
+   Bacillus_subtilis             17.4      29.7      28.2      29.9
+
+-- D=50: kept 5940 reads (99.0%), 99.0% of bases (skipped 1.0%)
+   abundance error (sum of |diff|, points): kept-only vs all-reads 0.9; corrected vs all-reads 0.0; kept-only vs certificate 28.3; corrected vs certificate 28.9; all-reads vs certificate 28.9
+   skipped reads: species assigned from partners wrong for 1; no kept partner found for 0 of 60
+   species                   certificate all-reads kept-only corrected
+   Pseudomonas_aeruginosa         4.2       3.3       3.4       3.3
+   Escherichia_coli              10.1       5.6       5.6       5.6
+   Salmonella_enterica           10.4       6.5       6.6       6.5
+   Lactobacillus_fermentum       18.4      13.4      13.5      13.4
+   Enterococcus_faecalis          9.9       9.7       9.8       9.7
+   Staphylococcus_aureus         15.5      17.3      17.3      17.3
+   Listeria_monocytogenes        14.1      14.4      14.5      14.4
+   Bacillus_subtilis             17.4      29.7      29.3      29.8
+ZYMOEND
+
+=== Zymo 16S, barcode (rep 1), first 30000 labelled reads in arrival order, D in [5, 10, 20, 50], crowd filter 0, K 10, RANK 3 ===
+  400/30000
+  8400/30000
+  16400/30000
+  24400/30000
+front end (encoder+search+index, K=50) 682 s for 30000 reads = 0.023 s/read
+total 657 M samples -> Dorado fast 782 s, hac 11836 s on 4 cores
+all reads: 30000 reads; L1 vs certificate 28.6
+species        certificate  all-reads
+  Pseudomonas_aeruginosa       4.2      3.8
+  Escherichia_coli            10.1      5.7
+  Salmonella_enterica         10.4      5.9
+  Lactobacillus_fermentum     18.4     13.6
+  Enterococcus_faecalis        9.9      9.7
+  Staphylococcus_aureus       15.5     17.1
+  Listeria_monocytogenes      14.1     14.6
+  Bacillus_subtilis           17.4     29.5
+
+-- D=5: kept 23109 reads (77.0%), 75.9% of bases (skipped 24.1%)
+   abundance error (sum of |diff|, points): kept-only vs all-reads 5.3; corrected vs all-reads 0.6; kept-only vs certificate 29.9; corrected vs certificate 29.0; all-reads vs certificate 28.6
+   basecalling avoided: fast 188 s, hac 2849 s
+   skipped reads: species assigned from partners wrong for 243; no kept partner found for 0 of 6891
+   species                   certificate all-reads kept-only corrected
+   Pseudomonas_aeruginosa         4.2       3.8       2.7       3.9
+   Escherichia_coli              10.1       5.7       5.5       5.6
+   Salmonella_enterica           10.4       5.9       5.4       5.8
+   Lactobacillus_fermentum       18.4      13.6      14.4      13.5
+   Enterococcus_faecalis          9.9       9.7      10.6       9.7
+   Staphylococcus_aureus         15.5      17.1      17.1      17.1
+   Listeria_monocytogenes        14.1      14.6      15.6      14.6
+   Bacillus_subtilis             17.4      29.5      28.6      29.7
+
+-- D=10: kept 26101 reads (87.0%), 86.3% of bases (skipped 13.7%)
+   abundance error (sum of |diff|, points): kept-only vs all-reads 3.9; corrected vs all-reads 0.6; kept-only vs certificate 29.1; corrected vs certificate 28.6; all-reads vs certificate 28.6
+   basecalling avoided: fast 107 s, hac 1620 s
+   skipped reads: species assigned from partners wrong for 128; no kept partner found for 0 of 3899
+   species                   certificate all-reads kept-only corrected
+   Pseudomonas_aeruginosa         4.2       3.8       3.0       4.0
+   Escherichia_coli              10.1       5.7       5.7       5.6
+   Salmonella_enterica           10.4       5.9       5.6       5.8
+   Lactobacillus_fermentum       18.4      13.6      14.1      13.6
+   Enterococcus_faecalis          9.9       9.7      10.4       9.7
+   Staphylococcus_aureus         15.5      17.1      16.9      17.1
+   Listeria_monocytogenes        14.1      14.6      15.4      14.6
+   Bacillus_subtilis             17.4      29.5      28.9      29.6
+
+-- D=20: kept 28293 reads (94.3%), 94.0% of bases (skipped 6.0%)
+   abundance error (sum of |diff|, points): kept-only vs all-reads 2.2; corrected vs all-reads 0.4; kept-only vs certificate 28.5; corrected vs certificate 28.4; all-reads vs certificate 28.6
+   basecalling avoided: fast 47 s, hac 705 s
+   skipped reads: species assigned from partners wrong for 67; no kept partner found for 0 of 1707
+   species                   certificate all-reads kept-only corrected
+   Pseudomonas_aeruginosa         4.2       3.8       3.3       4.0
+   Escherichia_coli              10.1       5.7       5.8       5.7
+   Salmonella_enterica           10.4       5.9       5.8       5.8
+   Lactobacillus_fermentum       18.4      13.6      13.9      13.6
+   Enterococcus_faecalis          9.9       9.7      10.1       9.7
+   Staphylococcus_aureus         15.5      17.1      16.8      17.1
+   Listeria_monocytogenes        14.1      14.6      15.0      14.5
+   Bacillus_subtilis             17.4      29.5      29.2      29.6
+
+-- D=50: kept 29811 reads (99.4%), 99.3% of bases (skipped 0.7%)
+   abundance error (sum of |diff|, points): kept-only vs all-reads 0.5; corrected vs all-reads 0.1; kept-only vs certificate 28.4; corrected vs certificate 28.6; all-reads vs certificate 28.6
+   basecalling avoided: fast 5 s, hac 78 s
+   skipped reads: species assigned from partners wrong for 11; no kept partner found for 0 of 189
+   species                   certificate all-reads kept-only corrected
+   Pseudomonas_aeruginosa         4.2       3.8       3.7       3.8
+   Escherichia_coli              10.1       5.7       5.8       5.7
+   Salmonella_enterica           10.4       5.9       5.9       5.9
+   Lactobacillus_fermentum       18.4      13.6      13.6      13.6
+   Enterococcus_faecalis          9.9       9.7       9.8       9.7
+   Staphylococcus_aureus         15.5      17.1      17.0      17.1
+   Listeria_monocytogenes        14.1      14.6      14.7      14.6
+   Bacillus_subtilis             17.4      29.5      29.5      29.5
+ZYMOEND
+
+=== Zymo 16S, barcode (rep 2), first 30000 labelled reads in arrival order, D in [5, 10, 20, 50], crowd filter 0, K 10, RANK 3 ===
+  400/30000
+  8400/30000
+  16400/30000
+  24400/30000
+front end (encoder+search+index, K=50) 665 s for 30000 reads = 0.022 s/read
+total 652 M samples -> Dorado fast 776 s, hac 11744 s on 4 cores
+all reads: 30000 reads; L1 vs certificate 28.3
+species        certificate  all-reads
+  Pseudomonas_aeruginosa       4.2      3.8
+  Escherichia_coli            10.1      5.3
+  Salmonella_enterica         10.4      5.7
+  Lactobacillus_fermentum     18.4     14.1
+  Enterococcus_faecalis        9.9      9.9
+  Staphylococcus_aureus       15.5     17.3
+  Listeria_monocytogenes      14.1     14.7
+  Bacillus_subtilis           17.4     29.2
+
+-- D=5: kept 23275 reads (77.6%), 76.4% of bases (skipped 23.6%)
+   abundance error (sum of |diff|, points): kept-only vs all-reads 5.3; corrected vs all-reads 1.0; kept-only vs certificate 30.0; corrected vs certificate 28.5; all-reads vs certificate 28.3
+   basecalling avoided: fast 183 s, hac 2769 s
+   skipped reads: species assigned from partners wrong for 216; no kept partner found for 0 of 6725
+   species                   certificate all-reads kept-only corrected
+   Pseudomonas_aeruginosa         4.2       3.8       2.8       4.1
+   Escherichia_coli              10.1       5.3       5.1       5.1
+   Salmonella_enterica           10.4       5.7       5.2       5.6
+   Lactobacillus_fermentum       18.4      14.1      15.0      14.1
+   Enterococcus_faecalis          9.9       9.9      10.7       9.9
+   Staphylococcus_aureus         15.5      17.3      17.1      17.3
+   Listeria_monocytogenes        14.1      14.7      15.7      14.6
+   Bacillus_subtilis             17.4      29.2      28.4      29.4
+
+-- D=10: kept 26217 reads (87.4%), 86.6% of bases (skipped 13.4%)
+   abundance error (sum of |diff|, points): kept-only vs all-reads 4.0; corrected vs all-reads 0.8; kept-only vs certificate 29.3; corrected vs certificate 28.3; all-reads vs certificate 28.3
+   basecalling avoided: fast 104 s, hac 1568 s
+   skipped reads: species assigned from partners wrong for 129; no kept partner found for 0 of 3783
+   species                   certificate all-reads kept-only corrected
+   Pseudomonas_aeruginosa         4.2       3.8       3.1       4.1
+   Escherichia_coli              10.1       5.3       5.2       5.2
+   Salmonella_enterica           10.4       5.7       5.4       5.6
+   Lactobacillus_fermentum       18.4      14.1      14.8      14.1
+   Enterococcus_faecalis          9.9       9.9      10.5       9.9
+   Staphylococcus_aureus         15.5      17.3      17.0      17.2
+   Listeria_monocytogenes        14.1      14.7      15.5      14.6
+   Bacillus_subtilis             17.4      29.2      28.6      29.3
+
+-- D=20: kept 28289 reads (94.3%), 94.0% of bases (skipped 6.0%)
+   abundance error (sum of |diff|, points): kept-only vs all-reads 2.2; corrected vs all-reads 0.4; kept-only vs certificate 28.6; corrected vs certificate 28.2; all-reads vs certificate 28.3
+   basecalling avoided: fast 47 s, hac 705 s
+   skipped reads: species assigned from partners wrong for 68; no kept partner found for 0 of 1711
+   species                   certificate all-reads kept-only corrected
+   Pseudomonas_aeruginosa         4.2       3.8       3.4       4.0
+   Escherichia_coli              10.1       5.3       5.4       5.3
+   Salmonella_enterica           10.4       5.7       5.6       5.7
+   Lactobacillus_fermentum       18.4      14.1      14.4      14.1
+   Enterococcus_faecalis          9.9       9.9      10.3       9.9
+   Staphylococcus_aureus         15.5      17.3      16.9      17.2
+   Listeria_monocytogenes        14.1      14.7      15.1      14.6
+   Bacillus_subtilis             17.4      29.2      28.9      29.2
+
+-- D=50: kept 29800 reads (99.3%), 99.3% of bases (skipped 0.7%)
+   abundance error (sum of |diff|, points): kept-only vs all-reads 0.5; corrected vs all-reads 0.1; kept-only vs certificate 28.2; corrected vs certificate 28.3; all-reads vs certificate 28.3
+   basecalling avoided: fast 5 s, hac 82 s
+   skipped reads: species assigned from partners wrong for 10; no kept partner found for 0 of 200
+   species                   certificate all-reads kept-only corrected
+   Pseudomonas_aeruginosa         4.2       3.8       3.8       3.8
+   Escherichia_coli              10.1       5.3       5.4       5.3
+   Salmonella_enterica           10.4       5.7       5.7       5.7
+   Lactobacillus_fermentum       18.4      14.1      14.1      14.1
+   Enterococcus_faecalis          9.9       9.9      10.0       9.9
+   Staphylococcus_aureus         15.5      17.3      17.1      17.3
+   Listeria_monocytogenes        14.1      14.7      14.8      14.7
+   Bacillus_subtilis             17.4      29.2      29.2      29.2
+ZYMOEND
+
+=== Zymo 16S, barcode (rep 3), first 30000 labelled reads in arrival order, D in [5, 10, 20, 50], crowd filter 0, K 10, RANK 3 ===
+  400/30000
+  8400/30000
+  16400/30000
+  24400/30000
+front end (encoder+search+index, K=50) 667 s for 30000 reads = 0.022 s/read
+total 652 M samples -> Dorado fast 776 s, hac 11740 s on 4 cores
+all reads: 30000 reads; L1 vs certificate 28.9
+species        certificate  all-reads
+  Pseudomonas_aeruginosa       4.2      3.6
+  Escherichia_coli            10.1      5.5
+  Salmonella_enterica         10.4      5.9
+  Lactobacillus_fermentum     18.4     13.8
+  Enterococcus_faecalis        9.9      9.7
+  Staphylococcus_aureus       15.5     17.0
+  Listeria_monocytogenes      14.1     15.1
+  Bacillus_subtilis           17.4     29.3
+
+-- D=5: kept 23151 reads (77.2%), 75.8% of bases (skipped 24.2%)
+   abundance error (sum of |diff|, points): kept-only vs all-reads 5.3; corrected vs all-reads 0.8; kept-only vs certificate 30.2; corrected vs certificate 29.0; all-reads vs certificate 28.9
+   basecalling avoided: fast 188 s, hac 2845 s
+   skipped reads: species assigned from partners wrong for 206; no kept partner found for 0 of 6849
+   species                   certificate all-reads kept-only corrected
+   Pseudomonas_aeruginosa         4.2       3.6       2.7       3.8
+   Escherichia_coli              10.1       5.5       5.3       5.4
+   Salmonella_enterica           10.4       5.9       5.5       5.8
+   Lactobacillus_fermentum       18.4      13.8      14.6      13.8
+   Enterococcus_faecalis          9.9       9.7      10.4       9.7
+   Staphylococcus_aureus         15.5      17.0      17.2      17.0
+   Listeria_monocytogenes        14.1      15.1      16.1      15.0
+   Bacillus_subtilis             17.4      29.3      28.3      29.5
+
+-- D=10: kept 26126 reads (87.1%), 86.2% of bases (skipped 13.8%)
+   abundance error (sum of |diff|, points): kept-only vs all-reads 3.6; corrected vs all-reads 0.5; kept-only vs certificate 29.6; corrected vs certificate 28.8; all-reads vs certificate 28.9
+   basecalling avoided: fast 107 s, hac 1622 s
+   skipped reads: species assigned from partners wrong for 111; no kept partner found for 0 of 3874
+   species                   certificate all-reads kept-only corrected
+   Pseudomonas_aeruginosa         4.2       3.6       2.8       3.8
+   Escherichia_coli              10.1       5.5       5.4       5.4
+   Salmonella_enterica           10.4       5.9       5.7       5.9
+   Lactobacillus_fermentum       18.4      13.8      14.4      13.8
+   Enterococcus_faecalis          9.9       9.7      10.3       9.7
+   Staphylococcus_aureus         15.5      17.0      16.9      17.0
+   Listeria_monocytogenes        14.1      15.1      15.7      15.1
+   Bacillus_subtilis             17.4      29.3      28.8      29.4
+
+-- D=20: kept 28285 reads (94.3%), 93.9% of bases (skipped 6.1%)
+   abundance error (sum of |diff|, points): kept-only vs all-reads 2.0; corrected vs all-reads 0.3; kept-only vs certificate 28.9; corrected vs certificate 28.8; all-reads vs certificate 28.9
+   basecalling avoided: fast 47 s, hac 711 s
+   skipped reads: species assigned from partners wrong for 50; no kept partner found for 0 of 1715
+   species                   certificate all-reads kept-only corrected
+   Pseudomonas_aeruginosa         4.2       3.6       3.1       3.8
+   Escherichia_coli              10.1       5.5       5.5       5.5
+   Salmonella_enterica           10.4       5.9       5.9       5.9
+   Lactobacillus_fermentum       18.4      13.8      14.1      13.8
+   Enterococcus_faecalis          9.9       9.7      10.1       9.7
+   Staphylococcus_aureus         15.5      17.0      16.8      17.0
+   Listeria_monocytogenes        14.1      15.1      15.4      15.1
+   Bacillus_subtilis             17.4      29.3      29.1      29.3
+
+-- D=50: kept 29776 reads (99.3%), 99.2% of bases (skipped 0.8%)
+   abundance error (sum of |diff|, points): kept-only vs all-reads 0.5; corrected vs all-reads 0.1; kept-only vs certificate 28.7; corrected vs certificate 28.9; all-reads vs certificate 28.9
+   basecalling avoided: fast 6 s, hac 91 s
+   skipped reads: species assigned from partners wrong for 9; no kept partner found for 0 of 224
+   species                   certificate all-reads kept-only corrected
+   Pseudomonas_aeruginosa         4.2       3.6       3.6       3.7
+   Escherichia_coli              10.1       5.5       5.5       5.5
+   Salmonella_enterica           10.4       5.9       5.9       5.9
+   Lactobacillus_fermentum       18.4      13.8      13.9      13.8
+   Enterococcus_faecalis          9.9       9.7       9.7       9.7
+   Staphylococcus_aureus         15.5      17.0      16.9      17.0
+   Listeria_monocytogenes        14.1      15.1      15.2      15.1
+   Bacillus_subtilis             17.4      29.3      29.2      29.3
+ZYMOEND

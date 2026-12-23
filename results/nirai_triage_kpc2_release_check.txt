@@ -1,0 +1,66 @@
+
+=== release Seeder (run_once=True, batched exact search), KPC2 pooled 31422 reads, signals 31422 ===
+  block 0/78, 7 s
+  block 10/78, 256 s
+  block 20/78, 859 s
+  block 30/78, 1830 s
+  block 40/78, 3018 s
+  block 50/78, 4579 s
+  block 60/78, 6278 s
+  block 70/78, 8311 s
+seeder time 9994 s, reported overlaps 265375
+31222 reads with basecalls, 271 Mb
+(reference: all reads 271 Mb 44.6x SNP F1 99.97 indel F1 92.41; v2 + 0.85 numbers in nirai_triage_seeder_payoff_kpc2.txt)
+-- release seeder run_once S>=1.0 crowd ON, D=5: chosen 67.5% of reads, saving 48.8% of bases
+  seeder                       139 Mb  depth  21.5x | SNP F1  99.97 | indel P  93.59 R  86.90 F1  90.12
+  first-come, same bases       139 Mb  depth  22.8x | SNP F1  99.98 | indel P  92.26 R  85.12 F1  88.54
+  random, same bases (mean 2)   139 Mb  depth  22.8x | SNP F1  99.97 | indel F1  87.52
+-- release seeder run_once S>=1.0 crowd ON, D=10: chosen 79.9% of reads, saving 29.8% of bases
+  seeder                       190 Mb  depth  30.5x | SNP F1  99.97 | indel P  97.35 R  87.50 F1  92.16
+  first-come, same bases       190 Mb  depth  31.3x | SNP F1  99.98 | indel P  96.05 R  86.90 F1  91.25
+  random, same bases (mean 2)   190 Mb  depth  31.3x | SNP F1  99.97 | indel F1  91.69
+KPC2_RELEASE_CHECK_DONE
+
+=== release Seeder (run_once=True, batched exact search), KPC2 pooled 31422 reads, signals 31422 ===
+  block 0/78, 12 s
+  block 10/78, 295 s
+  block 20/78, 672 s
+  block 30/78, 1085 s
+  block 40/78, 1484 s
+  block 50/78, 1906 s
+  block 60/78, 2309 s
+  block 70/78, 2724 s
+seeder time 3037 s, reported overlaps 265396
+31222 reads with basecalls, 271 Mb
+(reference: all reads 271 Mb 44.6x SNP F1 99.97 indel F1 92.41; v2 + 0.85 numbers in nirai_triage_seeder_payoff_kpc2.txt)
+-- release seeder run_once S>=1.0 crowd ON, D=5: chosen 67.5% of reads, saving 48.8% of bases
+  seeder                       139 Mb  depth  21.5x | SNP F1  99.97 | indel P  93.59 R  86.90 F1  90.12
+  first-come, same bases       139 Mb  depth  22.8x | SNP F1  99.98 | indel P  92.26 R  85.12 F1  88.54
+  random, same bases (mean 2)   139 Mb  depth  22.8x | SNP F1  99.97 | indel F1  87.52
+-- release seeder run_once S>=1.0 crowd ON, D=10: chosen 79.9% of reads, saving 29.7% of bases
+  seeder                       190 Mb  depth  30.5x | SNP F1  99.97 | indel P  97.35 R  87.50 F1  92.16
+  first-come, same bases       190 Mb  depth  31.3x | SNP F1  99.98 | indel P  96.05 R  86.90 F1  91.25
+  random, same bases (mean 2)   190 Mb  depth  31.3x | SNP F1  99.97 | indel F1  91.69
+KPC2_RELEASE_CHECK_DONE
+
+=== release Seeder (run_once=True, batched exact search), KPC2 pooled 31422 reads, signals 31422 ===
+  block 0/78, 11 s
+  block 10/78, 291 s
+  block 20/78, 670 s
+  block 30/78, 1082 s
+  block 40/78, 1482 s
+  block 50/78, 1908 s
+  block 60/78, 2314 s
+  block 70/78, 2729 s
+seeder time 3044 s, reported overlaps 259913
+31222 reads with basecalls, 271 Mb
+(reference: all reads 271 Mb 44.6x SNP F1 99.97 indel F1 92.41; v2 + 0.85 numbers in nirai_triage_seeder_payoff_kpc2.txt)
+-- release seeder run_once S>=1.0 crowd ON, D=5: chosen 68.0% of reads, saving 48.5% of bases
+  seeder                       139 Mb  depth  21.7x | SNP F1  99.97 | indel P  94.19 R  86.90 F1  90.40
+  first-come, same bases       139 Mb  depth  22.9x | SNP F1  99.98 | indel P  92.86 R  85.12 F1  88.82
+  random, same bases (mean 2)   139 Mb  depth  22.9x | SNP F1  99.97 | indel F1  87.93
+-- release seeder run_once S>=1.0 crowd ON, D=10: chosen 80.4% of reads, saving 29.2% of bases
+  seeder                       192 Mb  depth  30.8x | SNP F1  99.97 | indel P  97.35 R  87.50 F1  92.16
+  first-come, same bases       192 Mb  depth  31.5x | SNP F1  99.98 | indel P  96.05 R  86.90 F1  91.25
+  random, same bases (mean 2)   192 Mb  depth  31.6x | SNP F1  99.97 | indel F1  91.69
+KPC2_RELEASE_CHECK_DONE

@@ -1,0 +1,30 @@
+{"model": "W+S (waveform + summary numbers + kit)", "seed": 0, "test": "MELB2_Vpara", "n": 34820, "bad_pct": 2.4, "auc": 0.885, "catch@98": 44.4, "catch@99.8": 18.6}
+{"model": "W+S (waveform + summary numbers + kit)", "seed": 0, "test": "HG002_0424", "n": 58938, "bad_pct": 50.6, "auc": 0.843, "catch@98": 60.4, "catch@99.8": 39.7}
+{"model": "W+S (waveform + summary numbers + kit)", "seed": 0, "test": "HG002_0428", "n": 50907, "bad_pct": 54.3, "auc": 0.861, "catch@98": 56.7, "catch@99.8": 34.3}
+{"model": "W+S (waveform + summary numbers + kit)", "seed": 0, "test": "HG002_0429", "n": 61292, "bad_pct": 50.0, "auc": 0.791, "catch@98": 48.6, "catch@99.8": 25.3}
+{"model": "W+S (waveform + summary numbers + kit)", "seed": 0, "test": "HG002_0503", "n": 52665, "bad_pct": 51.5, "auc": 0.815, "catch@98": 47.5, "catch@99.8": 29.1}
+{"model": "W-only (waveform only)", "seed": 0, "test": "MELB2_Vpara", "n": 34820, "bad_pct": 2.4, "auc": 0.838, "catch@98": 41.7, "catch@99.8": 17.9}
+{"model": "W-only (waveform only)", "seed": 0, "test": "HG002_0424", "n": 58938, "bad_pct": 50.6, "auc": 0.821, "catch@98": 59.5, "catch@99.8": 38.0}
+{"model": "W-only (waveform only)", "seed": 0, "test": "HG002_0428", "n": 50907, "bad_pct": 54.3, "auc": 0.82, "catch@98": 57.0, "catch@99.8": 36.9}
+{"model": "W-only (waveform only)", "seed": 0, "test": "HG002_0429", "n": 61292, "bad_pct": 50.0, "auc": 0.761, "catch@98": 47.0, "catch@99.8": 23.7}
+{"model": "W-only (waveform only)", "seed": 0, "test": "HG002_0503", "n": 52665, "bad_pct": 51.5, "auc": 0.754, "catch@98": 47.1, "catch@99.8": 28.8}
+{"model": "W+spec (waveform + 12 frequency features)", "seed": 0, "test": "MELB2_Vpara", "n": 34820, "bad_pct": 2.4, "auc": 0.901, "catch@98": 40.3, "catch@99.8": 12.2}
+{"model": "W+spec (waveform + 12 frequency features)", "seed": 0, "test": "HG002_0424", "n": 58938, "bad_pct": 50.6, "auc": 0.86, "catch@98": 54.5, "catch@99.8": 23.7}
+{"model": "W+spec (waveform + 12 frequency features)", "seed": 0, "test": "HG002_0428", "n": 50907, "bad_pct": 54.3, "auc": 0.933, "catch@98": 65.0, "catch@99.8": 31.5}
+{"model": "W+spec (waveform + 12 frequency features)", "seed": 0, "test": "HG002_0429", "n": 61292, "bad_pct": 50.0, "auc": 0.805, "catch@98": 38.8, "catch@99.8": 12.8}
+{"model": "W+spec (waveform + 12 frequency features)", "seed": 0, "test": "HG002_0503", "n": 52665, "bad_pct": 51.5, "auc": 0.901, "catch@98": 43.0, "catch@99.8": 20.0}
+{"model": "W+S (waveform + summary numbers + kit)", "seed": 1, "test": "MELB2_Vpara", "n": 34820, "bad_pct": 2.4, "auc": 0.902, "catch@98": 48.1, "catch@99.8": 18.3}
+{"model": "W+S (waveform + summary numbers + kit)", "seed": 1, "test": "HG002_0424", "n": 58938, "bad_pct": 50.6, "auc": 0.85, "catch@98": 60.0, "catch@99.8": 32.2}
+{"model": "W+S (waveform + summary numbers + kit)", "seed": 1, "test": "HG002_0428", "n": 50907, "bad_pct": 54.3, "auc": 0.907, "catch@98": 59.9, "catch@99.8": 36.1}
+{"model": "W+S (waveform + summary numbers + kit)", "seed": 1, "test": "HG002_0429", "n": 61292, "bad_pct": 50.0, "auc": 0.798, "catch@98": 47.8, "catch@99.8": 24.2}
+{"model": "W+S (waveform + summary numbers + kit)", "seed": 1, "test": "HG002_0503", "n": 52665, "bad_pct": 51.5, "auc": 0.871, "catch@98": 48.1, "catch@99.8": 25.3}
+{"model": "W-only (waveform only)", "seed": 1, "test": "MELB2_Vpara", "n": 34820, "bad_pct": 2.4, "auc": 0.731, "catch@98": 29.9, "catch@99.8": 12.6}
+{"model": "W-only (waveform only)", "seed": 1, "test": "HG002_0424", "n": 58938, "bad_pct": 50.6, "auc": 0.773, "catch@98": 49.2, "catch@99.8": 27.2}
+{"model": "W-only (waveform only)", "seed": 1, "test": "HG002_0428", "n": 50907, "bad_pct": 54.3, "auc": 0.704, "catch@98": 41.1, "catch@99.8": 21.7}
+{"model": "W-only (waveform only)", "seed": 1, "test": "HG002_0429", "n": 61292, "bad_pct": 50.0, "auc": 0.701, "catch@98": 39.4, "catch@99.8": 22.5}
+{"model": "W-only (waveform only)", "seed": 1, "test": "HG002_0503", "n": 52665, "bad_pct": 51.5, "auc": 0.617, "catch@98": 34.7, "catch@99.8": 21.1}
+{"model": "W+spec (waveform + 12 frequency features)", "seed": 1, "test": "MELB2_Vpara", "n": 34820, "bad_pct": 2.4, "auc": 0.902, "catch@98": 47.0, "catch@99.8": 16.1}
+{"model": "W+spec (waveform + 12 frequency features)", "seed": 1, "test": "HG002_0424", "n": 58938, "bad_pct": 50.6, "auc": 0.852, "catch@98": 62.4, "catch@99.8": 38.7}
+{"model": "W+spec (waveform + 12 frequency features)", "seed": 1, "test": "HG002_0428", "n": 50907, "bad_pct": 54.3, "auc": 0.915, "catch@98": 61.4, "catch@99.8": 41.4}
+{"model": "W+spec (waveform + 12 frequency features)", "seed": 1, "test": "HG002_0429", "n": 61292, "bad_pct": 50.0, "auc": 0.805, "catch@98": 50.0, "catch@99.8": 27.4}
+{"model": "W+spec (waveform + 12 frequency features)", "seed": 1, "test": "HG002_0503", "n": 52665, "bad_pct": 51.5, "auc": 0.886, "catch@98": 52.7, "catch@99.8": 29.8}

@@ -1,0 +1,21 @@
+[speed] reads usable 46220 of 46250, steps 20000, NMAX 4, jitter 0, threads 4
+[speed] seeder bank 1476620 windows from 46250 reads (0s)
+[speed] seeder search 0/200 1s
+[speed] seeder search 50/200 37s
+[speed] seeder search 100/200 74s
+[speed] seeder search 150/200 107s
+[speed] FINAL 21929 windows, 1072733 reference bases (1.073 Mb), threads 4
+[speed] seconds per Mb (single process, 4 torch threads for the network):
+[speed]   seeder (embed + search for the selected reads, bank already built): 146.8 s total, 136.8 s/Mb (covers all selected reads, including those skipped for <3 windows)
+[speed]   align8: 132.8 s total, 123.8 s/Mb
+[speed]   align3: 93.2 s total, 86.8 s/Mb
+[speed]   s1_step: 271.0 s total, 252.6 s/Mb
+[speed]   s1_batch: 50.9 s total, 47.4 s/Mb
+[speed]   x4_batch: 146.4 s total, 136.4 s/Mb
+[speed]   s1_single_batch: 39.0 s total, 36.4 s/Mb
+[speed]   x4_single_batch: 107.9 s total, 100.6 s/Mb
+[speed]   accuracy s1_align8: 87.85%
+[speed]   accuracy s1_align3: 87.45%
+dorado fast CPU, 4 cores: reads 204, bases 1086057, wall 12.6 s, 11.6 s/Mb (includes model load), package J 1211
+dorado fast CPU 4 cores -b 16 8G cap, 4000 reads: bases 4115989, wall 71 s, 17.4 s/Mb, package J 7239
+dorado fast CPU 4 cores -b 16 8G cap, 20000 reads: bases 24123143, wall 389 s, 16.1 s/Mb, package J 38257

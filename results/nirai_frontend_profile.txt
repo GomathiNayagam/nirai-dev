@@ -1,0 +1,87 @@
+\n=== front-end profile: 10000 reads, 500 M samples, 4 cores, run_once=True; faiss 1.16.0, omp threads 4, index IndexFlatIP; torch threads 4 ===
+block (reads)  bank chunks   total s   encoder s   search s   other s
+     0-400         39313       5.8         5.8        0.0       0.0
+  2000-2400       252836      16.8         5.6       11.0       0.2
+  4000-4400       454042      25.7         5.3       20.0       0.4
+  6000-6400       655319      40.4         5.9       33.8       0.6
+  8000-8400       856317      49.3         5.9       42.7       0.7
+  9600-10000     1004552      47.3         4.9       41.7       0.6
+TOTAL 791 s for 10000 reads = 0.079 s/read
+  bank search (inner product, K=10)          634.4 s   80.2%
+  encoder (CNN over chunks)                  145.3 s   18.4%
+  chaining (python line fit)                   7.7 s    1.0%
+  everything else (votes in python, dict building, index add, pair loop) 3.6 s  0.5%   [chaining time is counted inside this python loop when listed above]
+bank chunks at end 1004552; chunks per read 100; first block 5.8 s vs last block 47.3 s (8.2x)
+PROFILEDONE
+\n=== front-end profile: 10000 reads, 500 M samples, 4 cores, run_once=True; HNSW efSearch 128; faiss 1.16.0, omp threads 4, index IndexHNSWFlat; torch threads 4 ===
+block (reads)  bank chunks   total s   encoder s   search s   other s
+     0-400         39313      10.0         5.8        0.0       4.2
+  2000-2400       252836      21.3         5.7        2.9      12.8
+  4000-4400       454042      23.8         5.3        3.5      15.0
+  6000-6400       655319      27.7         6.0        4.3      17.4
+  8000-8400       856317      27.2         5.9        4.4      16.9
+  9600-10000     1004552      23.6         4.8        3.6      15.1
+TOTAL 595 s for 10000 reads = 0.059 s/read
+  encoder (CNN over chunks)                  145.0 s   24.4%
+  bank search (inner product, K=10)           86.6 s   14.6%
+  chaining (python line fit)                   8.0 s    1.3%
+  everything else (votes in python, dict building, index add, pair loop) 355.3 s  59.7%   [chaining time is counted inside this python loop when listed above]
+bank chunks at end 1004552; chunks per read 100; first block 10.0 s vs last block 23.6 s (2.4x)
+pairs with S>=1.0: exact 16415, HNSW 16413, found by both 16412 (100.0% of exact), HNSW only 1
+triage D=5 decisions: same for 100.00% of reads; kept bases exact 90.4% vs HNSW 90.4%; differ on 0 reads
+PROFILEDONE
+\n=== front-end profile: 10000 reads, 500 M samples, 4 cores, run_once=True; HNSW efSearch 256; faiss 1.16.0, omp threads 4, index IndexHNSWFlat; torch threads 4 ===
+block (reads)  bank chunks   total s   encoder s   search s   other s
+     0-400         39313      10.0         5.6        0.0       4.3
+  2000-2400       252836      24.1         5.7        5.5      12.8
+  4000-4400       454042      26.8         5.2        6.5      15.0
+  6000-6400       655319      31.6         6.0        8.2      17.4
+  8000-8400       856317      31.3         5.9        8.4      17.0
+  9600-10000     1004552      26.7         4.8        6.9      15.1
+TOTAL 672 s for 10000 reads = 0.067 s/read
+  bank search (inner product, K=10)          165.1 s   24.6%
+  encoder (CNN over chunks)                  145.1 s   21.6%
+  chaining (python line fit)                   8.1 s    1.2%
+  everything else (votes in python, dict building, index add, pair loop) 354.1 s  52.7%   [chaining time is counted inside this python loop when listed above]
+bank chunks at end 1004552; chunks per read 100; first block 10.0 s vs last block 26.7 s (2.7x)
+pairs with S>=1.0: exact 16415, HNSW 16414, found by both 16414 (100.0% of exact), HNSW only 0
+triage D=5 decisions: same for 100.00% of reads; kept bases exact 90.4% vs HNSW 90.4%; differ on 0 reads
+PROFILEDONE
+\n=== front-end profile: 10000 reads, 500 M samples, 4 cores, run_once=True; HNSW efSearch 128; faiss 1.16.0, omp threads 4, index IndexHNSWFlat; torch threads 4 ===
+block (reads)  bank chunks   total s   encoder s   search s   other s
+     0-400         39313       6.5         5.8        0.0       0.8
+  2000-2400       252836       9.4         5.7        1.6       2.1
+  4000-4400       454042       9.6         5.2        1.8       2.5
+  6000-6400       655319      11.3         6.0        2.2       3.1
+  8000-8400       856317      11.2         5.9        2.3       3.0
+  9600-10000     1004552       9.4         4.9        1.9       2.7
+index add 52 s (M=16, efConstruction=40)
+TOTAL 255 s for 10000 reads = 0.025 s/read
+  encoder (CNN over chunks)                  145.0 s   57.0%
+  index add                                   52.5 s   20.6%
+  bank search (inner product, K=10)           46.1 s   18.1%
+  chaining (python line fit)                   7.5 s    2.9%
+  everything else (votes in python, dict building, index add, pair loop) 56.0 s  22.0%   [chaining time is counted inside this python loop when listed above]
+bank chunks at end 1004552; chunks per read 100; first block 6.5 s vs last block 9.4 s (1.4x)
+pairs with S>=1.0: exact 16415, HNSW 16068, found by both 16059 (97.8% of exact), HNSW only 9
+triage D=5 decisions: same for 99.47% of reads; kept bases exact 90.4% vs HNSW 90.2%; differ on 53 reads
+PROFILEDONE
+\n=== front-end profile: 10000 reads, 500 M samples, 4 cores, run_once=True; HNSW efSearch 128; faiss 1.16.0, omp threads 4, index IndexHNSWFlat; torch threads 4 ===
+block (reads)  bank chunks   total s   encoder s   search s   other s
+     0-400         39313       7.6         5.7        0.0       1.9
+  2000-2400       252836      12.2         5.6        1.8       4.8
+  4000-4400       454042      12.8         5.2        2.0       5.6
+  6000-6400       655319      15.1         6.0        2.5       6.6
+  8000-8400       856317      14.8         5.8        2.5       6.4
+  9600-10000     1004552      12.7         4.8        2.1       5.7
+index add 126 s (M=16, efConstruction=100)
+TOTAL 333 s for 10000 reads = 0.033 s/read
+  encoder (CNN over chunks)                  144.4 s   43.4%
+  index add                                  126.5 s   38.0%
+  bank search (inner product, K=10)           51.0 s   15.3%
+  chaining (python line fit)                   7.7 s    2.3%
+  everything else (votes in python, dict building, index add, pair loop) 130.0 s  39.0%   [chaining time is counted inside this python loop when listed above]
+bank chunks at end 1004552; chunks per read 100; first block 7.6 s vs last block 12.7 s (1.7x)
+pairs with S>=1.0: exact 16415, HNSW 16313, found by both 16311 (99.4% of exact), HNSW only 2
+triage D=5 decisions: same for 99.84% of reads; kept bases exact 90.4% vs HNSW 90.3%; differ on 16 reads
+PROFILEDONE

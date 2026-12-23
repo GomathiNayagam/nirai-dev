@@ -1,0 +1,48 @@
+
+=== Nirai vs Dorado fast, strep mix r6 first 500 reads: 25.1 M samples (~2.0 Mb), 4 cores (taskset), D=5 ===
+idle package power 12.6 W (30 s)
+  [dorado fast ALL reads] wall 37.5 s, cpu 148.6 core-s, package energy 3061 J (above idle 2589 J), peak RAM of this process 703 MB
+     dorado process peak RAM 11378 MB, reads out 500
+  [Nirai gate (all reads)] wall 0.3 s, cpu 0.7 core-s, package energy 18 J (above idle 13 J), peak RAM of this process 887 MB
+     gate: scored 475 of 500 reads (>= 1 s); skipped 11 reads
+  [Nirai overlap pass + triage] wall 8.0 s, cpu 32.0 core-s, package energy 618 J (above idle 517 J), peak RAM of this process 1023 MB
+     kept 489 of 500 reads, 97.5% of samples (basecalled); gate removed 2.5% of samples before triage
+  [dorado fast KEPT reads] wall 42.7 s, cpu 169.1 core-s, package energy 3581 J (above idle 3042 J), peak RAM of this process 940 MB
+     dorado process peak RAM 9720 MB, reads out 489
+  TOTAL wall s: Dorado fast on all 37; Nirai gate+overlap+triage+Dorado on kept 51 (gate 0 + overlap/triage 8 + dorado 43) = 136% of all-reads
+  TOTAL cpu core-s: Dorado fast on all 149; Nirai gate+overlap+triage+Dorado on kept 202 (gate 1 + overlap/triage 32 + dorado 169) = 136% of all-reads
+  TOTAL energy J: Dorado fast on all 3061; Nirai gate+overlap+triage+Dorado on kept 4216 (gate 18 + overlap/triage 618 + dorado 3581) = 138% of all-reads
+  peak RAM: Dorado all 11378 MB; Nirai overlap pass 1023 MB, gate 887 MB, Dorado on kept 9720 MB
+  Stack set: 60 S. dysgalactiae reads, 2 of them skipped by gate/triage
+  [Nirai Stack (60 reads)] wall 15.0 s, cpu 59.3 core-s, package energy 1021 J (above idle 833 J), peak RAM of this process 988 MB
+  [dorado fast same 60 reads] wall 15.7 s, cpu 61.4 core-s, package energy 1279 J (above idle 1081 J), peak RAM of this process 988 MB
+     dorado process peak RAM 4614 MB, reads out 60
+  SAME 60 reads (4.99 M samples): wall s: Stack 15 vs Dorado fast 16 (1.0x); note Stack excludes the overlap pass, which triage already paid
+  SAME 60 reads (4.99 M samples): cpu core-s: Stack 59 vs Dorado fast 61 (1.0x); note Stack excludes the overlap pass, which triage already paid
+  SAME 60 reads (4.99 M samples): energy J: Stack 1021 vs Dorado fast 1279 (0.8x); note Stack excludes the overlap pass, which triage already paid
+  identity vs S. dysgalactiae reference: Stack 80.95% (58 mapped), Dorado fast 91.57% (59 mapped), hac (public) 95.42%
+BENCHDONE
+
+=== Nirai vs Dorado fast, strep mix r6 first 10000 reads: 499.8 M samples (~40.0 Mb), 4 cores (taskset), D=5 ===
+idle package power 12.9 W (30 s)
+  [dorado fast ALL reads] wall 613.3 s, cpu 2451.0 core-s, package energy 51681 J (above idle 43784 J), peak RAM of this process 1832 MB
+     dorado process peak RAM 14825 MB, reads out 10002
+  [Nirai gate (all reads)] wall 4.4 s, cpu 10.6 core-s, package energy 250 J (above idle 193 J), peak RAM of this process 2418 MB
+     gate: scored 9590 of 10000 reads (>= 1 s); skipped 172 reads
+  [Nirai overlap pass + triage] wall 790.0 s, cpu 3125.6 core-s, package energy 63826 J (above idle 53653 J), peak RAM of this process 3383 MB
+     kept 9302 of 10000 reads, 88.9% of samples (basecalled); gate removed 1.7% of samples before triage
+  [dorado fast KEPT reads] wall 551.1 s, cpu 2202.5 core-s, package energy 46183 J (above idle 39086 J), peak RAM of this process 2599 MB
+     dorado process peak RAM 19094 MB, reads out 9304
+  TOTAL wall s: Dorado fast on all 613; Nirai gate+overlap+triage+Dorado on kept 1346 (gate 4 + overlap/triage 790 + dorado 551) = 219% of all-reads
+  TOTAL cpu core-s: Dorado fast on all 2451; Nirai gate+overlap+triage+Dorado on kept 5339 (gate 11 + overlap/triage 3126 + dorado 2202) = 218% of all-reads
+  TOTAL energy J: Dorado fast on all 51681; Nirai gate+overlap+triage+Dorado on kept 110259 (gate 250 + overlap/triage 63826 + dorado 46183) = 213% of all-reads
+  peak RAM: Dorado all 14825 MB; Nirai overlap pass 3383 MB, gate 2418 MB, Dorado on kept 19094 MB
+  Stack set: 60 S. dysgalactiae reads, 60 of them skipped by gate/triage
+  [Nirai Stack (60 reads)] wall 24.1 s, cpu 93.0 core-s, package energy 1719 J (above idle 1409 J), peak RAM of this process 2636 MB
+  [dorado fast same 60 reads] wall 21.2 s, cpu 83.6 core-s, package energy 1752 J (above idle 1478 J), peak RAM of this process 2551 MB
+     dorado process peak RAM 5585 MB, reads out 60
+  SAME 60 reads (4.45 M samples): wall s: Stack 24 vs Dorado fast 21 (1.1x); note Stack excludes the overlap pass, which triage already paid
+  SAME 60 reads (4.45 M samples): cpu core-s: Stack 93 vs Dorado fast 84 (1.1x); note Stack excludes the overlap pass, which triage already paid
+  SAME 60 reads (4.45 M samples): energy J: Stack 1719 vs Dorado fast 1752 (1.0x); note Stack excludes the overlap pass, which triage already paid
+  identity vs S. dysgalactiae reference: Stack 85.71% (45 mapped), Dorado fast 89.19% (51 mapped), hac (public) 91.13%
+BENCHDONE

@@ -1,0 +1,16 @@
+
+=== Stack vs Dorado fast vs Dorado hac, same reads, 4 cores, 2026-12-22 17:20:40 ===
+  [Stack SET300] wall 151.2 s, cpu 588 core-s, package energy 11135 J
+   SET300: 300 reads, 25.50 M samples, partners/window 2.27
+  [fast startup] wall 5.4 s, cpu 19 core-s, package energy 417 J
+     peak RAM 1.9 GB, reads out 1
+  [fast SET300] wall 37.2 s, cpu 147 core-s, package energy 3135 J
+     peak RAM 9.4 GB, reads out 301
+  [hac startup] wall 78.6 s, cpu 79 core-s, package energy 3755 J
+     peak RAM 8.6 GB, reads out 1
+  [hac SET300] wall 510.8 s, cpu 1999 core-s, package energy 44980 J
+     peak RAM 35.7 GB, reads out 300
+--- compute only (Dorado startup subtracted), per set
+  SET300 (25.50 M samples): Dorado fast: 32 s, 2718 J (0.802 M samples/s) | Stack 151 s, 11135 J (0.169 M samples/s) -> Stack/Dorado fast: time 4.75x, energy 4.10x
+  SET300 (25.50 M samples): Dorado hac: 432 s, 41225 J (0.059 M samples/s) | Stack 151 s, 11135 J (0.169 M samples/s) -> Stack/Dorado hac: time 0.35x, energy 0.27x
+SVHDONE

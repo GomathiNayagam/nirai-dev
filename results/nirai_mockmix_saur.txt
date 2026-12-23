@@ -1,0 +1,107 @@
+
+=== mock mix r6: 324498 reads, KPC2 320687 reads 6780 Mb (1195.7x), S. aureus 3811 reads 16.8 Mb (6.0x), S. aureus share of bases 0.2% ===
+
+=== mock mix r6: 27697 reads, KPC2 23482 reads 257 Mb (45.4x), S. aureus 4215 reads 18.6 Mb (6.0x), S. aureus share of bases 6.7% ===
+signals loaded 27697 of 27697; exact search stride 500, blocks of 400
+  block 0/69: bank 103825 chunks, pairs 0
+  block 5/69: bank 643069 chunks, pairs 4352
+  block 10/69: bank 1137803 chunks, pairs 14268
+  block 15/69: bank 1670374 chunks, pairs 29859
+  block 20/69: bank 2182736 chunks, pairs 49804
+  block 25/69: bank 2697220 chunks, pairs 73961
+  block 30/69: bank 3172389 chunks, pairs 100668
+  block 35/69: bank 3659589 chunks, pairs 132341
+  block 40/69: bank 4152428 chunks, pairs 167725
+  block 45/69: bank 4635405 chunks, pairs 205052
+  block 50/69: bank 5102820 chunks, pairs 246071
+  block 55/69: bank 5544380 chunks, pairs 288284
+  block 60/69: bank 6021137 chunks, pairs 334406
+  block 65/69: bank 6499648 chunks, pairs 382795
+pairs per arm: score>=1.0 (crowd ON): 255170; score>=0.5 (crowd ON): 343457; old rule (sim>=0.85, chain>=3): 207102
+ALL reads                      KPC2    257 Mb  S.aureus kept  18.6 of 18.6 Mb | S.aureus ref depth nanx, covered >=1x nan% >=3x nan% >=5x nan% | KPC2 SNP F1 99.97 indel F1 92.41
+-- score>=1.0 (crowd ON), D=5: chosen 64.1% of reads, saving 48.8% of all bases; S. aureus bases kept 98.5%, KPC2 bases kept 47.7%
+  seeder                       KPC2    123 Mb  S.aureus kept  18.3 of 18.6 Mb | S.aureus ref depth nanx, covered >=1x nan% >=3x nan% >=5x nan% | KPC2 SNP F1 99.98 indel F1 89.30
+  first-come, same bases       KPC2    132 Mb  S.aureus kept   9.1 of 18.6 Mb | S.aureus ref depth nanx, covered >=1x nan% >=3x nan% >=5x nan% | KPC2 SNP F1 99.98 indel F1 88.54
+  random 0, same bases         KPC2    132 Mb  S.aureus kept   9.1 of 18.6 Mb | S.aureus ref depth nanx, covered >=1x nan% >=3x nan% >=5x nan% | KPC2 SNP F1 99.98 indel F1 86.24
+  random 1, same bases         KPC2    131 Mb  S.aureus kept   9.9 of 18.6 Mb | S.aureus ref depth nanx, covered >=1x nan% >=3x nan% >=5x nan% | KPC2 SNP F1 99.97 indel F1 88.54
+-- score>=0.5 (crowd ON), D=5: chosen 56.0% of reads, saving 52.7% of all bases; S. aureus bases kept 96.8%, KPC2 bases kept 43.8%
+  seeder                       KPC2    113 Mb  S.aureus kept  18.0 of 18.6 Mb | S.aureus ref depth nanx, covered >=1x nan% >=3x nan% >=5x nan%
+  first-come, same bases       KPC2    122 Mb  S.aureus kept   8.5 of 18.6 Mb | S.aureus ref depth nanx, covered >=1x nan% >=3x nan% >=5x nan%
+  random 0, same bases         KPC2    121 Mb  S.aureus kept   9.4 of 18.6 Mb | S.aureus ref depth nanx, covered >=1x nan% >=3x nan% >=5x nan%
+  random 1, same bases         KPC2    121 Mb  S.aureus kept   9.1 of 18.6 Mb | S.aureus ref depth nanx, covered >=1x nan% >=3x nan% >=5x nan%
+-- old rule (sim>=0.85, chain>=3), D=5: chosen 71.2% of reads, saving 42.0% of all bases; S. aureus bases kept 99.5%, KPC2 bases kept 55.1%
+  seeder                       KPC2    142 Mb  S.aureus kept  18.5 of 18.6 Mb | S.aureus ref depth nanx, covered >=1x nan% >=3x nan% >=5x nan%
+  first-come, same bases       KPC2    150 Mb  S.aureus kept  10.3 of 18.6 Mb | S.aureus ref depth nanx, covered >=1x nan% >=3x nan% >=5x nan%
+  random 0, same bases         KPC2    150 Mb  S.aureus kept  10.3 of 18.6 Mb | S.aureus ref depth nanx, covered >=1x nan% >=3x nan% >=5x nan%
+  random 1, same bases         KPC2    150 Mb  S.aureus kept  10.4 of 18.6 Mb | S.aureus ref depth nanx, covered >=1x nan% >=3x nan% >=5x nan%
+-- score>=1.0 (crowd ON), D=10: chosen 78.0% of reads, saving 29.7% of all bases; S. aureus bases kept 99.9%, KPC2 bases kept 68.1%
+  seeder                       KPC2    175 Mb  S.aureus kept  18.5 of 18.6 Mb | S.aureus ref depth nanx, covered >=1x nan% >=3x nan% >=5x nan% | KPC2 SNP F1 99.97 indel F1 92.11
+  first-come, same bases       KPC2    181 Mb  S.aureus kept  12.8 of 18.6 Mb | S.aureus ref depth nanx, covered >=1x nan% >=3x nan% >=5x nan% | KPC2 SNP F1 99.98 indel F1 91.25
+  random 0, same bases         KPC2    181 Mb  S.aureus kept  12.7 of 18.6 Mb | S.aureus ref depth nanx, covered >=1x nan% >=3x nan% >=5x nan% | KPC2 SNP F1 99.97 indel F1 89.72
+  random 1, same bases         KPC2    181 Mb  S.aureus kept  12.9 of 18.6 Mb | S.aureus ref depth nanx, covered >=1x nan% >=3x nan% >=5x nan% | KPC2 SNP F1 99.97 indel F1 89.66
+-- score>=0.5 (crowd ON), D=10: chosen 70.6% of reads, saving 34.3% of all bases; S. aureus bases kept 99.7%, KPC2 bases kept 63.3%
+  seeder                       KPC2    163 Mb  S.aureus kept  18.5 of 18.6 Mb | S.aureus ref depth nanx, covered >=1x nan% >=3x nan% >=5x nan%
+  first-come, same bases       KPC2    169 Mb  S.aureus kept  11.9 of 18.6 Mb | S.aureus ref depth nanx, covered >=1x nan% >=3x nan% >=5x nan%
+  random 0, same bases         KPC2    169 Mb  S.aureus kept  12.2 of 18.6 Mb | S.aureus ref depth nanx, covered >=1x nan% >=3x nan% >=5x nan%
+  random 1, same bases         KPC2    169 Mb  S.aureus kept  12.3 of 18.6 Mb | S.aureus ref depth nanx, covered >=1x nan% >=3x nan% >=5x nan%
+-- old rule (sim>=0.85, chain>=3), D=10: chosen 84.3% of reads, saving 23.7% of all bases; S. aureus bases kept 100.0%, KPC2 bases kept 74.6%
+  seeder                       KPC2    192 Mb  S.aureus kept  18.6 of 18.6 Mb | S.aureus ref depth nanx, covered >=1x nan% >=3x nan% >=5x nan%
+  first-come, same bases       KPC2    197 Mb  S.aureus kept  13.9 of 18.6 Mb | S.aureus ref depth nanx, covered >=1x nan% >=3x nan% >=5x nan%
+  random 0, same bases         KPC2    196 Mb  S.aureus kept  14.2 of 18.6 Mb | S.aureus ref depth nanx, covered >=1x nan% >=3x nan% >=5x nan%
+  random 1, same bases         KPC2    196 Mb  S.aureus kept  14.4 of 18.6 Mb | S.aureus ref depth nanx, covered >=1x nan% >=3x nan% >=5x nan%
+MOCKMIX_DONE r6
+
+=== mock mix r20: 37756 reads, KPC2 23482 reads 257 Mb (45.4x), S. aureus 14274 reads 61.6 Mb (20.0x), S. aureus share of bases 19.3% ===
+signals loaded 37756 of 37756; exact search stride 500, blocks of 400
+  block 0/94: bank 87760 chunks, pairs 0
+  block 5/94: bank 530936 chunks, pairs 2911
+  block 10/94: bank 967741 chunks, pairs 9671
+  block 15/94: bank 1388395 chunks, pairs 20005
+  block 20/94: bank 1842507 chunks, pairs 34281
+  block 25/94: bank 2273738 chunks, pairs 50856
+  block 30/94: bank 2698352 chunks, pairs 69776
+  block 35/94: bank 3145515 chunks, pairs 92401
+  block 40/94: bank 3543290 chunks, pairs 115715
+  block 45/94: bank 3950451 chunks, pairs 142343
+  block 50/94: bank 4361276 chunks, pairs 171678
+  block 55/94: bank 4776851 chunks, pairs 202745
+  block 60/94: bank 5199019 chunks, pairs 236442
+  block 65/94: bank 5606928 chunks, pairs 272080
+  block 70/94: bank 5980866 chunks, pairs 307657
+  block 75/94: bank 6357331 chunks, pairs 345279
+  block 80/94: bank 6740321 chunks, pairs 384089
+  block 85/94: bank 7155569 chunks, pairs 426498
+  block 90/94: bank 7560269 chunks, pairs 469998
+pairs per arm: score>=1.0 (crowd ON): 287089; score>=0.5 (crowd ON): 397989; old rule (sim>=0.85, chain>=3): 228409
+ALL reads                      KPC2    257 Mb  S.aureus kept  61.6 of 61.6 Mb | S.aureus ref depth nanx, covered >=1x nan% >=3x nan% >=5x nan% | KPC2 SNP F1 99.97 indel F1 92.41
+-- score>=1.0 (crowd ON), D=5: chosen 70.2% of reads, saving 45.8% of all bases; S. aureus bases kept 82.0%, KPC2 bases kept 47.6%
+  seeder                       KPC2    122 Mb  S.aureus kept  50.5 of 61.6 Mb | S.aureus ref depth nanx, covered >=1x nan% >=3x nan% >=5x nan% | KPC2 SNP F1 99.97 indel F1 89.02
+  first-come, same bases       KPC2    140 Mb  S.aureus kept  32.9 of 61.6 Mb | S.aureus ref depth nanx, covered >=1x nan% >=3x nan% >=5x nan% | KPC2 SNP F1 99.98 indel F1 89.10
+  random 0, same bases         KPC2    139 Mb  S.aureus kept  33.9 of 61.6 Mb | S.aureus ref depth nanx, covered >=1x nan% >=3x nan% >=5x nan% | KPC2 SNP F1 99.97 indel F1 88.20
+  random 1, same bases         KPC2    140 Mb  S.aureus kept  32.6 of 61.6 Mb | S.aureus ref depth nanx, covered >=1x nan% >=3x nan% >=5x nan% | KPC2 SNP F1 99.98 indel F1 86.16
+-- score>=0.5 (crowd ON), D=5: chosen 61.5% of reads, saving 50.5% of all bases; S. aureus bases kept 73.9%, KPC2 bases kept 43.6%
+  seeder                       KPC2    112 Mb  S.aureus kept  45.6 of 61.6 Mb | S.aureus ref depth nanx, covered >=1x nan% >=3x nan% >=5x nan%
+  first-come, same bases       KPC2    128 Mb  S.aureus kept  29.9 of 61.6 Mb | S.aureus ref depth nanx, covered >=1x nan% >=3x nan% >=5x nan%
+  random 0, same bases         KPC2    128 Mb  S.aureus kept  30.1 of 61.6 Mb | S.aureus ref depth nanx, covered >=1x nan% >=3x nan% >=5x nan%
+  random 1, same bases         KPC2    128 Mb  S.aureus kept  30.0 of 61.6 Mb | S.aureus ref depth nanx, covered >=1x nan% >=3x nan% >=5x nan%
+-- old rule (sim>=0.85, chain>=3), D=5: chosen 77.2% of reads, saving 38.1% of all bases; S. aureus bases kept 91.1%, KPC2 bases kept 54.9%
+  seeder                       KPC2    141 Mb  S.aureus kept  56.1 of 61.6 Mb | S.aureus ref depth nanx, covered >=1x nan% >=3x nan% >=5x nan%
+  first-come, same bases       KPC2    160 Mb  S.aureus kept  37.5 of 61.6 Mb | S.aureus ref depth nanx, covered >=1x nan% >=3x nan% >=5x nan%
+  random 0, same bases         KPC2    159 Mb  S.aureus kept  38.3 of 61.6 Mb | S.aureus ref depth nanx, covered >=1x nan% >=3x nan% >=5x nan%
+  random 1, same bases         KPC2    159 Mb  S.aureus kept  38.7 of 61.6 Mb | S.aureus ref depth nanx, covered >=1x nan% >=3x nan% >=5x nan%
+-- score>=1.0 (crowd ON), D=10: chosen 83.2% of reads, saving 26.5% of all bases; S. aureus bases kept 96.6%, KPC2 bases kept 68.0%
+  seeder                       KPC2    175 Mb  S.aureus kept  59.5 of 61.6 Mb | S.aureus ref depth nanx, covered >=1x nan% >=3x nan% >=5x nan% | KPC2 SNP F1 99.97 indel F1 92.11
+  first-come, same bases       KPC2    190 Mb  S.aureus kept  44.8 of 61.6 Mb | S.aureus ref depth nanx, covered >=1x nan% >=3x nan% >=5x nan% | KPC2 SNP F1 99.98 indel F1 91.82
+  random 0, same bases         KPC2    190 Mb  S.aureus kept  44.7 of 61.6 Mb | S.aureus ref depth nanx, covered >=1x nan% >=3x nan% >=5x nan% | KPC2 SNP F1 99.97 indel F1 90.91
+  random 1, same bases         KPC2    189 Mb  S.aureus kept  45.5 of 61.6 Mb | S.aureus ref depth nanx, covered >=1x nan% >=3x nan% >=5x nan% | KPC2 SNP F1 99.97 indel F1 91.54
+-- score>=0.5 (crowd ON), D=10: chosen 76.7% of reads, saving 31.0% of all bases; S. aureus bases kept 92.9%, KPC2 bases kept 63.2%
+  seeder                       KPC2    163 Mb  S.aureus kept  57.3 of 61.6 Mb | S.aureus ref depth nanx, covered >=1x nan% >=3x nan% >=5x nan%
+  first-come, same bases       KPC2    178 Mb  S.aureus kept  42.0 of 61.6 Mb | S.aureus ref depth nanx, covered >=1x nan% >=3x nan% >=5x nan%
+  random 0, same bases         KPC2    178 Mb  S.aureus kept  42.0 of 61.6 Mb | S.aureus ref depth nanx, covered >=1x nan% >=3x nan% >=5x nan%
+  random 1, same bases         KPC2    178 Mb  S.aureus kept  42.0 of 61.6 Mb | S.aureus ref depth nanx, covered >=1x nan% >=3x nan% >=5x nan%
+-- old rule (sim>=0.85, chain>=3), D=10: chosen 88.2% of reads, saving 20.9% of all bases; S. aureus bases kept 98.7%, KPC2 bases kept 74.5%
+  seeder                       KPC2    192 Mb  S.aureus kept  60.8 of 61.6 Mb | S.aureus ref depth nanx, covered >=1x nan% >=3x nan% >=5x nan%
+  first-come, same bases       KPC2    204 Mb  S.aureus kept  48.6 of 61.6 Mb | S.aureus ref depth nanx, covered >=1x nan% >=3x nan% >=5x nan%
+  random 0, same bases         KPC2    203 Mb  S.aureus kept  49.1 of 61.6 Mb | S.aureus ref depth nanx, covered >=1x nan% >=3x nan% >=5x nan%
+  random 1, same bases         KPC2    204 Mb  S.aureus kept  48.7 of 61.6 Mb | S.aureus ref depth nanx, covered >=1x nan% >=3x nan% >=5x nan%
+MOCKMIX_DONE r20

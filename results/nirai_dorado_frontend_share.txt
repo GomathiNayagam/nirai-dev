@@ -1,0 +1,5 @@
+Dorado front-end share, from the model config.toml files (multiply-adds per raw sample; ARITHMETIC, NOT a timing measurement; Dorado 2.1.2 models in rawsamble_work/dorado_dl/models)
+fast@v5.2.0: conv 1->16 k5 s1 (80) + conv 16->16 k5 s1 (1,280) + conv 16->96 k19 s6 (4,864) = 6,224 | 5 LSTM layers, size 96 (61,440) | CRF linear 96->1024 (16,384) | total ~84,000 -> convolution front end ~7%
+hac@v6.0.0:  conv 1->16, 16->16, 16->1024 k19 s6 = ~53,000 | 7 LSTM layers, size 1024 (~9.8 million) | total ~9.9 million -> front end ~0.5%
+Seeder v4 trunk (5 stride-2 convs): ~21,100 per sample if run once; ~84,500 per sample when run on every 2000-sample window (stride 500, 4x overlap). So the v4 conv stack run per window costs about as many multiply-adds as the whole Dorado fast model, and ~25% of it when run once.
+Caveat: multiply-add counts are not time. Small stride-1 convolutions and LSTMs can run at different efficiency on CPU, so the true time share can differ. Not profiled inside Dorado.

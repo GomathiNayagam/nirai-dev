@@ -1,0 +1,24 @@
+
+=== Stack vs Dorado fast vs Dorado hac, same reads, 4 cores, 2026-12-22 17:11:44 ===
+  [Stack KEPT] wall 39.6 s, cpu 154 core-s, package energy 2845 J
+   KEPT: 80 reads, 7.00 M samples, partners/window 2.21
+  [Stack SKIPPED] wall 40.5 s, cpu 156 core-s, package energy 3011 J
+   SKIPPED: 80 reads, 6.75 M samples, partners/window 2.61
+  [fast startup] wall 3.9 s, cpu 10 core-s, package energy 261 J
+     peak RAM 1.4 GB, reads out 1
+  [fast KEPT] wall 27.6 s, cpu 109 core-s, package energy 2244 J
+     peak RAM 7.7 GB, reads out 80
+  [fast SKIPPED] wall 29.3 s, cpu 115 core-s, package energy 2389 J
+     peak RAM 7.7 GB, reads out 80
+  [hac startup] wall 78.9 s, cpu 79 core-s, package energy 3631 J
+     peak RAM 8.6 GB, reads out 1
+  [hac KEPT] wall 140.1 s, cpu 532 core-s, package energy 11680 J
+     peak RAM 36.8 GB, reads out 80
+  [hac SKIPPED] wall 137.0 s, cpu 523 core-s, package energy 11546 J
+     peak RAM 36.8 GB, reads out 80
+--- compute only (Dorado startup subtracted), per set
+  KEPT (7.00 M samples): Dorado fast: 24 s, 1983 J (0.296 M samples/s) | Stack 40 s, 2845 J (0.177 M samples/s) -> Stack/Dorado fast: time 1.67x, energy 1.43x
+  KEPT (7.00 M samples): Dorado hac: 61 s, 8049 J (0.114 M samples/s) | Stack 40 s, 2845 J (0.177 M samples/s) -> Stack/Dorado hac: time 0.65x, energy 0.35x
+  SKIPPED (6.75 M samples): Dorado fast: 25 s, 2128 J (0.266 M samples/s) | Stack 41 s, 3011 J (0.167 M samples/s) -> Stack/Dorado fast: time 1.60x, energy 1.41x
+  SKIPPED (6.75 M samples): Dorado hac: 58 s, 7915 J (0.116 M samples/s) | Stack 41 s, 3011 J (0.167 M samples/s) -> Stack/Dorado hac: time 0.70x, energy 0.38x
+SVHDONE

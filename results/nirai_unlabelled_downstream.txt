@@ -1,0 +1,24 @@
+
+=== unlabelled downstream test kleb_r6: reads mapped to both genomes, each read given to its best hit; variants called on the pathogen share ===
+ALL reads                    kept pathogen reads 3086, dominant reads 13688 | given to pathogen: 3151 (2992 true pathogen, 159 wrong dominant reads = 5.0%); pathogen reads lost 94 (3.0%) | labelled: depth 5.9x SNP F1 95.26 indel F1 62.76 | UNLABELLED: depth 6.0x SNP F1 95.77 indel F1 64.14
+triage D=5                   kept pathogen reads 2632, dominant reads 11360 | given to pathogen: 2682 (2542 true pathogen, 140 wrong dominant reads = 5.2%); pathogen reads lost 90 (3.4%) | labelled: depth 4.5x SNP F1 89.81 indel F1 52.40 | UNLABELLED: depth 4.6x SNP F1 90.60 indel F1 54.95
+first-come, same bases (D=5) kept pathogen reads 2341, dominant reads 10292 | given to pathogen: 2384 (2273 true pathogen, 111 wrong dominant reads = 4.7%); pathogen reads lost 68 (2.9%) | labelled: depth 4.5x SNP F1 88.20 indel F1 57.25 | UNLABELLED: depth 4.6x SNP F1 88.83 indel F1 57.14
+triage D=10                  kept pathogen reads 3009, dominant reads 13189 | given to pathogen: 3073 (2916 true pathogen, 157 wrong dominant reads = 5.1%); pathogen reads lost 93 (3.1%) | labelled: depth 5.7x SNP F1 94.92 indel F1 61.05 | UNLABELLED: depth 5.8x SNP F1 95.50 indel F1 62.94
+first-come, same bases (D=10) kept pathogen reads 2943, dominant reads 13083 | given to pathogen: 3000 (2852 true pathogen, 148 wrong dominant reads = 4.9%); pathogen reads lost 91 (3.1%) | labelled: depth 5.6x SNP F1 93.65 indel F1 61.48 | UNLABELLED: depth 5.7x SNP F1 94.43 indel F1 62.41
+UNLABELLED_DONE kleb_r6
+
+=== unlabelled downstream test r6: reads mapped to both genomes, each read given to its best hit; variants called on the pathogen share ===
+ALL reads                    kept pathogen reads 3953, dominant reads 21703 | given to pathogen: 3841 (3797 true pathogen, 44 wrong dominant reads = 1.1%); pathogen reads lost 156 (3.9%) | labelled: depth 5.7x SNP F1 94.01 indel F1 56.46 | UNLABELLED: depth 5.7x SNP F1 93.68 indel F1 56.46
+triage D=5                   kept pathogen reads 3930, dominant reads 18286 | given to pathogen: 3818 (3774 true pathogen, 44 wrong dominant reads = 1.2%); pathogen reads lost 156 (4.0%) | labelled: depth 5.6x SNP F1 93.16 indel F1 54.81 | UNLABELLED: depth 5.5x SNP F1 92.80 indel F1 54.81
+first-come, same bases (D=5) kept pathogen reads 2662, dominant reads 14606 | given to pathogen: 2578 (2551 true pathogen, 27 wrong dominant reads = 1.0%); pathogen reads lost 111 (4.2%) | labelled: depth 3.8x SNP F1 79.60 indel F1 38.89 | UNLABELLED: depth 3.8x SNP F1 79.42 indel F1 39.78
+triage D=10                  kept pathogen reads 3953, dominant reads 20380 | given to pathogen: 3841 (3797 true pathogen, 44 wrong dominant reads = 1.1%); pathogen reads lost 156 (3.9%) | labelled: depth 5.7x SNP F1 94.01 indel F1 56.46 | UNLABELLED: depth 5.7x SNP F1 93.68 indel F1 56.46
+first-come, same bases (D=10) kept pathogen reads 3342, dominant reads 18605 | given to pathogen: 3246 (3211 true pathogen, 35 wrong dominant reads = 1.1%); pathogen reads lost 131 (3.9%) | labelled: depth 4.8x SNP F1 89.48 indel F1 51.26 | UNLABELLED: depth 4.8x SNP F1 89.16 indel F1 51.26
+UNLABELLED_DONE r6
+
+=== unlabelled downstream test r20: reads mapped to both genomes, each read given to its best hit; variants called on the pathogen share ===
+ALL reads                    kept pathogen reads 12740, dominant reads 21703 | given to pathogen: 12314 (12270 true pathogen, 44 wrong dominant reads = 0.4%); pathogen reads lost 470 (3.7%) | labelled: depth 19.0x SNP F1 99.93 indel F1 82.76 | UNLABELLED: depth 18.9x SNP F1 99.93 indel F1 83.26
+triage D=5                   kept pathogen reads 12150, dominant reads 18362 | given to pathogen: 11738 (11694 true pathogen, 44 wrong dominant reads = 0.4%); pathogen reads lost 456 (3.8%) | labelled: depth 16.3x SNP F1 99.94 indel F1 80.69 | UNLABELLED: depth 16.2x SNP F1 99.94 indel F1 81.20
+first-come, same bases (D=5) kept pathogen reads 8993, dominant reads 15245 | given to pathogen: 8670 (8641 true pathogen, 29 wrong dominant reads = 0.3%); pathogen reads lost 352 (3.9%) | labelled: depth 13.3x SNP F1 99.88 indel F1 76.47 | UNLABELLED: depth 13.2x SNP F1 99.88 indel F1 76.47
+triage D=10                  kept pathogen reads 12692, dominant reads 20396 | given to pathogen: 12271 (12227 true pathogen, 44 wrong dominant reads = 0.4%); pathogen reads lost 465 (3.7%) | labelled: depth 18.7x SNP F1 99.93 indel F1 81.90 | UNLABELLED: depth 18.6x SNP F1 99.93 indel F1 82.40
+first-come, same bases (D=10) kept pathogen reads 11162, dominant reads 19113 | given to pathogen: 10778 (10741 true pathogen, 37 wrong dominant reads = 0.3%); pathogen reads lost 421 (3.8%) | labelled: depth 16.6x SNP F1 99.93 indel F1 79.83 | UNLABELLED: depth 16.5x SNP F1 99.93 indel F1 79.83
+UNLABELLED_DONE r20

@@ -1,0 +1,185 @@
+signals loaded 30000 of 30000
+  block 0/75: bank 11335 chunks, pairs 0
+  block 5/75: bank 75415 chunks, pairs 2673
+  block 10/75: bank 215129 chunks, pairs 10767
+  block 15/75: bank 373115 chunks, pairs 20082
+  block 20/75: bank 542590 chunks, pairs 29207
+  block 25/75: bank 712165 chunks, pairs 38044
+  block 30/75: bank 889309 chunks, pairs 47841
+  block 35/75: bank 1048801 chunks, pairs 54764
+  block 40/75: bank 1221724 chunks, pairs 61387
+  block 45/75: bank 1401816 chunks, pairs 67578
+  block 50/75: bank 1576592 chunks, pairs 73286
+  block 55/75: bank 1772603 chunks, pairs 79524
+  block 60/75: bank 1949655 chunks, pairs 84646
+  block 65/75: bank 2131191 chunks, pairs 89915
+  block 70/75: bank 2321694 chunks, pairs 95446
+
+=== yeast zero-shot, frozen v4: 30000 reads, aligned 95 Mb (nuclear 6.3x), chrM reads 42%; candidate pairs S>=0.4: 78446, true 69803 (89.0%); true overlap pairs >=100 b: 1497729 ===
+  nuclear        S>=0.4                               reported  36388 precision  79.7% recall 500-1k/1-2k/2-4k/4k+ 12/23/26/38
+  nuclear        S>=0.5                               reported  31449 precision  80.9% recall 500-1k/1-2k/2-4k/4k+ 9/20/24/35
+  nuclear        S>=1.0                               reported  18296 precision  86.4% recall 500-1k/1-2k/2-4k/4k+ 1/8/18/29
+  nuclear        S>=2.0                               reported   8843 precision  94.2% recall 500-1k/1-2k/2-4k/4k+ 0/1/6/24
+  nuclear        S>=0.4+0.2*log2(1+fan) [human fan]   reported  18185 precision  91.7% recall 500-1k/1-2k/2-4k/4k+ 3/10/18/28
+  chrM           S>=0.4                               reported  42058 precision  97.0% recall 500-1k/1-2k/2-4k/4k+ 2/6/12/24
+  chrM           S>=0.5                               reported  32410 precision  96.9% recall 500-1k/1-2k/2-4k/4k+ 2/5/10/21
+  chrM           S>=1.0                               reported   8689 precision  96.8% recall 500-1k/1-2k/2-4k/4k+ 0/1/4/10
+  chrM           S>=2.0                               reported   1591 precision  95.8% recall 500-1k/1-2k/2-4k/4k+ 0/0/1/4
+  chrM           S>=0.4+0.2*log2(1+fan) [human fan]   reported   5891 precision  97.1% recall 500-1k/1-2k/2-4k/4k+ 0/1/2/6
+  all            S>=0.4                               reported  78446 precision  89.0% recall 500-1k/1-2k/2-4k/4k+ 3/8/16/32
+  all            S>=0.5                               reported  63859 precision  89.0% recall 500-1k/1-2k/2-4k/4k+ 2/7/14/29
+  all            S>=1.0                               reported  26985 precision  89.8% recall 500-1k/1-2k/2-4k/4k+ 0/2/7/21
+  all            S>=2.0                               reported  10434 precision  94.4% recall 500-1k/1-2k/2-4k/4k+ 0/0/2/15
+  all            S>=0.4+0.2*log2(1+fan) [human fan]   reported  24076 precision  93.0% recall 500-1k/1-2k/2-4k/4k+ 0/2/6/18
+false pairs at S>=1.0 (nuclear): 2480; of which the two reads are on the same chrom+strand but overlap <100 b: 81
+YEAST_DONE
+
+=== yeast, OLD rule (sim>=0.85, >=3 chained chunk matches; K=3 ranks, crowd filter on as cached) vs score rules ===
+  nuclear  old rule n85>=3              reported  13842 precision  85.2% recall 2/5/11/25
+  nuclear  old rule n85>=5              reported   6161 precision  90.7% recall 0/1/4/15
+  nuclear  S>=1.0                       reported  18296 precision  86.4% recall 1/8/18/29
+  nuclear  chain>=3 any sim (S>=0.4)    reported  36388 precision  79.7% recall 12/23/26/38
+  all      old rule n85>=3              reported  33977 precision  91.9% recall 1/3/8/21
+  all      old rule n85>=5              reported  11964 precision  93.2% recall 0/1/3/12
+  all      S>=1.0                       reported  26985 precision  89.8% recall 0/2/7/21
+  all      chain>=3 any sim (S>=0.4)    reported  78446 precision  89.0% recall 3/8/16/32
+signals loaded 30000 of 30000
+  block 0/75: bank 11335 chunks, pairs 0
+  block 5/75: bank 75415 chunks, pairs 2976
+  block 10/75: bank 215129 chunks, pairs 12054
+  block 15/75: bank 373115 chunks, pairs 23206
+  block 20/75: bank 542590 chunks, pairs 35239
+  block 25/75: bank 712165 chunks, pairs 48462
+  block 30/75: bank 889309 chunks, pairs 65330
+  block 35/75: bank 1048801 chunks, pairs 79396
+  block 40/75: bank 1221724 chunks, pairs 95940
+  block 45/75: bank 1401816 chunks, pairs 113400
+  block 50/75: bank 1576592 chunks, pairs 131072
+  block 55/75: bank 1772603 chunks, pairs 148987
+  block 60/75: bank 1949655 chunks, pairs 165468
+  block 65/75: bank 2131191 chunks, pairs 184227
+  block 70/75: bank 2321694 chunks, pairs 202479
+
+=== yeast zero-shot, frozen v4, crowd filter OFF: 30000 reads, aligned 95 Mb (nuclear 6.3x), chrM reads 42%; candidate pairs S>=0.4: 188055, true 173292 (92.1%); true overlap pairs >=100 b: 1497729 ===
+  nuclear        S>=0.4                               reported  55072 precision  81.0% recall 500-1k/1-2k/2-4k/4k+ 14/28/39/75
+  nuclear        S>=0.5                               reported  48152 precision  82.0% recall 500-1k/1-2k/2-4k/4k+ 10/24/35/70
+  nuclear        S>=1.0                               reported  25605 precision  85.4% recall 500-1k/1-2k/2-4k/4k+ 1/9/21/48
+  nuclear        S>=2.0                               reported  10568 precision  92.0% recall 500-1k/1-2k/2-4k/4k+ 0/1/7/28
+  nuclear        S>=0.4+0.2*log2(1+fan) [human fan]   reported  21276 precision  89.1% recall 500-1k/1-2k/2-4k/4k+ 3/11/19/34
+  chrM           S>=0.4                               reported 132983 precision  96.8% recall 500-1k/1-2k/2-4k/4k+ 7/20/42/74
+  chrM           S>=0.5                               reported 110438 precision  96.7% recall 500-1k/1-2k/2-4k/4k+ 5/16/37/70
+  chrM           S>=1.0                               reported  30498 precision  96.1% recall 500-1k/1-2k/2-4k/4k+ 0/3/12/42
+  chrM           S>=2.0                               reported   5040 precision  95.3% recall 500-1k/1-2k/2-4k/4k+ 0/0/2/14
+  chrM           S>=0.4+0.2*log2(1+fan) [human fan]   reported  14250 precision  96.2% recall 500-1k/1-2k/2-4k/4k+ 0/1/5/20
+  all            S>=0.4                               reported 188055 precision  92.1% recall 500-1k/1-2k/2-4k/4k+ 7/21/42/74
+  all            S>=0.5                               reported 158590 precision  92.2% recall 500-1k/1-2k/2-4k/4k+ 5/17/37/70
+  all            S>=1.0                               reported  56103 precision  91.2% recall 500-1k/1-2k/2-4k/4k+ 1/4/14/45
+  all            S>=2.0                               reported  15608 precision  93.0% recall 500-1k/1-2k/2-4k/4k+ 0/0/3/22
+  all            S>=0.4+0.2*log2(1+fan) [human fan]   reported  35526 precision  91.9% recall 500-1k/1-2k/2-4k/4k+ 1/3/8/28
+false pairs at S>=1.0 (nuclear): 3737; of which the two reads are on the same chrom+strand but overlap <100 b: 116
+YEAST_DONE
+signals loaded 30000 of 30000
+  block 0/75: bank 11335 chunks, pairs 0
+  block 5/75: bank 75415 chunks, pairs 2673
+  block 10/75: bank 215129 chunks, pairs 10767
+  block 15/75: bank 373115 chunks, pairs 20082
+  block 20/75: bank 542590 chunks, pairs 29207
+  block 25/75: bank 712165 chunks, pairs 38044
+  block 30/75: bank 889309 chunks, pairs 47841
+  block 35/75: bank 1048801 chunks, pairs 54764
+  block 40/75: bank 1221724 chunks, pairs 61387
+  block 45/75: bank 1401816 chunks, pairs 67578
+  block 50/75: bank 1576592 chunks, pairs 73286
+  block 55/75: bank 1772603 chunks, pairs 79524
+  block 60/75: bank 1949655 chunks, pairs 84646
+  block 65/75: bank 2131191 chunks, pairs 89915
+  block 70/75: bank 2321694 chunks, pairs 95446
+
+=== yeast zero-shot, frozen v4, crowd filter ON, max chunk matches 100000: 30000 reads, aligned 95 Mb (nuclear 6.3x), chrM reads 42%; candidate pairs S>=0.4: 78448, true 69804 (89.0%); true overlap pairs >=100 b: 1497729 ===
+  nuclear        S>=0.4                               reported  36390 precision  79.7% recall 500-1k/1-2k/2-4k/4k+ 12/23/26/38
+  nuclear        S>=0.5                               reported  31452 precision  80.9% recall 500-1k/1-2k/2-4k/4k+ 9/20/24/35
+  nuclear        S>=1.0                               reported  18310 precision  86.4% recall 500-1k/1-2k/2-4k/4k+ 1/8/18/29
+  nuclear        S>=2.0                               reported   8964 precision  94.0% recall 500-1k/1-2k/2-4k/4k+ 0/1/6/24
+  nuclear        S>=0.4+0.2*log2(1+fan) [human fan]   reported  18214 precision  91.6% recall 500-1k/1-2k/2-4k/4k+ 3/10/19/28
+  chrM           S>=0.4                               reported  42058 precision  97.0% recall 500-1k/1-2k/2-4k/4k+ 2/6/12/24
+  chrM           S>=0.5                               reported  32410 precision  96.9% recall 500-1k/1-2k/2-4k/4k+ 2/5/10/21
+  chrM           S>=1.0                               reported   8689 precision  96.8% recall 500-1k/1-2k/2-4k/4k+ 0/1/4/10
+  chrM           S>=2.0                               reported   1591 precision  95.8% recall 500-1k/1-2k/2-4k/4k+ 0/0/1/4
+  chrM           S>=0.4+0.2*log2(1+fan) [human fan]   reported   5891 precision  97.1% recall 500-1k/1-2k/2-4k/4k+ 0/1/2/6
+  all            S>=0.4                               reported  78448 precision  89.0% recall 500-1k/1-2k/2-4k/4k+ 3/8/16/32
+  all            S>=0.5                               reported  63862 precision  89.0% recall 500-1k/1-2k/2-4k/4k+ 2/7/14/29
+  all            S>=1.0                               reported  26999 precision  89.7% recall 500-1k/1-2k/2-4k/4k+ 0/2/7/21
+  all            S>=2.0                               reported  10555 precision  94.3% recall 500-1k/1-2k/2-4k/4k+ 0/0/2/15
+  all            S>=0.4+0.2*log2(1+fan) [human fan]   reported  24105 precision  92.9% recall 500-1k/1-2k/2-4k/4k+ 0/2/6/18
+false pairs at S>=1.0 (nuclear): 2491; of which the two reads are on the same chrom+strand but overlap <100 b: 81
+YEAST_DONE
+signals loaded 30000 of 30000
+  block 0/75: bank 11779 chunks, pairs 0
+  block 5/75: bank 78508 chunks, pairs 2757
+  block 10/75: bank 223990 chunks, pairs 11197
+  block 15/75: bank 388516 chunks, pairs 20821
+  block 20/75: bank 565004 chunks, pairs 30231
+  block 25/75: bank 741617 chunks, pairs 39385
+  block 30/75: bank 926089 chunks, pairs 49239
+  block 35/75: bank 1092195 chunks, pairs 56342
+  block 40/75: bank 1272273 chunks, pairs 63105
+  block 45/75: bank 1459791 chunks, pairs 69126
+  block 50/75: bank 1641808 chunks, pairs 74840
+  block 55/75: bank 1845922 chunks, pairs 81083
+  block 60/75: bank 2030278 chunks, pairs 86217
+  block 65/75: bank 2219316 chunks, pairs 91501
+  block 70/75: bank 2417696 chunks, pairs 97059
+
+=== yeast zero-shot, frozen v4 RUN-ONCE trunk, crowd filter ON, max chunk matches 40: 30000 reads, aligned 95 Mb (nuclear 6.3x), chrM reads 42%; candidate pairs S>=0.4: 80303, true 71401 (88.9%); true overlap pairs >=100 b: 1497729 ===
+  nuclear        S>=0.4                               reported  37574 precision  79.6% recall 500-1k/1-2k/2-4k/4k+ 14/24/26/37
+  nuclear        S>=0.5                               reported  32743 precision  81.1% recall 500-1k/1-2k/2-4k/4k+ 10/22/25/35
+  nuclear        S>=1.0                               reported  19557 precision  86.4% recall 500-1k/1-2k/2-4k/4k+ 2/10/20/29
+  nuclear        S>=2.0                               reported   9677 precision  93.9% recall 500-1k/1-2k/2-4k/4k+ 0/1/8/24
+  nuclear        S>=0.4+0.2*log2(1+fan) [human fan]   reported  19546 precision  91.2% recall 500-1k/1-2k/2-4k/4k+ 4/12/20/28
+  chrM           S>=0.4                               reported  42729 precision  97.1% recall 500-1k/1-2k/2-4k/4k+ 2/6/12/24
+  chrM           S>=0.5                               reported  33233 precision  97.0% recall 500-1k/1-2k/2-4k/4k+ 2/5/10/20
+  chrM           S>=1.0                               reported   9492 precision  97.1% recall 500-1k/1-2k/2-4k/4k+ 0/1/4/10
+  chrM           S>=2.0                               reported   1784 precision  96.5% recall 500-1k/1-2k/2-4k/4k+ 0/0/1/4
+  chrM           S>=0.4+0.2*log2(1+fan) [human fan]   reported   6596 precision  97.5% recall 500-1k/1-2k/2-4k/4k+ 0/1/2/7
+  all            S>=0.4                               reported  80303 precision  88.9% recall 500-1k/1-2k/2-4k/4k+ 3/8/16/31
+  all            S>=0.5                               reported  65976 precision  89.1% recall 500-1k/1-2k/2-4k/4k+ 2/7/14/28
+  all            S>=1.0                               reported  29049 precision  89.9% recall 500-1k/1-2k/2-4k/4k+ 0/2/8/21
+  all            S>=2.0                               reported  11461 precision  94.3% recall 500-1k/1-2k/2-4k/4k+ 0/0/3/15
+  all            S>=0.4+0.2*log2(1+fan) [human fan]   reported  26142 precision  92.8% recall 500-1k/1-2k/2-4k/4k+ 0/2/7/18
+false pairs at S>=1.0 (nuclear): 2657; of which the two reads are on the same chrom+strand but overlap <100 b: 96
+YEAST_DONE
+signals loaded 30000 of 30000
+  block 0/75: bank 11779 chunks, pairs 0
+  block 5/75: bank 78508 chunks, pairs 2757
+  block 10/75: bank 223990 chunks, pairs 11197
+  block 15/75: bank 388516 chunks, pairs 20821
+  block 20/75: bank 565004 chunks, pairs 30231
+  block 25/75: bank 741617 chunks, pairs 39385
+  block 30/75: bank 926089 chunks, pairs 49239
+  block 35/75: bank 1092195 chunks, pairs 56341
+  block 40/75: bank 1272273 chunks, pairs 63104
+  block 45/75: bank 1459791 chunks, pairs 69125
+  block 50/75: bank 1641808 chunks, pairs 74840
+  block 55/75: bank 1845922 chunks, pairs 81084
+  block 60/75: bank 2030278 chunks, pairs 86217
+  block 65/75: bank 2219316 chunks, pairs 91500
+  block 70/75: bank 2417696 chunks, pairs 97058
+
+=== yeast zero-shot, frozen v4 RUN-ONCE trunk, HNSW efSearch 256, crowd filter ON, max chunk matches 40: 30000 reads, aligned 95 Mb (nuclear 6.3x), chrM reads 42%; candidate pairs S>=0.4: 80296, true 71395 (88.9%); true overlap pairs >=100 b: 1497729 ===
+  nuclear        S>=0.4                               reported  37567 precision  79.6% recall 500-1k/1-2k/2-4k/4k+ 14/24/26/37
+  nuclear        S>=0.5                               reported  32734 precision  81.1% recall 500-1k/1-2k/2-4k/4k+ 10/22/25/35
+  nuclear        S>=1.0                               reported  19552 precision  86.4% recall 500-1k/1-2k/2-4k/4k+ 2/10/20/29
+  nuclear        S>=2.0                               reported   9673 precision  93.9% recall 500-1k/1-2k/2-4k/4k+ 0/1/8/24
+  nuclear        S>=0.4+0.2*log2(1+fan) [human fan]   reported  19536 precision  91.2% recall 500-1k/1-2k/2-4k/4k+ 3/12/20/28
+  chrM           S>=0.4                               reported  42729 precision  97.1% recall 500-1k/1-2k/2-4k/4k+ 2/6/12/24
+  chrM           S>=0.5                               reported  33233 precision  97.0% recall 500-1k/1-2k/2-4k/4k+ 2/5/10/20
+  chrM           S>=1.0                               reported   9492 precision  97.1% recall 500-1k/1-2k/2-4k/4k+ 0/1/4/10
+  chrM           S>=2.0                               reported   1784 precision  96.5% recall 500-1k/1-2k/2-4k/4k+ 0/0/1/4
+  chrM           S>=0.4+0.2*log2(1+fan) [human fan]   reported   6596 precision  97.5% recall 500-1k/1-2k/2-4k/4k+ 0/1/2/7
+  all            S>=0.4                               reported  80296 precision  88.9% recall 500-1k/1-2k/2-4k/4k+ 3/8/16/31
+  all            S>=0.5                               reported  65967 precision  89.1% recall 500-1k/1-2k/2-4k/4k+ 2/7/14/28
+  all            S>=1.0                               reported  29044 precision  89.9% recall 500-1k/1-2k/2-4k/4k+ 0/2/8/21
+  all            S>=2.0                               reported  11457 precision  94.3% recall 500-1k/1-2k/2-4k/4k+ 0/0/3/15
+  all            S>=0.4+0.2*log2(1+fan) [human fan]   reported  26132 precision  92.8% recall 500-1k/1-2k/2-4k/4k+ 0/2/7/18
+false pairs at S>=1.0 (nuclear): 2657; of which the two reads are on the same chrom+strand but overlap <100 b: 96
+YEAST_DONE

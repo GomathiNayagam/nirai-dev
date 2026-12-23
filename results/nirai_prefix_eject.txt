@@ -1,0 +1,75 @@
+[prefix5000_D5]   100/31422 reads, chosen so far 100.0%, 1 s
+[full_D5]   100/31422 reads, chosen so far 100.0%, 1 s
+[prefix4000_D5]   100/31422 reads, chosen so far 100.0%, 1 s
+[prefix10000_D5]   100/31422 reads, chosen so far 100.0%, 1 s
+[prefix4000_D5]   5100/31422 reads, chosen so far 100.0%, 154 s
+[prefix5000_D5]   5100/31422 reads, chosen so far 100.0%, 156 s
+[prefix10000_D5]   5100/31422 reads, chosen so far 100.0%, 180 s
+[full_D5]   5100/31422 reads, chosen so far 97.9%, 231 s
+[prefix4000_D5]   10100/31422 reads, chosen so far 100.0%, 357 s
+[prefix5000_D5]   10100/31422 reads, chosen so far 100.0%, 360 s
+[prefix10000_D5]   10100/31422 reads, chosen so far 100.0%, 416 s
+[full_D5]   10100/31422 reads, chosen so far 89.2%, 504 s
+[prefix4000_D5]   15100/31422 reads, chosen so far 100.0%, 573 s
+[prefix5000_D5]   15100/31422 reads, chosen so far 100.0%, 578 s
+[prefix10000_D5]   15100/31422 reads, chosen so far 100.0%, 668 s
+[full_D5]   15100/31422 reads, chosen so far 80.5%, 732 s
+[prefix4000_D5]   20100/31422 reads, chosen so far 100.0%, 806 s
+[prefix5000_D5]   20100/31422 reads, chosen so far 100.0%, 814 s
+[full_D5]   20100/31422 reads, chosen so far 74.0%, 938 s
+[prefix10000_D5]   20100/31422 reads, chosen so far 100.0%, 939 s
+[prefix4000_D5]   25100/31422 reads, chosen so far 100.0%, 1039 s
+[prefix5000_D5]   25100/31422 reads, chosen so far 100.0%, 1048 s
+[full_D5]   25100/31422 reads, chosen so far 69.8%, 1119 s
+[prefix10000_D5]   25100/31422 reads, chosen so far 100.0%, 1213 s
+[prefix4000_D5]   30100/31422 reads, chosen so far 100.0%, 1279 s
+[prefix5000_D5]   30100/31422 reads, chosen so far 100.0%, 1289 s
+[full_D5]   30100/31422 reads, chosen so far 67.1%, 1298 s
+[full_D5] chosen 66.3% of reads; samples of chosen reads 53.7%; ejected-read tails (pore time not spent) 0.0% of all samples; search+index 1346 s
+[full_D5] PFXDONE
+[prefix4000_D5] chosen 100.0% of reads; samples of chosen reads 100.0%; ejected-read tails (pore time not spent) 0.0% of all samples; search+index 1347 s
+[prefix4000_D5] PFXDONE
+[prefix5000_D5] chosen 100.0% of reads; samples of chosen reads 100.0%; ejected-read tails (pore time not spent) 0.0% of all samples; search+index 1356 s
+[prefix5000_D5] PFXDONE
+[prefix10000_D5]   30100/31422 reads, chosen so far 100.0%, 1470 s
+[prefix10000_D5] chosen 100.0% of reads; samples of chosen reads 100.0%; ejected-read tails (pore time not spent) 0.0% of all samples; search+index 1532 s
+[prefix10000_D5] PFXDONE
+[eval] 
+=== full_D5: 66.3% of reads chosen; basecalled 53.7% of samples; pore time spent 53.7% (saved 46.3%) ===
+[eval]   all mapped reads:        mean 43.2x, >=5x 100.0%, >=10x 100.0%, >=20x 100.0%
+[eval]   this run (ejected = prefix only): mean 21.8x, >=5x 100.0%, >=10x 100.0%, >=20x 73.3%
+[eval]   first-come, same pore time:       mean 23.3x, >=5x 100.0%, >=10x 99.5%, >=20x 70.9%
+[eval] 
+=== prefix10000_D5: 100.0% of reads chosen; basecalled 100.0% of samples; pore time spent 100.0% (saved 0.0%) ===
+[eval]   all mapped reads:        mean 43.2x, >=5x 100.0%, >=10x 100.0%, >=20x 100.0%
+[eval]   this run (ejected = prefix only): mean 43.2x, >=5x 100.0%, >=10x 100.0%, >=20x 100.0%
+[eval]   first-come, same pore time:       mean 43.2x, >=5x 100.0%, >=10x 100.0%, >=20x 100.0%
+[eval]   ejections tested (mapped, tail >= 1 kb): 2; WRONG (tail not yet covered to 75% of D, same-strand oracle): 0 = 0.0%; tail bases at risk 0.0% of ejected tail bases
+[eval]   head of ejected reads: mean deficit 0.00 (0 = fully covered); share of heads with deficit >= 0.25: 0.0%
+[eval] 
+=== prefix4000_D5: 100.0% of reads chosen; basecalled 100.0% of samples; pore time spent 100.0% (saved 0.0%) ===
+[eval]   all mapped reads:        mean 43.2x, >=5x 100.0%, >=10x 100.0%, >=20x 100.0%
+[eval]   this run (ejected = prefix only): mean 43.2x, >=5x 100.0%, >=10x 100.0%, >=20x 100.0%
+[eval]   first-come, same pore time:       mean 43.2x, >=5x 100.0%, >=10x 100.0%, >=20x 100.0%
+[eval]   ejections tested (mapped, tail >= 1 kb): 0; WRONG (tail not yet covered to 75% of D, same-strand oracle): 0 = 0.0%; tail bases at risk 0.0% of ejected tail bases
+[eval]   head of ejected reads: mean deficit nan (0 = fully covered); share of heads with deficit >= 0.25: nan%
+[eval] 
+=== prefix5000_D5: 100.0% of reads chosen; basecalled 100.0% of samples; pore time spent 100.0% (saved 0.0%) ===
+[eval]   all mapped reads:        mean 43.2x, >=5x 100.0%, >=10x 100.0%, >=20x 100.0%
+[eval]   this run (ejected = prefix only): mean 43.2x, >=5x 100.0%, >=10x 100.0%, >=20x 100.0%
+[eval]   first-come, same pore time:       mean 43.2x, >=5x 100.0%, >=10x 100.0%, >=20x 100.0%
+[eval]   ejections tested (mapped, tail >= 1 kb): 0; WRONG (tail not yet covered to 75% of D, same-strand oracle): 0 = 0.0%; tail bases at risk 0.0% of ejected tail bases
+[eval]   head of ejected reads: mean deficit nan (0 = fully covered); share of heads with deficit >= 0.25: nan%
+[eval] EVALDONE
+[prefix10000_D5]   overlaps per read (last 1000): mean 0.00, share with >=4: 0%
+[prefix10000_D5]   100/6000 reads, chosen so far 100.0%, 1 s
+[prefix10000_D5]   overlaps per read (last 1000): mean 0.04, share with >=4: 0%
+[prefix10000_D5]   5100/6000 reads, chosen so far 100.0%, 117 s
+[prefix10000_D5] chosen 100.0% of reads; samples of chosen reads 100.0%; ejected-read tails (pore time not spent) 0.0% of all samples; search+index 145 s
+[prefix10000_D5] PFXDONE
+[full_D5]   overlaps per read (last 1000): mean 0.00, share with >=4: 0%
+[full_D5]   100/6000 reads, chosen so far 100.0%, 1 s
+[full_D5]   overlaps per read (last 1000): mean 3.08, share with >=4: 32%
+[full_D5]   5100/6000 reads, chosen so far 97.9%, 176 s
+[full_D5] chosen 96.7% of reads; samples of chosen reads 97.6%; ejected-read tails (pore time not spent) 0.0% of all samples; search+index 217 s
+[full_D5] PFXDONE

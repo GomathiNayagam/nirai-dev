@@ -1,0 +1,36 @@
+
+=== close-pair mix gut_r6: 105541 reads; dominant E. coli 76691 reads 104 Mb (20.0x); rare Salmonella 28850 reads 28.8 Mb (6.0x), 21.7% of bases ===
+signals loaded 105541 of 105541; exact search stride 500, blocks of 400
+  block 0/263: bank 16514 chunks, pairs 0
+  block 20/263: bank 283051 chunks, pairs 5241
+  block 40/263: bank 541357 chunks, pairs 12999
+  block 60/263: bank 820067 chunks, pairs 22954
+  block 80/263: bank 1074291 chunks, pairs 36176
+  block 100/263: bank 1332341 chunks, pairs 52864
+  block 120/263: bank 1581664 chunks, pairs 71719
+  block 140/263: bank 1832062 chunks, pairs 92700
+  block 160/263: bank 2094840 chunks, pairs 117635
+  block 180/263: bank 2336134 chunks, pairs 142876
+  block 200/263: bank 2597946 chunks, pairs 171509
+  block 220/263: bank 2843870 chunks, pairs 200822
+  block 240/263: bank 3108751 chunks, pairs 232258
+  block 260/263: bank 3366902 chunks, pairs 265690
+pairs with score>=1.0: 40148; between the two species 193 (0.48%)
+  rare (pathogen) query reads: 1865 of 28850 have an overlap; 65 have a cross-species overlap (0.2%)
+  dominant query reads: 11084 of 76691 have an overlap; 68 have a cross-species overlap (0.1%)
+ALL reads                          pathogen kept  28.8 of 28.8 Mb: depth 5.7x, >=1x 99.5% >=3x 91.0% >=5x 65.7% >=10x 7.4% | dominant kept   104 of 104 Mb: depth 18.7x, >=10x 96.4% 
+-- score>=1.0 (all pairs), D=5: chosen 99.2% of reads, saving 5.1% of all bases; pathogen bases kept 99.9%, dominant bases kept 93.6%
+  seeder                           pathogen kept  28.8 of 28.8 Mb: depth 5.7x, >=1x 99.5% >=3x 91.0% >=5x 65.7% >=10x 7.3% | dominant kept    98 of 104 Mb: depth 17.5x, >=10x 95.8% 
+  first-come, same bases           pathogen kept  27.3 of 28.8 Mb: depth 5.4x, >=1x 99.4% >=3x 89.3% >=5x 61.4% >=10x 5.5% | dominant kept    99 of 104 Mb: depth 17.7x, >=10x 95.0% 
+  random 0, same bases             pathogen kept  27.4 of 28.8 Mb: depth 5.4x, >=1x 99.4% >=3x 89.1% >=5x 61.7% >=10x 5.8% | dominant kept    99 of 104 Mb: depth 17.7x, >=10x 94.9% 
+  random 1, same bases             pathogen kept  27.4 of 28.8 Mb: depth 5.4x, >=1x 99.4% >=3x 89.4% >=5x 61.9% >=10x 5.8% | dominant kept    99 of 104 Mb: depth 17.7x, >=10x 94.9% 
+-- score>=1.0 (same-species pairs only), D=5: chosen 99.2% of reads, saving 5.0% of all bases; pathogen bases kept 99.9%, dominant bases kept 93.6%
+  seeder                           pathogen kept  28.8 of 28.8 Mb: depth 5.7x, >=1x 99.5% >=3x 91.0% >=5x 65.7% >=10x 7.3% | dominant kept    98 of 104 Mb: depth 17.5x, >=10x 95.8% 
+-- score>=1.0 (all pairs), D=10: chosen 99.9% of reads, saving 1.2% of all bases; pathogen bases kept 100.0%, dominant bases kept 98.5%
+  seeder                           pathogen kept  28.8 of 28.8 Mb: depth 5.7x, >=1x 99.5% >=3x 91.0% >=5x 65.7% >=10x 7.4% | dominant kept   103 of 104 Mb: depth 18.5x, >=10x 96.4% 
+  first-come, same bases           pathogen kept  28.5 of 28.8 Mb: depth 5.6x, >=1x 99.5% >=3x 90.7% >=5x 64.9% >=10x 7.0% | dominant kept   103 of 104 Mb: depth 18.5x, >=10x 96.1% 
+  random 0, same bases             pathogen kept  28.5 of 28.8 Mb: depth 5.6x, >=1x 99.5% >=3x 90.6% >=5x 64.7% >=10x 7.0% | dominant kept   103 of 104 Mb: depth 18.5x, >=10x 96.1% 
+  random 1, same bases             pathogen kept  28.4 of 28.8 Mb: depth 5.6x, >=1x 99.5% >=3x 90.6% >=5x 64.7% >=10x 6.9% | dominant kept   103 of 104 Mb: depth 18.5x, >=10x 96.2% 
+-- score>=1.0 (same-species pairs only), D=10: chosen 99.9% of reads, saving 1.2% of all bases; pathogen bases kept 100.0%, dominant bases kept 98.5%
+  seeder                           pathogen kept  28.8 of 28.8 Mb: depth 5.7x, >=1x 99.5% >=3x 91.0% >=5x 65.7% >=10x 7.4% | dominant kept   103 of 104 Mb: depth 18.5x, >=10x 96.4% 
+PAIRMIX_DONE gut_r6

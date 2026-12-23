@@ -1,0 +1,20 @@
+embedding 30000 reads: 208 s
+
+=== Zymo 16S rep 1, 30000 reads, NO partner chains; K=64; all-reads vs certificate 28.6 ===
+-- D=5 T=0.8: kept 8129 reads (27.1%); skipped 72.9% reads; time 66 s (0.002 s/read, search+index only)
+   abundance error vs all-reads: kept-only 13.4, corrected 3.3; vs certificate: kept-only 26.5, corrected 31.0; wrong species on skipped 1011 of 21871; basecalling avoided fast 535 s, hac 8096 s
+-- D=5 T=0.9: kept 29986 reads (100.0%); skipped 0.0% reads; time 144 s (0.005 s/read, search+index only)
+   abundance error vs all-reads: kept-only 0.0, corrected 0.0; vs certificate: kept-only 28.6, corrected 28.6; wrong species on skipped 5 of 14; basecalling avoided fast 0 s, hac 6 s
+-- D=10 T=0.8: kept 11263 reads (37.5%); skipped 62.5% reads; time 78 s (0.003 s/read, search+index only)
+   abundance error vs all-reads: kept-only 13.1, corrected 2.3; vs certificate: kept-only 27.4, corrected 30.5; wrong species on skipped 766 of 18737; basecalling avoided fast 452 s, hac 6838 s
+-- D=10 T=0.9: kept 29991 reads (100.0%); skipped 0.0% reads; time 144 s (0.005 s/read, search+index only)
+   abundance error vs all-reads: kept-only 0.0, corrected 0.0; vs certificate: kept-only 28.6, corrected 28.6; wrong species on skipped 5 of 9; basecalling avoided fast 0 s, hac 6 s
+-- D=20 T=0.8: kept 15334 reads (51.1%); skipped 48.9% reads; time 93 s (0.003 s/read, search+index only)
+   abundance error vs all-reads: kept-only 12.2, corrected 1.5; vs certificate: kept-only 27.6, corrected 30.1; wrong species on skipped 516 of 14666; basecalling avoided fast 348 s, hac 5266 s
+-- D=20 T=0.9: kept 29996 reads (100.0%); skipped 0.0% reads; time 144 s (0.005 s/read, search+index only)
+   abundance error vs all-reads: kept-only 0.0, corrected 0.0; vs certificate: kept-only 28.6, corrected 28.6; wrong species on skipped 2 of 4; basecalling avoided fast 0 s, hac 4 s
+-- D=50 T=0.8: kept 21951 reads (73.2%); skipped 26.8% reads; time 116 s (0.004 s/read, search+index only)
+   abundance error vs all-reads: kept-only 8.6, corrected 0.7; vs certificate: kept-only 26.3, corrected 29.3; wrong species on skipped 229 of 8049; basecalling avoided fast 186 s, hac 2815 s
+-- D=50 T=0.9: kept 29998 reads (100.0%); skipped 0.0% reads; time 144 s (0.005 s/read, search+index only)
+   abundance error vs all-reads: kept-only 0.0, corrected 0.0; vs certificate: kept-only 28.6, corrected 28.6; wrong species on skipped 2 of 2; basecalling avoided fast 0 s, hac 2 s
+NOPARTNEREND

@@ -1,0 +1,25 @@
+
+=== Nirai vs Dorado fast, strep mix r6 first 10000 reads: 499.8 M samples (~40.0 Mb), 4 cores (taskset), D=5 ===
+idle package power 12.6 W (30 s)
+  [Nirai gate (all reads)] wall 4.4 s, cpu 10.4 core-s, package energy 226 J (above idle 171 J), peak RAM of this process 2313 MB
+     gate: scored 9590 of 10000 reads (>= 1 s); skipped 172 reads
+  [Nirai overlap pass + triage] wall 789.9 s, cpu 3125.2 core-s, package energy 63983 J (above idle 54001 J), peak RAM of this process 3306 MB
+     kept 9302 of 10000 reads, 88.9% of samples (basecalled); gate removed 1.7% of samples before triage
+  sets: 80 KEPT and 80 SKIPPED S. dysgalactiae reads (40-190k samples)
+  [dorado fast startup (1 read)] wall 4.4 s, cpu 16.4 core-s, package energy 337 J (above idle 281 J), peak RAM of this process 2380 MB
+     dorado process peak RAM 1864 MB, reads out 1
+  [Stack KEPT] wall 38.2 s, cpu 148.1 core-s, package energy 2795 J (above idle 2313 J), peak RAM of this process 2493 MB
+  [dorado fast KEPT reads] wall 29.3 s, cpu 115.8 core-s, package energy 2420 J (above idle 2049 J), peak RAM of this process 2493 MB
+     dorado process peak RAM 8474 MB, reads out 80
+  KEPT (7.00 M samples): wall s: Stack 38 vs Dorado fast 29 minus startup 4 = 25  ->  Stack is 1.5x
+  KEPT (7.00 M samples): cpu core-s: Stack 148 vs Dorado fast 116 minus startup 16 = 99  ->  Stack is 1.5x
+  KEPT (7.00 M samples): energy J: Stack 2795 vs Dorado fast 2420 minus startup 337 = 2082  ->  Stack is 1.3x
+  KEPT: partners per window 2.21; identity Stack 85.31% (77 mapped), Dorado fast 90.97% (79 mapped), hac public 95.52%
+  [Stack SKIPPED] wall 39.4 s, cpu 151.8 core-s, package energy 2863 J (above idle 2365 J), peak RAM of this process 2493 MB
+  [dorado fast SKIPPED reads] wall 8.7 s, cpu 33.4 core-s, package energy 691 J (above idle 582 J), peak RAM of this process 2493 MB
+     dorado process peak RAM 4145 MB, reads out 80
+  SKIPPED (6.75 M samples): wall s: Stack 39 vs Dorado fast 9 minus startup 4 = 4  ->  Stack is 9.3x
+  SKIPPED (6.75 M samples): cpu core-s: Stack 152 vs Dorado fast 33 minus startup 16 = 17  ->  Stack is 8.9x
+  SKIPPED (6.75 M samples): energy J: Stack 2863 vs Dorado fast 691 minus startup 337 = 354  ->  Stack is 8.1x
+  SKIPPED: partners per window 2.61; identity Stack 85.92% (77 mapped), Dorado fast 90.98% (78 mapped), hac public 94.53%
+KEPTDONE

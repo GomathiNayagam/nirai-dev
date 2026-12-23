@@ -39,7 +39,58 @@ nirai triage --paf online.paf -D 5 --gate decisions.tsv -o chosen.tsv   # redund
 - The gate and triage are software steps on recorded POD5 files. Ejecting a read while it is in the pore needs the sequencer's Read Until interface and is not implemented.
 - The package reproduces the replay rule used in `scripts/`; `tests/` has unit tests (`pytest`).
 
+### Seeder triage: the setting to use (frozen v4, kept as the default on 5 Dec 2026)
+
+Instead of Rawsamble overlaps, the redundancy rule can take overlaps from the learned seeder (weights `models/overlap_seeder/overlap_enc_v4.pt`, frozen, tag `seeder-v4-frozen`). It needs raw signal only: no reference, no basecalls, no organism label. The code is in the scripts; the `nirai` command line does not call the seeder yet. Worked examples: `scripts/mockmix_saur.py` (embedding, search, pair scoring, triage) and `scripts/kpc2_regions.py` (region test).
+
+| Step | Setting |
+|---|---|
+| Chunks | 2000 samples, stride 500, median/MAD normalised, clipped to +-4 |
+| Search | exact inner-product search (faiss) of each new read's chunks against the chunks of all earlier reads; 10 neighbours, keep rank < 3 and similarity >= 0.70 |
+| Crowd filter | drop a query chunk when its 10th neighbour is within 0.08 of its best (ON) |
+| Pair | at least 3 chunk matches that chain on a line with slope 0.55 to 1.8 (tolerance 0.1, slack 600); pair score S = sum of clip(similarity - 0.70, 0) over the chain |
+| Rule | **S >= 1.0** reports an overlap; no fan-out term, no length correction |
+| Triage | `nirai.triage.triage(..., D=5, tau=0.25, length_correct=False)`; reads under about 1 kb are always basecalled. **Pass `length_correct=False` explicitly**: the function turns it on by default when D >= 5. |
+| D | 5 by default; 10 when the variant caller needs more depth |
+
+Why this setting (all zero-shot with the frozen weights; results in `results/`):
+- KPC2, 44x pooled: D=5 saves 43 to 53% of bases and D=10 saves 24 to 35%, with SNP F1 within 0.02 of all reads and indel F1 at or above first-come at the same bases (`nirai_triage_seeder_assembly_kpc2_v4.txt`, `nirai_triage_seeder_payoff_kpc2_v4.txt`).
+- Mock mix with a rare genome (S. aureus at 6x and 20x added to KPC2): it keeps the rare genome near its full depth where first-come and random lose part of it (`nirai_mockmix_saur.txt`).
+- Region test (KPC2, 11x base plus three regions at 21.6x, `nirai_kpc2_regions.txt`): at D=5 it keeps 77% of the reads in the over-covered regions and 92% of the others (first-come keeps both at 93%) and loses no coverage.
+- Not tuned per organism: fixed S >= 1.0 gives pair precision 91 to 98% on bacteria and 72% on real human chr20 (`nirai_fan_norm_test.txt`). A fan-out rule fitted on human did not transfer to bacteria and is not part of the setting.
+
+Known limits of this setting:
+- It finds about half of the true overlaps and shortens the ones it finds, so the depth estimate is about half the true depth (reads of 1 kb and longer: 53% of true overlap bases). It therefore thins less than perfect overlaps would: D=5 saved 6.7% of bases in the region test against 32% for the oracle. The errors are on the safe side (extra reads kept, not lost).
+- The rule counts same-strand overlaps only, so D=5 means about 5 per strand, roughly 10x in total.
+- Yeast zero-shot (30,000 reads): pair precision is 86% on nuclear reads, but recall of overlaps of 4 kb and longer is 29% against about 85% on bacteria and human (`nirai_seeder_yeast.txt`). The cause is not known yet.
+- Human repeats give false pairs (precision 72% at S >= 1.0 on real chr20, 41% on simulated signal).
+
 ## To do
+
+### Top priority (added 6 Dec 2026): a light-weight basecaller that uses the seeder's overlap information
+
+Idea: after Nirai chooses reads, spend less on basecalling them by using the depth and overlap information the seeder already has. Three options the user wants, in order (the fourth, overlap-guided decoding, is not planned):
+1. **Cheap model plus consensus.** Where the seeder says a region has at least D reads, call with the fast model and let depth average out the errors, instead of hac on every read. Test: variant F1 of fast calls on the chosen reads against hac calls on the same reads (script `scripts/kpc2_fast_vs_hac.py`, queued 6 Dec 2026, result `results/nirai_kpc2_fast_vs_hac.txt`).
+2. **Tiered basecalling.** Fast model for reads in well-covered regions, hac (or sup) only for reads in thin regions or with low confidence; the seeder's depth estimate decides the tier (the same script has a tiered arm, deficit >= 0.6 goes to hac).
+3. **Shared front end.** Train a new model whose first convolution layers serve both the seeder (chunk embedding) and a light basecaller, so the encoder work (75% of the seeder's time) is not paid twice. Needs new training; the frozen v4 weights stay untouched. Design first, after 1 and 2 show that fast calls plus depth are good enough.
+Open questions: fast-model accuracy at these depths (homopolymers, methylation contexts that consensus cannot fix), cost of the uncapped chain step, and a clinical endpoint (species call, resistance-gene detection) on the chosen reads.
+
+**Status (7 Dec 2026), measured, single runs:**
+- Options 1 and 2 do not work with the fast model (`results/nirai_kpc2_fast_vs_hac.txt`, KPC2 44x chosen reads): indel F1 fast 22.5 (D=5) / 26.5 (D=10) vs hac 89.8 / 92.8; tiered 75.4 / 82.4. Fast calls pooled at 30x do not fix indels (recall 13 to 15%), so the errors are systematic. SNP F1 is fine.
+- Option 3 (shared front end) is not worth building: Dorado's front-end convolutions are about 7% of fast and 0.5% of hac compute (`results/nirai_dorado_frontend_share.txt`, arithmetic from the model configs, not a timing).
+- **Run-once encoder (7 Dec 2026):** run the frozen v4 conv layers once per read and pool windows from the frame features (v4 weights untouched; now the DEFAULT in the release repo (`Seeder(run_once=False)` gives the per-window encoder; commit `acb2eca`, 8 Dec)). Encoder alone 3.4x faster on 300 KPC2 reads, embeddings match v4 at cosine 0.997 (`results/nirai_trunk_once_test.txt`). Quality (`results/nirai_runonce_validation.txt`, single runs): yeast and KPC2 triage match v4 (KPC2 D=5 48.8% saved, indel F1 90.12 vs 49.4%, 89.78); simulated human precision 40.6% vs 41.1%; **real human chr20 precision 70.2% vs 72.2% (misses the 1-point limit) with recall up to 6 points higher.** **End-to-end time (preliminary, 20,000 melb2 reads, 4 cores, 8 GB, exact search): 734 s per-window vs 750 s run-once, no gain.** The encoder falls from 256 s to 106 s, but with exact search it is only 35% of the seeder, and the rest (search, voting) grew from 478 s to 644 s for a reason not yet known. Peak memory 6.8 GB vs 1.6 GB. So the earlier estimate of about 2x end to end (seeder at ~24% of Dorado fast) is NOT supported; both modes run at about 34 kb/s against Dorado fast's 22 kb/s. Repeat runs with RAPL energy are still running (`signal_poc/timing/timing.txt`). The larger lever is the search step (approximate or compact index), not the encoder.
+- **Signal-consensus basecaller (new idea, proof of concept, `results/nirai_signal_consensus_poc.txt`):** merge the signals of overlapping reads first, then basecall once. Alignment of overlapping signals works (median error 0.44 bases from a coarse start). Naive sample averaging makes fast-model basecalling worse (error 10.4% single read, 13.6% for 3 reads, 19.6% for 8). Variants tried 7 Dec: an alignment-quality filter helps (3 reads 11.9% vs 13.6%) but still loses to the single read, and a step-like chunk-mean merge cannot be basecalled at all (even the single read chunked fails). Next: noise-restored merge, hac, real seeder anchors, and a learned multi-read basecaller (aligned stack of N signals as N input channels, CTC training, needs GPU).
+
+**To do, in order:**
+**Update 8 Dec 2026 (measured):** the slow part was nearest-neighbour search (69 to 85% of seeder time), not the encoder. One exact search per 400-read block gives identical overlaps and makes the seeder 2.6x faster (20,000 melb2 reads, 4 cores: 861 s to 329 s with run-once; Dorado fast 1,071 s). At full depth exact search grows with the bank (KPC2 271 Mb: 9,994 s on 16 threads); optional HNSW (`hnsw_ef=256`) is 3.3x faster there with the same overlaps (265,396 vs 265,375 pairs; KPC2 D=5 saves 48.8%, indel F1 90.12; yeast identical) but needs 8.1 GB at 271 Mb. Stride-normalised score removes the human precision gap (run-once S>=1.04: 71.3% vs 72.2%; matched count: 73.2% vs 72.2%). Run-once with the normalised score is now the default (KPC2 final check: D=5 saves 48.5%, indel F1 90.40 vs first-come 88.82; D=10 29.2%, 92.16 vs 91.25). Against Dorado fast on 4 CPU cores the break-even is only about 5% at D=5 and a loss at D=10, so the case is hac/sup (not measured). Details: HANDOFF.md section 10.
+**Partial-read triage (8 Dec 2026) rejected:** basecalling only the under-covered stretches of chosen reads does not help: at the same threshold it basecalls more bases than whole-read triage (145 vs 139 Mb at D=5), and a stricter version (129 Mb) loses 2.9 indel F1 points (87.20 vs 90.12) and scores no better than first-come at the same bases (`results/nirai_partial_read_triage_kpc2.txt`).
+1. Cut HNSW memory (compact index) and measure full-run energy (read RAPL every few minutes: the counter wraps). Measure Dorado hac/sup time and energy on the same reads (later, 50 GB cap, idle machine).
+2. Signal-consensus proof of concept: event-level merge and alignment filter (running), then hac, then anchors from the real seeder instead of truth positions.
+3. If any merge variant beats the single read: write the learned multi-read basecaller as a funded aim (training data: move-table labels and references already exist for KPC2, melb2, HG002, yeast).
+
+### Planned (added 30 Nov 2026): energy and time of the seeder against Dorado hac and sup
+
+Measured so far (`results/nirai_seeder_vs_dorado_melb2.txt`): on 4 cores and 8 GB, for 20,000 melb2 reads, Dorado **fast** needs 1,071 s and 39.9 kJ above idle; seeder v2 with search needs 558 s and 21.9 kJ (55% of fast). Triage skips 19 to 34% of bases, so against `fast` it is a net loss. Open: the same test with Dorado **hac** (and sup), same reads, same 4 cores, RAPL energy, seeder at stride 500 and 250. Dorado hac on CPU needs more than 38 GB of memory, so run it alone with a 50 GB cap. Net saving = share of basecalling skipped minus seeder cost as a share of basecalling cost. Also test GPU: encoder and gate on a GPU next to a GPU basecaller (no GPU on this machine yet; needs a cluster or cloud node).
 
 ### Top priority: find likely-fail reads in real time
 
@@ -136,6 +187,7 @@ Recent items, newest first. Numbers come from the files in `results/`; scripts a
 - `nirai/` the package (gate, triage, CLI); `tests/`
 - `scripts/` experiment code (paths are absolute and point to the author's machine; set `KROOT` and edit `P`/`REF` constants to rerun).
 - `results/` plain-text outputs quoted above.
+- `docs/` design notes (`design_light_basecaller_shared_frontend.md`: shared front end for the seeder and a light basecaller).
 
 ## Dependencies
 

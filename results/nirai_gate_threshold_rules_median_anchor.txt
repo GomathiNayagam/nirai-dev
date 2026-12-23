@@ -1,0 +1,98 @@
+keep=0.98, K=300, update every 100 reads.   good kept / low caught in %; skip%: mean, sd, max over blocks; worst-block good kept
+run                        n  low % | rule                   good kept low caught | skip mean    sd   max | worst blk good kept
+melb2 (whole run)     568000    5.7 | fixed (first 300)          99.19       30.2 |      3.38  2.07  11.2 |               98.30
+                                    | roll-quant W=1000          99.20       16.1 |      2.22  0.15   2.6 |               98.65
+                                    | roll-quant W=5000          99.37       16.8 |      2.18  0.27   2.8 |               98.75
+                                    | med-offset K0=300          99.43       25.4 |      2.77  1.55   8.9 |               99.29
+                                    | med K0=1000                98.74       33.0 |      3.97  1.91  11.6 |               98.44
+                                    | med K0=3000                98.45       35.3 |      4.42  1.99  12.4 |               98.01
+                                    | med K0=1000 cap3.5%        98.97       22.2 |      2.94  0.48   3.9 |               98.52
+                                    | med K0=3000 cap3.5%        98.78       23.1 |      3.17  0.41   3.9 |               98.25
+                                    | med K0=1000 cap3.0%        99.04       20.6 |      2.74  0.37   3.4 |               98.57
+                                    | med K0=3000 cap3.0%        98.90       21.2 |      2.91  0.30   3.4 |               98.36
+
+ECOLI_ATCC25922        25352   11.0 | fixed (first 300)          98.21       51.3 |      7.13  9.30  32.6 |               96.04
+                                    | roll-quant W=1000          98.53       14.5 |      2.89  1.40   5.8 |               97.92
+                                    | roll-quant W=5000          99.21       19.4 |      2.83  3.36  11.8 |               97.52
+                                    | med-offset K0=300          98.69       41.1 |      5.60  7.22  27.4 |               97.82
+                                    | med K0=1000                98.84       39.6 |      5.31  7.02  26.6 |               98.18
+                                    | med K0=3000                98.90       39.0 |      5.20  6.94  26.2 |               98.29
+                                    | med K0=1000 cap3.5%        98.93       19.1 |      3.03  2.32   7.5 |               98.18
+                                    | med K0=3000 cap3.5%        98.98       19.0 |      2.97  2.35   7.5 |               98.29
+                                    | med K0=1000 cap3.0%        98.93       17.7 |      2.88  2.08   6.4 |               98.18
+                                    | med K0=3000 cap3.0%        98.98       17.6 |      2.82  2.10   6.4 |               98.29
+
+KPC2_FAX39616           6993    1.1 | fixed (first 300)          98.05       23.7 |      2.08  0.50   2.6 |               97.67
+                                    | roll-quant W=1000          98.00       27.6 |      2.19  0.35   2.5 |               97.82
+                                    | roll-quant W=5000          98.28       23.7 |      1.88  0.44   2.5 |               97.82
+                                    | med-offset K0=300          96.99       31.6 |      3.18  0.66   4.0 |               96.12
+                                    | med K0=1000                97.60       28.9 |      2.57  0.55   3.2 |               96.88
+                                    | med K0=3000                98.12       26.3 |      2.03  0.52   2.5 |               97.68
+                                    | med K0=1000 cap3.5%        97.64       28.9 |      2.53  0.52   3.1 |               96.98
+                                    | med K0=3000 cap3.5%        98.12       26.3 |      2.03  0.52   2.5 |               97.68
+                                    | med K0=1000 cap3.0%        97.73       28.9 |      2.45  0.45   2.9 |               97.23
+                                    | med K0=3000 cap3.0%        98.12       26.3 |      2.03  0.52   2.5 |               97.68
+
+KPC2_FAX76295           7401    0.7 | fixed (first 300)          98.41        4.0 |      1.59  0.25   1.9 |               98.03
+                                    | roll-quant W=1000          97.84        8.0 |      2.19  0.21   2.5 |               97.49
+                                    | roll-quant W=5000          98.10        8.0 |      1.95  0.14   2.1 |               97.88
+                                    | med-offset K0=300          98.71        2.0 |      1.30  0.16   1.6 |               98.44
+                                    | med K0=1000                98.00        8.0 |      2.03  0.24   2.4 |               97.68
+                                    | med K0=3000                98.42        6.0 |      1.59  0.33   2.1 |               97.93
+                                    | med K0=1000 cap3.5%        98.00        8.0 |      2.03  0.24   2.4 |               97.68
+                                    | med K0=3000 cap3.5%        98.42        6.0 |      1.59  0.33   2.1 |               97.93
+                                    | med K0=1000 cap3.0%        98.00        8.0 |      2.03  0.24   2.4 |               97.68
+                                    | med K0=3000 cap3.0%        98.42        6.0 |      1.59  0.33   2.1 |               97.93
+
+RDH275                  6925    2.5 | fixed (first 300)          99.02       26.9 |      1.69  0.39   2.1 |               98.67
+                                    | roll-quant W=1000          98.53       28.0 |      2.21  0.32   2.7 |               98.06
+                                    | roll-quant W=5000          98.90       26.3 |      1.82  0.36   2.4 |               98.34
+                                    | med-offset K0=300          98.92       27.4 |      1.80  0.33   2.2 |               98.56
+                                    | med K0=1000                99.20       24.6 |      1.47  0.43   1.9 |               98.78
+                                    | med K0=3000                98.99       26.9 |      1.73  0.34   2.2 |               98.56
+                                    | med K0=1000 cap3.5%        99.20       24.6 |      1.47  0.43   1.9 |               98.78
+                                    | med K0=3000 cap3.5%        98.99       26.9 |      1.73  0.34   2.2 |               98.56
+                                    | med K0=1000 cap3.0%        99.20       24.6 |      1.47  0.43   1.9 |               98.78
+                                    | med K0=3000 cap3.0%        98.99       26.9 |      1.73  0.34   2.2 |               98.56
+
+SUMMARY over the 5 runs (each run weighted equally): mean good kept, WORST run good kept, mean low caught, worst-block good kept (lowest over runs), mean skip-rate sd
+  fixed (first 300)      good kept mean 98.58 min 98.05 | low caught mean 27.2 | worst block 96.04 | skip sd mean 2.50
+  roll-quant W=1000      good kept mean 98.42 min 97.84 | low caught mean 18.9 | worst block 97.49 | skip sd mean 0.49
+  roll-quant W=5000      good kept mean 98.77 min 98.10 | low caught mean 18.8 | worst block 97.52 | skip sd mean 0.91
+  med-offset K0=300      good kept mean 98.55 min 96.99 | low caught mean 25.5 | worst block 96.12 | skip sd mean 1.99
+  med K0=1000            good kept mean 98.48 min 97.60 | low caught mean 26.8 | worst block 96.88 | skip sd mean 2.03
+  med K0=3000            good kept mean 98.58 min 98.12 | low caught mean 26.7 | worst block 97.68 | skip sd mean 2.02
+  med K0=1000 cap3.5%    good kept mean 98.55 min 97.64 | low caught mean 20.6 | worst block 96.98 | skip sd mean 0.80
+  med K0=3000 cap3.5%    good kept mean 98.66 min 98.12 | low caught mean 20.3 | worst block 97.68 | skip sd mean 0.79
+  med K0=1000 cap3.0%    good kept mean 98.58 min 97.73 | low caught mean 20.0 | worst block 97.23 | skip sd mean 0.71
+  med K0=3000 cap3.0%    good kept mean 98.68 min 98.12 | low caught mean 19.6 | worst block 97.68 | skip sd mean 0.72
+
+######## keep sweep (summary lines only; rules compared at several keep settings) ########
+== keep 0.97
+  fixed (first 300)      good kept mean 97.85 min 96.69 | low caught mean 31.9 | worst block 95.41 | skip sd mean 2.63
+  roll-quant W=1000      good kept mean 97.66 min 97.02 | low caught mean 23.5 | worst block 96.79 | skip sd mean 0.55
+  med-offset K0=300      good kept mean 97.85 min 96.17 | low caught mean 30.4 | worst block 95.31 | skip sd mean 2.12
+  med K0=3000            good kept mean 97.68 min 97.22 | low caught mean 32.2 | worst block 96.42 | skip sd mean 2.30
+  med K0=3000 cap3.5%    good kept mean 97.93 min 97.40 | low caught mean 23.5 | worst block 96.78 | skip sd mean 0.77
+  med K0=3000 cap3.0%    good kept mean 98.01 min 97.46 | low caught mean 22.7 | worst block 96.92 | skip sd mean 0.69
+== keep 0.985
+  fixed (first 300)      good kept mean 98.77 min 98.27 | low caught mean 25.3 | worst block 96.30 | skip sd mean 2.41
+  roll-quant W=1000      good kept mean 98.88 min 98.44 | low caught mean 15.3 | worst block 98.19 | skip sd mean 0.42
+  med-offset K0=300      good kept mean 98.76 min 97.46 | low caught mean 23.6 | worst block 96.42 | skip sd mean 1.97
+  med K0=3000            good kept mean 98.93 min 98.51 | low caught mean 22.9 | worst block 98.24 | skip sd mean 1.84
+  med K0=3000 cap3.5%    good kept mean 98.97 min 98.51 | low caught mean 17.6 | worst block 98.24 | skip sd mean 0.79
+  med K0=3000 cap3.0%    good kept mean 98.99 min 98.51 | low caught mean 17.0 | worst block 98.24 | skip sd mean 0.71
+== keep 0.99
+  fixed (first 300)      good kept mean 99.08 min 98.34 | low caught mean 20.3 | worst block 96.45 | skip sd mean 2.35
+  roll-quant W=1000      good kept mean 99.24 min 98.88 | low caught mean 10.9 | worst block 98.69 | skip sd mean 0.35
+  med-offset K0=300      good kept mean 99.13 min 98.57 | low caught mean 18.9 | worst block 98.09 | skip sd mean 1.84
+  med K0=3000            good kept mean 99.33 min 99.05 | low caught mean 17.4 | worst block 98.74 | skip sd mean 1.56
+  med K0=3000 cap3.5%    good kept mean 99.35 min 99.05 | low caught mean 13.6 | worst block 98.74 | skip sd mean 0.76
+  med K0=3000 cap3.0%    good kept mean 99.36 min 99.05 | low caught mean 13.1 | worst block 98.74 | skip sd mean 0.69
+== keep 0.995
+  fixed (first 300)      good kept mean 99.52 min 99.33 | low caught mean 16.9 | worst block 98.85 | skip sd mean 1.99
+  roll-quant W=1000      good kept mean 99.58 min 99.37 | low caught mean 6.4 | worst block 99.19 | skip sd mean 0.23
+  med-offset K0=300      good kept mean 99.55 min 99.23 | low caught mean 14.1 | worst block 98.84 | skip sd mean 1.56
+  med K0=3000            good kept mean 99.65 min 99.54 | low caught mean 11.4 | worst block 99.24 | skip sd mean 1.09
+  med K0=3000 cap3.5%    good kept mean 99.66 min 99.54 | low caught mean 9.6 | worst block 99.24 | skip sd mean 0.66
+  med K0=3000 cap3.0%    good kept mean 99.66 min 99.54 | low caught mean 9.3 | worst block 99.24 | skip sd mean 0.60

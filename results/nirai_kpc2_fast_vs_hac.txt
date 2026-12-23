@@ -1,0 +1,17 @@
+
+=== fast vs hac on chosen reads: 31422 reads in order, 31222 with both calls; tier threshold deficit >= 0.6 ===
+ALL reads, hac                       271 Mb depth  44.6x | SNP F1  99.97 | indel P  98.65 R  86.90 F1  92.41
+ALL reads, fast                      268 Mb depth  43.4x | SNP F1  99.38 | indel P  96.55 R  16.67 F1  28.43
+-- D=5: chosen 21297 reads (68.2% of reads); tier-hac reads 17684 (83.0% of chosen)
+  chosen, hac                        137 Mb depth  21.2x | SNP F1  99.98 | indel P  93.55 R  86.31 F1  89.78
+  chosen, fast                       136 Mb depth  20.7x | SNP F1  98.66 | indel P  78.57 R  13.10 F1  22.45
+  chosen, tiered (hac thin / fast)   136 Mb depth  21.0x | SNP F1  99.92 | indel P  93.81 R  63.10 F1  75.44
+  first-come same reads, hac         190 Mb depth  31.3x | SNP F1  99.98 | indel P  96.05 R  86.90 F1  91.25
+  first-come same reads, fast        188 Mb depth  30.5x | SNP F1  99.12 | indel P  90.00 R  16.07 F1  27.27
+-- D=10: chosen 25111 reads (80.4% of reads); tier-hac reads 20107 (80.1% of chosen)
+  chosen, hac                        189 Mb depth  30.3x | SNP F1  99.97 | indel P  98.01 R  88.10 F1  92.79
+  chosen, fast                       187 Mb depth  29.5x | SNP F1  99.19 | indel P  92.86 R  15.48 F1  26.53
+  chosen, tiered (hac thin / fast)   188 Mb depth  30.0x | SNP F1  99.95 | indel P  98.35 R  70.83 F1  82.35
+  first-come same reads, hac         221 Mb depth  36.3x | SNP F1  99.97 | indel P  97.33 R  86.90 F1  91.82
+  first-come same reads, fast        219 Mb depth  35.4x | SNP F1  99.24 | indel P  96.67 R  17.26 F1  29.29
+FVH_DONE

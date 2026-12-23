@@ -1,0 +1,4 @@
+trunk_once_test.py, 300 KPC2 reads (>=20k samples, mean 185k), 4 threads, one run. Frozen v4 conv stack run ONCE per read, windows pooled from frame features (stride 480 samples), vs v4 on every 2000-sample window (stride 500). No training.
+v4 per window: 31.1 s, 110154 windows | run-once: 9.1 s, 114739 windows | speed-up 3.40x (first run 3.11x)
+cosine run-once vs v4 on the same window: mean 0.997, median 0.998, p5 0.992, p1 0.987
+top-1 neighbour agreement line (0.07) is NOT meaningful: bank had only 150 reads, most queries have no true neighbour. Pair-level test still to do.

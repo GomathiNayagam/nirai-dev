@@ -1,0 +1,62 @@
+######## A: Q-score audit (whole run) ########
+568000 reads; 509345 with a public call; base rate of low (Q<10) among called reads 5.72%; median Q of called reads 16.30
+
+== Q audit of flagged reads (keep 0.98) ==
+
+median-anchored: 25086 skipped (4.42% of reads); 17758 have a call, 7328 do not (29.2% vs 10.3% of all reads)
+  precision: 58.0% of skipped called reads are low-Q (Q<10)  -> enrichment x10.1 over the base rate;  recall 35.3% of all low-Q reads
+  Q of skipped called reads: median 8.9 (kept 16.4); share with Q<7 36.8%, Q 7-10 21.1%, Q 10-15 26.1%, Q>=15 15.9% (kept reads: Q>=15 67.3%)
+  length (called, bp): skipped median 491 vs kept 522;  signal-time share skipped 4.77%;  bases skipped 3.51% of called bases
+
+rolling quantile: 12585 skipped (2.22% of reads); 8521 have a call, 4064 do not (32.3% vs 10.3% of all reads)
+  precision: 55.1% of skipped called reads are low-Q (Q<10)  -> enrichment x9.6 over the base rate;  recall 16.1% of all low-Q reads
+  Q of skipped called reads: median 9.4 (kept 16.4); share with Q<7 36.1%, Q 7-10 19.0%, Q 10-15 28.0%, Q>=15 17.0% (kept reads: Q>=15 66.3%)
+  length (called, bp): skipped median 495 vs kept 522;  signal-time share skipped 2.41%;  bases skipped 1.68% of called bases
+
+== calibration: real low-Q share by band of the gate score (P(pass), lowest first) ==
+  score percentile   0.0-0.5  : n    1415  low-Q  91.6%  median Q   5.9  no-call 50.2%
+  score percentile   0.5-1.0  : n    1630  low-Q  89.8%  median Q   6.2  no-call 42.6%
+  score percentile   1.0-2.0  : n    3701  low-Q  79.0%  median Q   6.6  no-call 34.8%
+  score percentile   2.0-5.0  : n   13737  low-Q  41.6%  median Q  11.0  no-call 19.4%
+  score percentile   5.0-10.0 : n   24689  low-Q  18.1%  median Q  13.7  no-call 13.1%
+  score percentile  10.0-25.0 : n   76094  low-Q   8.3%  median Q  15.0  no-call 10.7%
+  score percentile  25.0-50.0 : n  128663  low-Q   3.0%  median Q  16.1  no-call 9.4%
+  score percentile  50.0-100.0: n  259416  low-Q   1.2%  median Q  17.1  no-call 8.7%
+
+ids to fetch for the alignment audit: 43761
+
+######## B: alignment audit (flagged reads with a call vs size-matched kept reads) ########
+
+median-anchored (keep 0.98): 17758 flagged reads with a call vs size-matched random kept reads (control drawn with the same seed as the fetch)
+  FLAGGED (all)                                n  17758 | mapped  75.7% | usable (qcov>=0.8, identity>=0.8, mapq>=20)  26.2% | median identity  73.7% | median query coverage  92.9% | mean Q  10.0
+  FLAGGED, Q<10                                n  10293 | mapped  60.4% | usable (qcov>=0.8, identity>=0.8, mapq>=20)   0.5% | median identity  41.2% | median query coverage  82.2% | mean Q   6.8
+  FLAGGED, Q 10-15                             n   4637 | mapped  95.9% | usable (qcov>=0.8, identity>=0.8, mapq>=20)  41.8% | median identity  80.6% | median query coverage  94.9% | mean Q  12.3
+  FLAGGED, Q>=15 (good by Q)                   n   2828 | mapped  98.2% | usable (qcov>=0.8, identity>=0.8, mapq>=20)  93.8% | median identity  92.8% | median query coverage  97.7% | mean Q  17.9
+  KEPT control (random)                        n  17758 | mapped  98.0% | usable (qcov>=0.8, identity>=0.8, mapq>=20)  82.4% | median identity  92.0% | median query coverage  97.4% | mean Q  16.6
+  KEPT control, Q<10                           n    655 | mapped  74.5% | usable (qcov>=0.8, identity>=0.8, mapq>=20)   1.8% | median identity  61.5% | median query coverage  87.1% | mean Q   8.4
+
+rolling quantile (keep 0.98): 8521 flagged reads with a call vs size-matched random kept reads (control drawn with the same seed as the fetch)
+  FLAGGED (all)                                n   8521 | mapped  76.2% | usable (qcov>=0.8, identity>=0.8, mapq>=20)  28.5% | median identity  76.7% | median query coverage  93.1% | mean Q  10.2
+  FLAGGED, Q<10                                n   4693 | mapped  59.1% | usable (qcov>=0.8, identity>=0.8, mapq>=20)   0.8% | median identity  43.3% | median query coverage  82.4% | mean Q   6.7
+  FLAGGED, Q 10-15                             n   2382 | mapped  96.4% | usable (qcov>=0.8, identity>=0.8, mapq>=20)  43.5% | median identity  81.0% | median query coverage  94.6% | mean Q  12.3
+  FLAGGED, Q>=15 (good by Q)                   n   1446 | mapped  98.4% | usable (qcov>=0.8, identity>=0.8, mapq>=20)  93.4% | median identity  93.3% | median query coverage  97.5% | mean Q  18.1
+  KEPT control (random)                        n   8521 | mapped  95.4% | usable (qcov>=0.8, identity>=0.8, mapq>=20)  76.8% | median identity  91.8% | median query coverage  97.3% | mean Q  16.0
+  KEPT control, Q<10                           n    774 | mapped  63.4% | usable (qcov>=0.8, identity>=0.8, mapq>=20)   0.9% | median identity  55.4% | median query coverage  84.2% | mean Q   7.6
+
+######## C: variant calling with the flagged reads dropped (first 50,000 reads, 10.7x) ########
+stream overlap with the dry-run first 50k: 50000 of 50000
+variant calling on the first 50,000 reads (reads with a public call only)
+all                                dropped     0 reads  kept  48025    56.1 Mb  depth  10.7x | SNP P  99.99 R  99.22 F1  99.60 | indel P  89.18 R  69.18 F1  77.92
+-- gate median: 960 called reads flagged in the first 50k (2.00%), 31.7% of them Q<10
+gate_median                        dropped   960 reads  kept  47065    54.9 Mb  depth  10.4x | SNP P  99.99 R  99.12 F1  99.55 | indel P  89.36 R  69.01 F1  77.87
+random_same_count_median_0         dropped   960 reads  kept  47065    54.9 Mb  depth  10.4x | SNP P  99.99 R  99.10 F1  99.54 | indel P  89.09 R  68.49 F1  77.44
+random_same_count_median_1         dropped   960 reads  kept  47065    54.9 Mb  depth  10.4x | SNP P  99.99 R  99.16 F1  99.57 | indel P  88.91 R  68.66 F1  77.49
+random_same_count_median_2         dropped   960 reads  kept  47065    55.2 Mb  depth  10.5x | SNP P  99.99 R  99.16 F1  99.57 | indel P  89.06 R  68.32 F1  77.33
+-- gate rolling: 845 called reads flagged in the first 50k (1.76%), 31.8% of them Q<10
+gate_rolling                       dropped   845 reads  kept  47180    55.1 Mb  depth  10.5x | SNP P  99.99 R  99.13 F1  99.55 | indel P  89.36 R  69.01 F1  77.87
+random_same_count_rolling_0        dropped   845 reads  kept  47180    55.1 Mb  depth  10.5x | SNP P  99.98 R  99.14 F1  99.56 | indel P  89.56 R  69.01 F1  77.95
+random_same_count_rolling_1        dropped   845 reads  kept  47180    55.0 Mb  depth  10.5x | SNP P  99.99 R  99.11 F1  99.55 | indel P  89.33 R  68.84 F1  77.76
+random_same_count_rolling_2        dropped   845 reads  kept  47180    55.1 Mb  depth  10.5x | SNP P  99.99 R  99.18 F1  99.58 | indel P  88.94 R  68.84 F1  77.61
+-- oracle: drop every read with Q<10
+oracle_dropQ_lt10                  dropped  1566 reads  kept  46459    54.7 Mb  depth  10.4x | SNP P  99.99 R  99.16 F1  99.57 | indel P  89.80 R  69.35 F1  78.26
+exit=0

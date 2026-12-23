@@ -1,0 +1,12 @@
+overall low share 5.72%; 512 channels, 995 called reads each
+per-channel low share: observed sd 5.84 points vs 0.74 expected if every channel were identical (binomial noise)
+per-channel low share percentiles 5/25/50/75/95/99 (%): [1.8, 2.8, 4.1, 7.2, 18.6, 28.1]
+worst 5% of channels (25): 14.4% of all low-Q reads (uniform would be 5%); their low share 24.2%
+worst 10% of channels (51): 26.4% of all low-Q reads (uniform would be 10%); their low share 19.9%
+worst 20% of channels (102): 43.8% of all low-Q reads (uniform would be 20%); their low share 15.0%
+persistence (real labels): channel low share first half vs second half Spearman +0.53; channels in the worst 10% in half 1 have 23.0% low in half 2 vs 8.1% for all
+
+online test (second half, 246954 reads with >=5 earlier reads on the channel, low 16567):
+  own gate score only            AUC 0.855 | good kept 98%: low caught 40.6% | good kept 99%: low caught 33.1%
+  channel history only (K=20)    AUC 0.731 | good kept 98%: low caught 22.9% | good kept 99%: low caught 17.5%
+  own score + channel history    AUC 0.865 | good kept 98%: low caught 43.4% | good kept 99%: low caught 36.2%   (logistic fit on first half; coefficients [0.59, 0.49, 0.61])

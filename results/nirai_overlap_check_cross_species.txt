@@ -1,0 +1,14 @@
+
+=== overlap check kleb_r6: reads mapped to the pathogen reference (mapq>=5): rare 3065 of 3086, dominant 10165 of 13688; real-overlap rule = same contig, same strand, >=300 bp of reference overlap ===
+  same-species pairs (control): 53385 pairs; both reads mapped 50529 (94.7%); of those: real overlap 47627 (94.3%), different contig or strand 760 (1.5%), same strand but <300 bp overlap 2142 (4.2%)
+  cross-species pairs: 13369 pairs; both reads mapped 13334 (99.7%); of those: real overlap 12813 (96.1%), different contig or strand 229 (1.7%), same strand but <300 bp overlap 292 (2.2%)
+  rare reads mapped to the pathogen reference: median identity 0.916 (matches/aligned length), median mapq 60
+  dominant reads mapped to the pathogen reference: median identity 0.542 (matches/aligned length), median mapq 60
+OVCHECK_DONE kleb_r6
+
+=== overlap check r6: reads mapped to the pathogen reference (mapq>=5): rare 3827 of 3953, dominant 14567 of 21703; real-overlap rule = same contig, same strand, >=300 bp of reference overlap ===
+  same-species pairs (control): 83810 pairs; both reads mapped 68569 (81.8%); of those: real overlap 57136 (83.3%), different contig or strand 3688 (5.4%), same strand but <300 bp overlap 7745 (11.3%)
+  cross-species pairs: 1225 pairs; both reads mapped 1212 (98.9%); of those: real overlap 1142 (94.2%), different contig or strand 43 (3.5%), same strand but <300 bp overlap 27 (2.2%)
+  rare reads mapped to the pathogen reference: median identity 0.899 (matches/aligned length), median mapq 60
+  dominant reads mapped to the pathogen reference: median identity 0.358 (matches/aligned length), median mapq 60
+OVCHECK_DONE r6

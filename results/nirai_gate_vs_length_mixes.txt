@@ -1,0 +1,11 @@
+
+=== gate vs plain length rule (labels used to pick thresholds; good reads kept = 98%) ===
+kleb_r6 pathogen n 3069, low 45 (1.5%), unscored 4% | AUC: length 0.796, gate (scored only) 0.882, gate+length 0.888 | catch of low reads at 98% good kept: length 22.2%, gate 6.7% (unscored never caught), gate+length 28.9%
+kleb_r6 abundant n 13688, low 686 (5.0%), unscored 10% | AUC: length 0.596, gate (scored only) 0.849, gate+length 0.838 | catch of low reads at 98% good kept: length 5.1%, gate 31.9% (unscored never caught), gate+length 34.0%
+r6 pathogen n 3953, low 403 (10.2%), unscored 11% | AUC: length 0.550, gate (scored only) 0.947, gate+length 0.927 | catch of low reads at 98% good kept: length 5.5%, gate 62.0% (unscored never caught), gate+length 62.3%
+r6 abundant n 21703, low 2616 (12.1%), unscored 3% | AUC: length 0.498, gate (scored only) 0.939, gate+length 0.936 | catch of low reads at 98% good kept: length 2.2%, gate 68.8% (unscored never caught), gate+length 68.8%
+kleb_r20 pathogen n 10204, low 142 (1.4%), unscored 4% | AUC: length 0.827, gate (scored only) 0.892, gate+length 0.918 | catch of low reads at 98% good kept: length 18.3%, gate 10.6% (unscored never caught), gate+length 35.9%
+kleb_r20 abundant n 13688, low 686 (5.0%), unscored 10% | AUC: length 0.596, gate (scored only) 0.849, gate+length 0.838 | catch of low reads at 98% good kept: length 5.1%, gate 31.9% (unscored never caught), gate+length 33.8%
+gut_r6 pathogen n 28850, low 1804 (6.3%), unscored 27% | AUC: length 0.544, gate (scored only) 0.938, gate+length 0.870 | catch of low reads at 98% good kept: length 2.5%, gate 41.7% (unscored never caught), gate+length 41.9%
+gut_r6 abundant n 76691, low 6752 (8.8%), unscored 17% | AUC: length 0.537, gate (scored only) 0.953, gate+length 0.921 | catch of low reads at 98% good kept: length 3.5%, gate 58.4% (unscored never caught), gate+length 58.7%
+LENGTHDONE

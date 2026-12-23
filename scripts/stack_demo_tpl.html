@@ -1,0 +1,61 @@
+<title>Nirai Stack Demo</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+:root{--bg:#fbfbf9;--fg:#15181d;--mut:#667;--line:#d9dbd4;--bb:#1f5fd1;--p1:#d9822b;--p2:#1f9d63;--p3:#a2418f;--kept:#e8efe4;--A:#2a8f4b;--C:#2b61c9;--G:#c07a14;--T:#c2402f;--card:#ffffff}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#14171c;--fg:#e6e8eb;--mut:#98a0ab;--line:#2c323b;--bb:#6ea2ff;--p1:#f0a35a;--p2:#52c88a;--p3:#d782c6;--kept:#1d2a22;--A:#52c88a;--C:#6ea2ff;--G:#e8b24f;--T:#f07a68;--card:#1b2027;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#14171c;--fg:#e6e8eb;--mut:#98a0ab;--line:#2c323b;--bb:#6ea2ff;--p1:#f0a35a;--p2:#52c88a;--p3:#d782c6;--kept:#1d2a22;--A:#52c88a;--C:#6ea2ff;--G:#e8b24f;--T:#f07a68;--card:#1b2027;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:14px/1.45 Inter,system-ui,sans-serif;padding-block:14px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));max-width:1100px;margin:auto}
+h1{font:600 19px system-ui;margin:0 0 2px}.sub{color:var(--mut);margin:0 0 10px;max-width:70ch}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0}button,select,input{font:inherit;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:6px;padding:4px 10px}button{cursor:pointer}
+.stage{border:1px solid var(--line);border-radius:8px;background:var(--card);padding:8px;min-width:0}canvas{width:100%;height:330px;display:block}
+.lg{display:flex;flex-wrap:wrap;gap:12px;font-size:12px;color:var(--mut);margin-top:4px}.lg i{display:inline-block;width:10px;height:10px;margin-right:4px;border-radius:2px}
+#phase{font-weight:600}.seq{font:13px ui-monospace,Menlo,monospace;word-break:break-all;border:1px solid var(--line);border-radius:8px;padding:8px;margin-top:8px;background:var(--card)}.seq b{font-weight:600}
+.res{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,45%),1fr));gap:8px;margin-top:8px}.res div{border:1px solid var(--line);border-radius:8px;padding:8px;background:var(--card);min-width:0}.res b{display:block;font-size:20px}.res span{color:var(--mut);font-size:12px}
+.note{color:var(--mut);font-size:12px;margin-top:8px;max-width:80ch}
+</style>
+<h1>Nirai Stack: overlapping reads called together</h1>
+<p class="sub">One read (blue) is called together with up to three overlapping reads. Each window is 1,200 samples (about 100 bases). Watch the partners slide into line with the blue read, then the bases appear.</p>
+<div class="bar"><select id="sel"></select><button id="play">Pause</button><button id="rst">Restart</button><label>speed <select id="spd"><option value="0.5">0.5x</option><option value="1" selected>1x</option><option value="2">2x</option><option value="4">4x</option></select></label><label><input type="checkbox" id="cmp" checked> show single-read call</label><span id="phase"></span></div>
+<div class="stage"><canvas id="cv"></canvas>
+<div class="lg"><span><i style="background:var(--bb)"></i>read being called</span><span><i style="background:var(--p1)"></i>partner 1</span><span><i style="background:var(--p2)"></i>partner 2</span><span><i style="background:var(--p3)"></i>partner 3</span><span><i style="background:var(--kept)"></i>part of the window kept in the final call</span></div></div>
+<div class="seq" id="seq"></div>
+<div class="res" id="res"></div>
+<p class="note" id="note"></p>
+<script>
+/*DATA*/
+const cv=document.getElementById('cv'),x=cv.getContext('2d'),css=n=>getComputedStyle(document.body).getPropertyValue('--'+n).trim();
+let D=DEMOS[0],wi=0,t0=performance.now(),playing=true,tPause=0,acc=[];
+const sel=document.getElementById('sel');DEMOS.forEach((d,i)=>{const o=document.createElement('option');o.value=i;o.textContent=d.label;sel.appendChild(o)});
+const PH=[['Backbone read',1.2],['Partners at the coarse position from the seeder',1.4],['Dynamic time warping lines them up',2.0],['Network reads all signals, bases appear',2.6]],LEN=PH.reduce((a,p)=>a+p[1],0)+0.8;
+function reset(){D.windows.forEach(w=>w.done=0);wi=0;t0=performance.now();acc=[];seq()}sel.onchange=()=>{D=DEMOS[+sel.value];reset();info()};
+document.getElementById('play').onclick=e=>{playing=!playing;e.target.textContent=playing?'Pause':'Play';if(!playing)tPause=performance.now();else t0+=performance.now()-tPause};
+document.getElementById('rst').onclick=reset;
+function info(){const f=v=>v&&v[0]!=null?v[0].toFixed(1)+'%':'n/a';document.getElementById('res').innerHTML=
+`<div><b>${f(D.stack)}</b><span>Stack, whole read, identity of aligned part vs reference</span></div><div><b>${f(D.single)}</b><span>same read, no partners</span></div><div><b>${D.hac?f(D.hac):'n/a'}</b><span>Dorado hac (public calls)</span></div><div><b>${D.partners_total}</b><span>partners found for this read; at most 3 used per window</span></div>`;
+document.getElementById('note').textContent=D.note}
+function seq(){const el=document.getElementById('seq');el.innerHTML='<span style="color:var(--mut)">called so far: </span>'+acc.map(b=>`<b style="color:var(--${b})">${b}</b>`).join('')}
+function ease(u){return u<0?0:u>1?1:u*u*(3-2*u)}
+function frame(now){const W=cv.width=cv.clientWidth*devicePixelRatio,H=cv.height=cv.clientHeight*devicePixelRatio,d=devicePixelRatio;x.clearRect(0,0,W,H);
+const sp=+document.getElementById('spd').value;let t=((playing?now:tPause)-t0)/1000*sp;const w=D.windows[wi];
+if(t>LEN){wi++;if(wi>=D.windows.length){wi=D.windows.length-1;t=LEN;document.getElementById('phase').textContent='done: '+acc.length+' bases';requestAnimationFrame(frame);return}t0=now;t=0}
+const L=40*d,R=W-10*d,top=18*d,pl=H*0.52-top,N=w.grid.length,X=i=>L+(R-L)*i/(N-1),Y=(v,o)=>top+pl/2-v*pl/9+o;
+x.font=11*d+'px system-ui';x.fillStyle=css('mut');x.fillText('window '+(wi+1)+' of '+D.windows.length,L,11*d);
+// kept band
+const kp=D.off/D.S,kq=(D.off+D.stride)/D.S;x.fillStyle=css('kept');x.fillRect(L+(R-L)*kp,top,(R-L)*(kq-kp),pl);
+let tt=t,ph=0;for(;ph<PH.length&&tt>PH[ph][1];ph++)tt-=PH[ph][1];ph=Math.min(ph,3);document.getElementById('phase').textContent=PH[ph][0];
+function tr(arr,color,n,wd){x.strokeStyle=css(color);x.lineWidth=wd*d;x.beginPath();const m=Math.floor(arr.length*n);for(let i=0;i<m;i++){const px=X(i),py=Y(arr[i],0);i?x.lineTo(px,py):x.moveTo(px,py)}x.stroke()}
+const prog=ph==0?ease(tt/PH[0][1]):1;const mix=ph<2?0:ph==2?ease(tt/PH[2][1]):1,pc=['p1','p2','p3'];
+if(ph>=1)w.aligned.forEach((a,k)=>{const c=w.coarse[k],o=a.map((v,i)=>c[i]*(1-mix)+v*mix);x.globalAlpha=ph==1?ease(tt/PH[1][1]):0.9;tr(o,pc[k],1,1.2);x.globalAlpha=1});
+x.globalAlpha=1;tr(w.grid,'bb',prog,2);
+// bases
+const rowY=top+pl+34*d;x.fillStyle=css('mut');x.fillText('Stack call',2*d,rowY);if(document.getElementById('cmp').checked)x.fillText('no partners',2*d,rowY+30*d);
+if(ph==3){const u=ease(tt/PH[3][1]),sx=L+(R-L)*u;x.strokeStyle=css('mut');x.setLineDash([3*d,3*d]);x.beginPath();x.moveTo(sx,top);x.lineTo(sx,rowY+36*d);x.stroke();x.setLineDash([]);
+ const row=(em,y,al)=>{x.font='bold '+14*d+'px ui-monospace,Menlo,monospace';em.forEach(([f,b,k])=>{const px=L+(R-L)*(f+0.5)/w.F;if(px<=sx){x.globalAlpha=k?al:al*0.35;x.fillStyle=css(b);x.fillText(b,px-4*d,y);x.globalAlpha=1}})};
+ row(w.stack,rowY,1);if(document.getElementById('cmp').checked)row(w.single,rowY+30*d,0.9);x.font=11*d+'px system-ui';x.fillStyle=css('mut');
+ x.fillText('DTW cost of partners: '+w.costs.map(c=>c.toFixed(2)).join(', ')+' (lower = better aligned)',L,H-6*d)}
+else if(ph==2){x.fillStyle=css('mut');x.fillText('DTW cost of partners: '+w.costs.map(c=>c.toFixed(2)).join(', '),L,H-6*d)}
+// append kept bases when window finishes phase 3
+if(ph==3&&tt>PH[3][1]-0.05&&!w.done){w.done=1;w.stack.forEach(([f,b,k])=>{if(k)acc.push(b)});seq()}
+requestAnimationFrame(frame)}
+info();seq();requestAnimationFrame(frame);
+</script>

@@ -1,0 +1,24 @@
+
+=== length correction (seeder, score>=1.0 crowd ON): recall table = sum(est)/sum(true same-strand depth) by read-length bin of nb = bases/1.1: 1-2 kb, 2-4, 4-8, 8+ ===
+fit r6 D=5: KPC2 0.10 0.40 0.66 0.60 | S. aureus 0.13 0.37 0.62 0.53   (old Rawsamble table: 0.21 0.50 0.63 0.76)
+fit r6 D=10: KPC2 0.10 0.39 0.65 0.62 | S. aureus 0.13 0.37 0.62 0.53   (old Rawsamble table: 0.21 0.50 0.63 0.76)
+fit r20 D=5: KPC2 0.10 0.40 0.66 0.60 | S. aureus 0.09 0.27 0.54 0.50   (old Rawsamble table: 0.21 0.50 0.63 0.76)
+fit r20 D=10: KPC2 0.10 0.39 0.65 0.62 | S. aureus 0.09 0.28 0.55 0.52   (old Rawsamble table: 0.21 0.50 0.63 0.76)
+frozen tables (mean over mixes and D): KPC2 0.10 0.39 0.65 0.61 | S. aureus 0.11 0.32 0.58 0.52
+-- mix r6, D=5: oracle (true overlaps) chose 44.5% of reads; oracle keeps KPC2 24.8% / S. aureus 90.5% of bases
+  table none           chose 64.1% | total saved 48.8% | KPC2 kept 47.7% (est/true 0.51; agree 70% wasted 28% lost 2%) | S. aureus kept 98.5% (est/true 0.36; agree 86% wasted 13% lost 1%)
+  table KPC2-table     chose 52.6% | total saved 58.7% | KPC2 kept 37.6% (est/true 1.01; agree 78% wasted 17% lost 5%) | S. aureus kept 92.6% (est/true 1.04; agree 86% wasted 7% lost 8%)
+  table S.aureus-table chose 52.2% | total saved 60.9% | KPC2 kept 35.4% (est/true 1.14; agree 78% wasted 17% lost 6%) | S. aureus kept 90.9% (est/true 1.12; agree 85% wasted 6% lost 8%)
+-- mix r6, D=10: oracle (true overlaps) chose 57.3% of reads; oracle keeps KPC2 40.3% / S. aureus 99.2% of bases
+  table none           chose 78.0% | total saved 29.7% | KPC2 kept 68.1% (est/true 0.52; agree 68% wasted 30% lost 1%) | S. aureus kept 99.9% (est/true 0.36; agree 98% wasted 2% lost 0%)
+  table KPC2-table     chose 60.7% | total saved 45.0% | KPC2 kept 51.9% (est/true 1.02; agree 76% wasted 15% lost 9%) | S. aureus kept 97.5% (est/true 1.05; agree 91% wasted 1% lost 7%)
+  table S.aureus-table chose 58.7% | total saved 48.5% | KPC2 kept 48.2% (est/true 1.16; agree 76% wasted 13% lost 10%) | S. aureus kept 96.9% (est/true 1.14; agree 90% wasted 1% lost 8%)
+-- mix r20, D=5: oracle (true overlaps) chose 48.5% of reads; oracle keeps KPC2 24.8% / S. aureus 47.9% of bases
+  table none           chose 70.2% | total saved 45.8% | KPC2 kept 47.6% (est/true 0.51; agree 70% wasted 28% lost 2%) | S. aureus kept 82.0% (est/true 0.29; agree 59% wasted 40% lost 1%)
+  table KPC2-table     chose 57.5% | total saved 56.9% | KPC2 kept 37.5% (est/true 1.01; agree 78% wasted 17% lost 5%) | S. aureus kept 66.5% (est/true 0.79; agree 70% wasted 22% lost 8%)
+  table S.aureus-table chose 56.9% | total saved 59.3% | KPC2 kept 35.2% (est/true 1.14; agree 77% wasted 17% lost 6%) | S. aureus kept 63.7% (est/true 0.85; agree 71% wasted 21% lost 8%)
+-- mix r20, D=10: oracle (true overlaps) chose 62.6% of reads; oracle keeps KPC2 40.3% / S. aureus 73.8% of bases
+  table none           chose 83.2% | total saved 26.5% | KPC2 kept 68.0% (est/true 0.52; agree 68% wasted 30% lost 1%) | S. aureus kept 96.6% (est/true 0.30; agree 73% wasted 27% lost 0%)
+  table KPC2-table     chose 65.8% | total saved 42.1% | KPC2 kept 51.7% (est/true 1.02; agree 76% wasted 15% lost 9%) | S. aureus kept 83.6% (est/true 0.82; agree 75% wasted 14% lost 12%)
+  table S.aureus-table chose 63.7% | total saved 45.8% | KPC2 kept 47.9% (est/true 1.16; agree 76% wasted 13% lost 10%) | S. aureus kept 80.3% (est/true 0.89; agree 74% wasted 12% lost 14%)
+LENCORR_DONE

@@ -1,0 +1,55 @@
+reads 568000; called 509345; NO public hac call 58655 (10.3%)
+
+== 1. metadata: called vs no-call ==
+duration (s) percentiles 5/25/50/75/95/99:  called [ 0.72  1.05  1.66  3.21 12.91 34.54]  no-call [ 0.88  2.41  4.06  7.46 23.08 56.66]
+no-call share by duration bin:
+    0.4-1    s n  123431 no-call   3.4%
+      1-2    s n  187562 no-call   3.5%
+      2-4    s n  125553 no-call  14.4%
+      4-8    s n   71044 no-call  23.1%
+      8-16   s n   36261 no-call  23.0%
+     16-32   s n   16489 no-call  20.5%
+     32-64   s n    6044 no-call  20.1%
+     64-inf  s n    1616 no-call  29.0%
+end_reason share (called % / no-call %): {'SIGNAL_POSITIVE': (np.float64(99.6), np.float64(98.8)), 'SIGNAL_NEGATIVE': (np.float64(0.1), np.float64(0.2)), 'UNBLOCK_MUX_CHANGE': (np.float64(0.2), np.float64(0.9)), 'MUX_CHANGE': (np.float64(0.1), np.float64(0.1))}
+median open-pore level before read: called 190.0 no-call 187.6; reads since mux change: 435 / 436
+no-call share by hours into the run: {'0-5h': np.float64(5.2), '5-10h': np.float64(6.7), '10-20h': np.float64(9.0), '20-30h': np.float64(13.8), '30-40h': np.float64(10.5), '40-50h': np.float64(11.4), '50-60h': np.float64(16.0), '60-70h': np.float64(18.7)}
+
+== 2. gate score of no-call vs called reads within duration bins (low-2% = below the global 2nd percentile of P(pass)) ==
+    0.4-1    s  n called 119199 no-call   4232 | median P(pass) called 0.961 no-call 0.589 | below 2nd pct: called  1.2% no-call 25.4%
+      1-2    s  n called 181054 no-call   6508 | median P(pass) called 0.962 no-call 0.776 | below 2nd pct: called  1.3% no-call 21.5%
+      2-4    s  n called 107440 no-call  18113 | median P(pass) called 0.960 no-call 0.955 | below 2nd pct: called  1.4% no-call  5.4%
+      4-8    s  n called  54653 no-call  16391 | median P(pass) called 0.957 no-call 0.954 | below 2nd pct: called  1.5% no-call  3.8%
+      8-16   s  n called  27912 no-call   8349 | median P(pass) called 0.952 no-call 0.951 | below 2nd pct: called  1.4% no-call  3.8%
+     16-inf  s  n called  19087 no-call   5062 | median P(pass) called 0.942 no-call 0.939 | below 2nd pct: called  1.4% no-call  4.2%
+
+== 3. presence in the other public simplex / duplex basecall sets of the same flow cell ==
+reads present in hac / fast / sup: 509345 489020 523898 | in none of the three: 40090 (7.1% of all reads) | median duration 4.73 s vs 1.80 s overall; appear in a duplex read id: 0.1%
+share of reads missing from each set, by duration:
+    0.4-2    s hac   3.5%  fast   7.0%  sup   1.0%  none   0.6%
+      2-4    s hac  14.4%  fast  17.4%  sup  12.2%  none  11.3%
+      4-8    s hac  23.1%  fast  26.4%  sup  20.4%  none  19.1%
+      8-16   s hac  23.0%  fast  27.4%  sup  19.6%  none  18.3%
+     16-inf  s hac  21.0%  fast  27.4%  sup  16.7%  none  15.5%
+  hac no-call short (<2 s): n 10740 | present in fast 36% sup 79% none 18% | median Q when present: sup 12.0, fast 8.5
+  hac no-call long (>=2 s): n 47915 | present in fast 10% sup 17% none 80% | median Q when present: sup 16.3, fast 10.1
+
+== 4. direct test: Dorado fast v5.2.0 (CPU) on 200 reads missing from all three sets + 200 controls, read splitting on vs off ==
+  split_on: 585 output reads from 400 input reads | original id still present: missing-from-all-sets 55/200, controls 199/200 | new child ids 331 | total 1.73 Mb
+  split_off: 400 output reads from 400 input reads | original id still present: missing-from-all-sets 200/200, controls 200/200 | new child ids 0 | total 1.74 Mb
+  whole reads (splitting off): missing-from-all-sets  median Q 11.2, share Q<8 5.0%, median length 2536 bp
+  whole reads (splitting off): control                median Q 11.2, share Q<8 1.5%, median length 2895 bp
+
+== 5. what the gate flags, by category (keep 0.98) ==
+median-anchored: flagged 25086
+  called, Q<10                    10293 (41.0%)
+  called, Q>=10                    7465 (29.8%)  [Q>=15: 2828]
+  no hac call, short (<2 s)        3542 (14.1%)  [84% in sup, median sup Q 6.7: fail-like]
+  no hac call, long (>=2 s)        3786 (15.1%)  [35% in none of the 3 sets: probably split reads]
+  flag rate: split-like reads 3.5% vs all other reads 4.5%
+rolling quantile: flagged 12585
+  called, Q<10                     4693 (37.3%)
+  called, Q>=10                    3828 (30.4%)  [Q>=15: 1446]
+  no hac call, short (<2 s)        1977 (15.7%)  [83% in sup, median sup Q 6.5: fail-like]
+  no hac call, long (>=2 s)        2087 (16.6%)  [33% in none of the 3 sets: probably split reads]
+  flag rate: split-like reads 1.8% vs all other reads 2.2%

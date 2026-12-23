@@ -1,0 +1,23 @@
+7978 of the first 8000 reads are basecalled
+ALL reads (basecall everything)          22.5 Mb  depth  12.1x | SNP P 100.00 R  99.74 F1  99.87 | indel F1  85.11
+TRIAGE D=3 Q=0.0                         16.3 Mb  depth   8.7x | SNP P 100.00 R  99.33 F1  99.66 | indel F1  81.74
+  first-come, same bases                 16.3 Mb  depth   8.7x | SNP P 100.00 R  97.63 F1  98.80 | indel F1  76.86
+  random, same bases (mean of 3)         16.3 Mb  depth   8.7x | SNP P  99.99 R  98.79 F1  99.39 | indel F1  78.54
+TRIAGE D=3 Q=0.3                         11.8 Mb  depth   6.3x | SNP P  99.98 R  95.52 F1  97.70 | indel F1  80.18
+  first-come, same bases                 11.8 Mb  depth   6.3x | SNP P 100.00 R  93.56 F1  96.68 | indel F1  71.30
+  random, same bases (mean of 3)         11.8 Mb  depth   6.3x | SNP P 100.00 R  95.24 F1  97.56 | indel F1  74.58
+  gate-only random, same bases (mean of 3)   11.8 Mb  depth   6.3x | SNP P  99.98 R  93.52 F1  96.64 | indel F1  75.50
+TRIAGE D=5 Q=0.0                         19.3 Mb  depth  10.3x | SNP P 100.00 R  99.63 F1  99.81 | indel F1  85.11
+  first-come, same bases                 19.3 Mb  depth  10.4x | SNP P 100.00 R  99.33 F1  99.66 | indel F1  80.69
+  random, same bases (mean of 3)         19.3 Mb  depth  10.4x | SNP P 100.00 R  99.44 F1  99.72 | indel F1  84.45
+TRIAGE D=5 Q=0.3                         13.0 Mb  depth   7.0x | SNP P  99.98 R  96.70 F1  98.31 | indel F1  81.45
+  first-come, same bases                 13.1 Mb  depth   7.0x | SNP P 100.00 R  94.89 F1  97.38 | indel F1  75.00
+  random, same bases (mean of 3)         13.0 Mb  depth   7.0x | SNP P 100.00 R  97.21 F1  98.59 | indel F1  77.43
+  gate-only random, same bases (mean of 3)   13.0 Mb  depth   7.0x | SNP P  99.97 R  96.87 F1  98.40 | indel F1  78.96
+
+-- depth ladder: random subsets of all reads at fixed fractions (3 draws each) --
+random 20% of bases                       4.5 Mb  depth   2.4x | SNP P  99.99 R  43.97 F1  61.05 | indel F1  34.22
+random 35% of bases                       7.9 Mb  depth   4.2x | SNP P  99.99 R  78.34 F1  87.84 | indel F1  58.67
+random 50% of bases                      11.3 Mb  depth   6.0x | SNP P 100.00 R  92.58 F1  96.15 | indel F1  71.81
+random 75% of bases                      16.9 Mb  depth   9.1x | SNP P  99.99 R  99.09 F1  99.54 | indel F1  81.49
+VARIANT_DONE

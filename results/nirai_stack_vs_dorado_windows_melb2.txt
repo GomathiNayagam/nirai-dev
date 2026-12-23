@@ -1,0 +1,23 @@
+[probe2_melb2] reads usable 46220 of 46250, steps 20000, NMAX 4, jitter 0, threads 8
+[probe2_melb2] seeder bank 1476620 windows from 46250 reads (0s)
+[probe2_melb2] FINAL 21929 windows
+[probe2_melb2] base: pooled accuracy 87.85% (ref bases 1072733)
+[probe2_melb2] single: pooled accuracy 82.64% (ref bases 1072733)
+[probe2_melb2] dorado_fast: pooled accuracy 92.94% (ref bases 1072733)
+[probe2_melb2] ERRORS per reference base by homopolymer class (run length 1 / 2 / 3-4 / 5+): substitution, deletion, insertion rates in %
+[probe2_melb2] base: bases [587287, 311914, 151249, 22283] | sub 5.6 3.5 3.0 2.6 | del 4.0 4.4 7.3 9.5 | ins 3.7 2.3 1.6 0.9
+[probe2_melb2] single: bases [587287, 311914, 151249, 22283] | sub 7.5 5.4 4.7 4.7 | del 6.2 6.5 9.4 13.2 | ins 5.0 3.4 2.3 1.3
+[probe2_melb2] dorado_fast: bases [587287, 311914, 151249, 22283] | sub 3.2 2.4 2.2 1.9 | del 2.2 2.4 3.6 6.2 | ins 2.1 1.4 1.1 0.9
+[probe2_melb2] SAME WINDOWS: 21772 windows with all three calls. Pooled accuracy: stack 85.83, single 80.75, dorado fast 93.00
+[probe2_melb2] share of windows where stack has fewer or equal errors than dorado fast: 17.2%, strictly fewer: 11.2%
+[probe2_melb2] BY NUMBER OF PARTNERS: windows, stack, single, dorado fast, share stack<=dorado
+[probe2_melb2]   partners=0: 1157, stack 80.7, single 80.7, dorado 92.5, stack<=dorado 6%
+[probe2_melb2]   partners=1: 2622, stack 83.5, single 80.7, dorado 93.1, stack<=dorado 9%
+[probe2_melb2]   partners=2: 3918, stack 85.3, single 80.7, dorado 93.2, stack<=dorado 14%
+[probe2_melb2]   partners=3: 14075, stack 86.9, single 80.8, dorado 93.0, stack<=dorado 21%
+[probe2_melb2] 3-PARTNER WINDOWS BY MEAN DTW COST QUARTILE: windows, stack, single, dorado fast, share stack<=dorado
+[probe2_melb2]   cost 0.221-0.311: 3519, stack 89.1, single 81.3, dorado 93.7, stack<=dorado 26%
+[probe2_melb2]   cost 0.311-0.348: 3519, stack 88.5, single 81.0, dorado 93.1, stack<=dorado 26%
+[probe2_melb2]   cost 0.348-0.402: 3519, stack 86.6, single 80.4, dorado 92.4, stack<=dorado 21%
+[probe2_melb2]   cost 0.402-1.740: 3519, stack 83.2, single 80.4, dorado 92.8, stack<=dorado 9%
+[probe2_melb2] WINDOWS WHERE DORADO FAST IS WORST (top quartile of its error rate): stack 82.3, single 75.9, dorado 84.3

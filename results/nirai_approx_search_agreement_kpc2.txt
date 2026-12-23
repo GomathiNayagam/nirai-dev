@@ -1,0 +1,11 @@
+
+=== approx search agreement: 7007100 windows, bank = windows of reads < 28279 (6350250 vectors), queries = 20,000 windows of the last 10% of reads ===
+exact: 410 queries/s
+queries with at least one useful neighbour: 94.4%; useful neighbour slots: 54177
+HNSW M=32 efConstruction=200: build 506 s
+  efSearch  32:   58952 q/s (143.9x exact) | top-1 same 93.32% | top-3 list same 85.59% | useful neighbours found 94.91% | mean |gap error| 0.0056
+  efSearch  64:   32033 q/s (78.2x exact) | top-1 same 96.92% | top-3 list same 91.86% | useful neighbours found 97.83% | mean |gap error| 0.0027
+  efSearch 128:   18923 q/s (46.2x exact) | top-1 same 98.89% | top-3 list same 96.50% | useful neighbours found 99.28% | mean |gap error| 0.0010
+  efSearch 256:   10002 q/s (24.4x exact) | top-1 same 99.63% | top-3 list same 98.78% | useful neighbours found 99.79% | mean |gap error| 0.0003
+  efSearch 512:    4945 q/s (12.1x exact) | top-1 same 99.90% | top-3 list same 99.63% | useful neighbours found 99.95% | mean |gap error| 0.0001
+APPROX_AGREE_DONE

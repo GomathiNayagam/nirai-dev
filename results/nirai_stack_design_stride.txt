@@ -1,0 +1,9 @@
+
+=== Stack design test: stride and top-3 alignment, 60 reads, 4 cores, triage-pass partners (kleb_r6) ===
+stride 600 (shipped), align up to 8          identity 84.89% (mapped 59); partners/window 2.56; time per 98k-sample read: align 0.74 s + network 0.56 s = 1.30 s
+stride 900                                   identity 84.67% (mapped 59); partners/window 2.55; time per 98k-sample read: align 0.49 s + network 0.37 s = 0.86 s
+stride 1200 (no overlap)                     identity 83.50% (mapped 59); partners/window 2.54; time per 98k-sample read: align 0.37 s + network 0.28 s = 0.65 s
+stride 1200, align top 3 by seeder score     identity 82.08% (mapped 59); partners/window 1.94; time per 98k-sample read: align 0.14 s + network 0.26 s = 0.40 s
+stride 600, align top 3 by seeder score      identity 83.48% (mapped 59); partners/window 1.96; time per 98k-sample read: align 0.28 s + network 0.52 s = 0.79 s
+(Dorado fast, same 4 cores: 0.40 s per 98k-sample read; accuracy 90.2-90.4%)
+DESIGNSTRIDEDONE

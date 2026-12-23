@@ -1,0 +1,42 @@
+
+=== depth check r6: 27697 reads, 27336 aligned to their genome (3995 S. aureus) ===
+-- D=5: seeder chose 64.1% of reads / oracle (true overlaps) 44.5%
+  KPC2: reads 19696; all: sum(est)/sum(true same-strand depth) 0.51; median per-read ratio (true>0) 0.57; Spearman 0.58
+    by true depth bin (same-strand, chosen reads): 0-1: est/true 0.53 (n 970) | 1-3: est/true 0.55 (n 1649) | 3-6: est/true 0.57 (n 2908) | 6-12: est/true 0.53 (n 11771) | 12-+: est/true 0.43 (n 2398)
+    by read length (bases): 1100-2000: est/true 0.09 | 2000-4000: est/true 0.36 | 4000-8000: est/true 0.63 | 8000-+: est/true 0.61
+  S. aureus: reads 2301; all: sum(est)/sum(true same-strand depth) 0.36; median per-read ratio (true>0) 0.36; Spearman 0.64
+    by true depth bin (same-strand, chosen reads): 0-1: est/true 0.42 (n 741) | 1-3: est/true 0.41 (n 905) | 3-6: est/true 0.43 (n 512) | 6-12: est/true 0.28 (n 113) | 12-+: est/true 0.11 (n 30)
+    by read length (bases): 1100-2000: est/true 0.12 | 2000-4000: est/true 0.33 | 4000-8000: est/true 0.63 | 8000-+: est/true 0.54
+  decisions vs oracle, KPC2 (reads >=1.1 kb): agree 69.7%, wasted (seeder chose, oracle skipped) 28.2%, lost (seeder skipped, oracle chose) 2.1%; seeder kept 47.3% of bases, oracle 24.1%
+  decisions vs oracle, S. aureus (reads >=1.1 kb): agree 86.4%, wasted (seeder chose, oracle skipped) 13.1%, lost (seeder skipped, oracle chose) 0.5%; seeder kept 98.4% of bases, oracle 89.8%
+-- D=10: seeder chose 78.0% of reads / oracle (true overlaps) 57.3%
+  KPC2: reads 19696; all: sum(est)/sum(true same-strand depth) 0.52; median per-read ratio (true>0) 0.59; Spearman 0.62
+    by true depth bin (same-strand, chosen reads): 0-1: est/true 0.53 (n 969) | 1-3: est/true 0.55 (n 1626) | 3-6: est/true 0.56 (n 2504) | 6-12: est/true 0.56 (n 5746) | 12-+: est/true 0.49 (n 8851)
+    by read length (bases): 1100-2000: est/true 0.08 | 2000-4000: est/true 0.34 | 4000-8000: est/true 0.62 | 8000-+: est/true 0.63
+  S. aureus: reads 2301; all: sum(est)/sum(true same-strand depth) 0.36; median per-read ratio (true>0) 0.36; Spearman 0.64
+    by true depth bin (same-strand, chosen reads): 0-1: est/true 0.42 (n 741) | 1-3: est/true 0.41 (n 904) | 3-6: est/true 0.44 (n 507) | 6-12: est/true 0.28 (n 112) | 12-+: est/true 0.13 (n 37)
+    by read length (bases): 1100-2000: est/true 0.12 | 2000-4000: est/true 0.33 | 4000-8000: est/true 0.62 | 8000-+: est/true 0.54
+  decisions vs oracle, KPC2 (reads >=1.1 kb): agree 68.1%, wasted (seeder chose, oracle skipped) 30.4%, lost (seeder skipped, oracle chose) 1.5%; seeder kept 67.8% of bases, oracle 39.8%
+  decisions vs oracle, S. aureus (reads >=1.1 kb): agree 97.5%, wasted (seeder chose, oracle skipped) 2.4%, lost (seeder skipped, oracle chose) 0.0%; seeder kept 99.9% of bases, oracle 99.1%
+DEPTHCHECK_DONE r6
+
+=== depth check r20: 37756 reads, 36897 aligned to their genome (13556 S. aureus) ===
+-- D=5: seeder chose 70.2% of reads / oracle (true overlaps) 48.5%
+  KPC2: reads 19696; all: sum(est)/sum(true same-strand depth) 0.51; median per-read ratio (true>0) 0.58; Spearman 0.57
+    by true depth bin (same-strand, chosen reads): 0-1: est/true 0.50 (n 966) | 1-3: est/true 0.57 (n 1640) | 3-6: est/true 0.57 (n 2905) | 6-12: est/true 0.53 (n 11836) | 12-+: est/true 0.43 (n 2349)
+    by read length (bases): 1100-2000: est/true 0.09 | 2000-4000: est/true 0.36 | 4000-8000: est/true 0.63 | 8000-+: est/true 0.61
+  S. aureus: reads 7839; all: sum(est)/sum(true same-strand depth) 0.29; median per-read ratio (true>0) 0.38; Spearman 0.49
+    by true depth bin (same-strand, chosen reads): 0-1: est/true 0.35 (n 792) | 1-3: est/true 0.41 (n 1350) | 3-6: est/true 0.42 (n 2057) | 6-12: est/true 0.37 (n 2933) | 12-+: est/true 0.10 (n 707)
+    by read length (bases): 1100-2000: est/true 0.07 | 2000-4000: est/true 0.24 | 4000-8000: est/true 0.52 | 8000-+: est/true 0.51
+  decisions vs oracle, KPC2 (reads >=1.1 kb): agree 69.6%, wasted (seeder chose, oracle skipped) 28.2%, lost (seeder skipped, oracle chose) 2.1%; seeder kept 47.1% of bases, oracle 24.1%
+  decisions vs oracle, S. aureus (reads >=1.1 kb): agree 59.3%, wasted (seeder chose, oracle skipped) 39.8%, lost (seeder skipped, oracle chose) 0.9%; seeder kept 80.7% of bases, oracle 44.2%
+-- D=10: seeder chose 83.2% of reads / oracle (true overlaps) 62.6%
+  KPC2: reads 19696; all: sum(est)/sum(true same-strand depth) 0.52; median per-read ratio (true>0) 0.59; Spearman 0.61
+    by true depth bin (same-strand, chosen reads): 0-1: est/true 0.50 (n 965) | 1-3: est/true 0.57 (n 1618) | 3-6: est/true 0.57 (n 2505) | 6-12: est/true 0.56 (n 5755) | 12-+: est/true 0.49 (n 8853)
+    by read length (bases): 1100-2000: est/true 0.08 | 2000-4000: est/true 0.34 | 4000-8000: est/true 0.62 | 8000-+: est/true 0.63
+  S. aureus: reads 7839; all: sum(est)/sum(true same-strand depth) 0.30; median per-read ratio (true>0) 0.40; Spearman 0.53
+    by true depth bin (same-strand, chosen reads): 0-1: est/true 0.35 (n 792) | 1-3: est/true 0.41 (n 1343) | 3-6: est/true 0.41 (n 1966) | 6-12: est/true 0.39 (n 2541) | 12-+: est/true 0.18 (n 1197)
+    by read length (bases): 1100-2000: est/true 0.07 | 2000-4000: est/true 0.25 | 4000-8000: est/true 0.53 | 8000-+: est/true 0.53
+  decisions vs oracle, KPC2 (reads >=1.1 kb): agree 68.2%, wasted (seeder chose, oracle skipped) 30.4%, lost (seeder skipped, oracle chose) 1.5%; seeder kept 67.7% of bases, oracle 39.7%
+  decisions vs oracle, S. aureus (reads >=1.1 kb): agree 72.9%, wasted (seeder chose, oracle skipped) 26.9%, lost (seeder skipped, oracle chose) 0.3%; seeder kept 96.3% of bases, oracle 71.9%
+DEPTHCHECK_DONE r20

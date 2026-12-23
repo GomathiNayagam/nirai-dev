@@ -1,0 +1,51 @@
+
+=== deep-run front-end cost: KPC2 pooled 31422 reads, 4 cores ===
+  [A all indexed] 400/31422 reads, 15 s, bank 79845 chunks
+  [A all indexed] 4400/31422 reads, 288 s, bank 993819 chunks
+  [A all indexed] 8400/31422 reads, 607 s, bank 1940403 chunks
+  [A all indexed] 12400/31422 reads, 945 s, bank 2897390 chunks
+  [A all indexed] 16400/31422 reads, 1265 s, bank 3772821 chunks
+  [A all indexed] 20400/31422 reads, 1604 s, bank 4684692 chunks
+  [A all indexed] 24400/31422 reads, 1925 s, bank 5519170 chunks
+  [A all indexed] 28400/31422 reads, 2255 s, bank 6374136 chunks
+[A all indexed] front end 2502 s = 0.080 s/read; bank 7007100 chunks
+total 3418 M samples -> Dorado fast 4070 s, hac 61594 s on 4 cores
+
+-- D=5: triage (all indexed) chooses 68.3% of reads, 51.1% of bases (saves 48.9%)
+  [B5 chosen-only] 400/31422 reads, 14 s, bank 79845 chunks
+  [B5 chosen-only] 4400/31422 reads, 276 s, bank 985909 chunks
+  [B5 chosen-only] 8400/31422 reads, 575 s, bank 1820669 chunks
+  [B5 chosen-only] 12400/31422 reads, 860 s, bank 2445794 chunks
+  [B5 chosen-only] 16400/31422 reads, 1103 s, bank 2820715 chunks
+  [B5 chosen-only] 20400/31422 reads, 1346 s, bank 3083449 chunks
+  [B5 chosen-only] 24400/31422 reads, 1566 s, bank 3272554 chunks
+  [B5 chosen-only] 28400/31422 reads, 1790 s, bank 3441471 chunks
+[B5 chosen-only] front end 1956 s = 0.062 s/read; bank 3562677 chunks
+   chosen-only index: 3562677 chunks vs 7007100 (51%); decisions same as arm A for 94.70% of reads; kept bases 57.5%
+   SKIPPED by Nirai: 9972 of 31422 reads (31.7%), 48.9% of bases = 1671 M samples -> basecalling avoided: fast 1989 s, hac 30105 s (4 cores)
+   all indexed: front end 2502 s = 126% of the fast time avoided, 8% of the hac time avoided
+   all indexed  + Dorado fast on kept: 2502 + 2081 = 4583 s vs Dorado fast on all 4070 s -> 113% (saves -13%)  [gate not included]
+   all indexed  + Dorado hac on kept: 2502 + 31490 = 33992 s vs Dorado hac on all 61594 s -> 55% (saves 45%)  [gate not included]
+   chosen-only: front end 1956 s = 98% of the fast time avoided, 6% of the hac time avoided
+   chosen-only  + Dorado fast on kept: 1956 + 2081 = 4037 s vs Dorado fast on all 4070 s -> 99% (saves 1%)  [gate not included]
+   chosen-only  + Dorado hac on kept: 1956 + 31490 = 33446 s vs Dorado hac on all 61594 s -> 54% (saves 46%)  [gate not included]
+
+-- D=10: triage (all indexed) chooses 80.5% of reads, 70.2% of bases (saves 29.8%)
+  [B10 chosen-only] 400/31422 reads, 14 s, bank 79845 chunks
+  [B10 chosen-only] 4400/31422 reads, 281 s, bank 993526 chunks
+  [B10 chosen-only] 8400/31422 reads, 616 s, bank 1928172 chunks
+  [B10 chosen-only] 12400/31422 reads, 947 s, bank 2810352 chunks
+  [B10 chosen-only] 16400/31422 reads, 1234 s, bank 3484950 chunks
+  [B10 chosen-only] 20400/31422 reads, 1517 s, bank 4038404 chunks
+  [B10 chosen-only] 24400/31422 reads, 1764 s, bank 4402436 chunks
+  [B10 chosen-only] 28400/31422 reads, 2010 s, bank 4716300 chunks
+[B10 chosen-only] front end 2189 s = 0.070 s/read; bank 4904464 chunks
+   chosen-only index: 4904464 chunks vs 7007100 (70%); decisions same as arm A for 96.72% of reads; kept bases 73.8%
+   SKIPPED by Nirai: 6138 of 31422 reads (19.5%), 29.8% of bases = 1020 M samples -> basecalling avoided: fast 1214 s, hac 18379 s (4 cores)
+   all indexed: front end 2502 s = 206% of the fast time avoided, 14% of the hac time avoided
+   all indexed  + Dorado fast on kept: 2502 + 2855 = 5358 s vs Dorado fast on all 4070 s -> 132% (saves -32%)  [gate not included]
+   all indexed  + Dorado hac on kept: 2502 + 43215 = 45718 s vs Dorado hac on all 61594 s -> 74% (saves 26%)  [gate not included]
+   chosen-only: front end 2189 s = 180% of the fast time avoided, 12% of the hac time avoided
+   chosen-only  + Dorado fast on kept: 2189 + 2855 = 5044 s vs Dorado fast on all 4070 s -> 124% (saves -24%)  [gate not included]
+   chosen-only  + Dorado hac on kept: 2189 + 43215 = 45404 s vs Dorado hac on all 61594 s -> 74% (saves 26%)  [gate not included]
+DEEPCOSTEND

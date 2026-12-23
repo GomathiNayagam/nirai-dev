@@ -1,0 +1,8 @@
+[small] start Thu Dec 10 18:43:38 MST 2026
+[small] end Thu Dec 10 18:43:48 MST 2026
+[small] start Thu Dec 10 23:51:59 MST 2026
+melb2 first 50,000 reads, nirai v0.4.0 `nirai triage -D 5`, 4 P-cores (taskset 0,2,4,6), MemoryMax 8 GB
+wall 1101 s (45.4 reads/s), CPU time 4331 s, peak memory 1.15 GB, package energy 103984 J (94.5 W average, whole-CPU counter, other processes included)
+decisions: {'basecall': 49761, 'back_burner': 239}; the run produced these reads at about 2.3 reads/s (first 6 h of the 67.6 h run, see nirai_seeder_laptop_speed_melb2.txt)
+SMALL_DONE
+[small] end Fri Dec 11 00:10:20 MST 2026

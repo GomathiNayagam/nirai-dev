@@ -1,0 +1,24 @@
+melb2: 50000 reads with >= 0.4 s of signal (0 shorter, dropped); public-call labels for 48025; low (Q<10) 1566; no call 1975
+base (other runs, stream reads only) seed 0: train 62519 | test n 48025 low 1566 AUC 0.737 | 99%: good kept 99% low caught 13% (own-run 16%) | 98%: 99% / 17% (own-run 22%)
+base (other runs, stream reads only) seed 1: train 62519 | test n 48025 low 1566 AUC 0.766 | 99%: good kept 100% low caught 12% (own-run 16%) | 98%: 99% / 16% (own-run 22%)
+base (other runs, stream reads only) seed 2: train 62519 | test n 48025 low 1566 AUC 0.793 | 99%: good kept 99% low caught 14% (own-run 17%) | 98%: 99% / 19% (own-run 24%)
+aug  (+ extra RDH275 fail/pass reads) seed 0: train 85036 | test n 48025 low 1566 AUC 0.797 | 99%: good kept 100% low caught 11% (own-run 17%) | 98%: 99% / 16% (own-run 24%)
+aug  (+ extra RDH275 fail/pass reads) seed 1: train 85036 | test n 48025 low 1566 AUC 0.781 | 99%: good kept 99% low caught 10% (own-run 12%) | 98%: 99% / 15% (own-run 20%)
+aug  (+ extra RDH275 fail/pass reads) seed 2: train 85036 | test n 48025 low 1566 AUC 0.776 | 99%: good kept 100% low caught 13% (own-run 18%) | 98%: 99% / 19% (own-run 24%)
+
+== summary over seeds (mean +- sd), melb2 held out ==
+base (other runs, stream reads only)     all>=0.4s  n 48025 low 1566 AUC 0.766+-0.023 | 99%: good kept 99% low caught 13% (own-run 16%) | 98%: good kept 99% low caught 17% (own-run 22%) | 95%: good kept 97% low caught 26% (own-run 31%)
+base (other runs, stream reads only)     >=1s       n 34820 low  827 AUC 0.793+-0.013 | 99%: good kept 99% low caught 16% (own-run 21%) | 98%: good kept 99% low caught 22% (own-run 28%) | 95%: good kept 97% low caught 32% (own-run 39%)
+base (other runs, stream reads only)     no-call reads counted as low: n 50000 low 3541 AUC 0.668+-0.019
+aug  (+ extra RDH275 fail/pass reads)    all>=0.4s  n 48025 low 1566 AUC 0.785+-0.009 | 99%: good kept 100% low caught 11% (own-run 16%) | 98%: good kept 99% low caught 17% (own-run 23%) | 95%: good kept 97% low caught 28% (own-run 36%)
+aug  (+ extra RDH275 fail/pass reads)    >=1s       n 34820 low  827 AUC 0.813+-0.006 | 99%: good kept 99% low caught 15% (own-run 20%) | 98%: good kept 99% low caught 22% (own-run 27%) | 95%: good kept 97% low caught 35% (own-run 41%)
+aug  (+ extra RDH275 fail/pass reads)    no-call reads counted as low: n 50000 low 3541 AUC 0.679+-0.006
+
+== CalibratedGate on melb2 in arrival order (aug, seed 0; labelled reads only; low = Q<10) ==
+keep 0.99 rolling=False: good kept 99.6%  low caught 10.9%  (n 48025, low 1566)
+keep 0.99 rolling=True : good kept 99.3%  low caught 13.7%  (n 48025, low 1566)
+keep 0.98 rolling=False: good kept 98.9%  low caught 17.6%  (n 48025, low 1566)
+keep 0.98 rolling=True : good kept 98.5%  low caught 19.9%  (n 48025, low 1566)
+
+== saved scalar gate (RDH275 pass/fail folders, 0.4 s) on melb2: AUC 0.705 (n 48025, low 1566) ==
+exit=0

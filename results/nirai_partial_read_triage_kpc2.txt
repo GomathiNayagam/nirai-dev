@@ -1,0 +1,72 @@
+
+=== partial-read triage KPC2: 31422 reads, 271 Mb, PAD 500, MERGE 1000, tau 0.25 ===
+-- D=5 mode read: 21336 stretches, 139 Mb basecalled = 51.3% of all bases (saving 48.7%)
+-- D=5 mode window: 30138 stretches, 151 Mb basecalled = 55.6% of all bases (saving 44.4%)
+
+=== partial-read triage KPC2: 31422 reads, 271 Mb, PAD 0, MERGE 0, tau 0.25 ===
+-- D=5 mode read: 21336 stretches, 139 Mb basecalled = 51.3% of all bases (saving 48.7%)
+-- D=5 mode window: 34444 stretches, 145 Mb basecalled = 53.5% of all bases (saving 46.5%)
+-- D=10 mode read: 25187 stretches, 191 Mb basecalled = 70.4% of all bases (saving 29.6%)
+-- D=10 mode window: 35580 stretches, 191 Mb basecalled = 70.4% of all bases (saving 29.6%)
+PARTIAL_DONE
+
+=== partial-read triage KPC2: 31422 reads, 271 Mb, PAD 250, MERGE 500, tau 0.25 ===
+-- D=5 mode read: 21336 stretches, 139 Mb basecalled = 51.3% of all bases (saving 48.7%)
+-- D=5 mode window: 34356 stretches, 148 Mb basecalled = 54.6% of all bases (saving 45.4%)
+-- D=10 mode read: 25187 stretches, 191 Mb basecalled = 70.4% of all bases (saving 29.6%)
+-- D=10 mode window: 35496 stretches, 193 Mb basecalled = 71.3% of all bases (saving 28.7%)
+PARTIAL_DONE
+
+=== partial-read triage KPC2: 31422 reads, 271 Mb, PAD 500, MERGE 1000, tau 0.25 ===
+-- D=5 mode read: 21336 stretches, 139 Mb basecalled = 51.3% of all bases (saving 48.7%)
+-- D=5 mode window: 30138 stretches, 151 Mb basecalled = 55.6% of all bases (saving 44.4%)
+-- D=10 mode read: 25187 stretches, 191 Mb basecalled = 70.4% of all bases (saving 29.6%)
+-- D=10 mode window: 32485 stretches, 196 Mb basecalled = 72.3% of all bases (saving 27.7%)
+PARTIAL_DONE
+
+=== partial-read triage KPC2: 31422 reads, 271 Mb, PAD 0, MERGE 0, tau 0.25 ===
+   inside whole-read-chosen reads (D=5): 21.6% of 1-kb windows were already at depth (deficit < tau) = bases that stretch-level skipping could still save
+-- D=5 mode read: 21336 stretches, 139 Mb basecalled = 51.3% of all bases (saving 48.7%)
+-- D=5 mode window: 34444 stretches, 145 Mb basecalled = 53.5% of all bases (saving 46.5%)
+   inside whole-read-chosen reads (D=10): 13.6% of 1-kb windows were already at depth (deficit < tau) = bases that stretch-level skipping could still save
+-- D=10 mode read: 25187 stretches, 191 Mb basecalled = 70.4% of all bases (saving 29.6%)
+-- D=10 mode window: 35580 stretches, 191 Mb basecalled = 70.4% of all bases (saving 29.6%)
+PARTIAL_DONE
+
+=== partial-read triage KPC2: 31422 reads, 271 Mb, PAD 0, MERGE 0, tau 0.25 ===
+   inside whole-read-chosen reads (D=5): 21.6% of 1-kb windows were already at depth (deficit < tau) = bases that stretch-level skipping could still save
+-- D=5 mode read: 21336 stretches, 139 Mb basecalled = 51.3% of all bases (saving 48.7%)
+-- D=5 mode window: 33480 stretches, 109 Mb basecalled = 40.2% of all bases (saving 59.8%)
+PARTIAL_DONE
+
+=== partial-read triage KPC2: 31422 reads, 271 Mb, PAD 0, MERGE 0, tau 0.25 ===
+   inside whole-read-chosen reads (D=5): 21.6% of 1-kb windows were already at depth (deficit < tau) = bases that stretch-level skipping could still save
+-- D=5 mode read: 21336 stretches, 139 Mb basecalled = 51.3% of all bases (saving 48.7%)
+-- D=5 mode window: 34345 stretches, 129 Mb basecalled = 47.7% of all bases (saving 52.3%)
+PARTIAL_DONE
+
+=== partial-read triage KPC2: 31422 reads, 271 Mb, PAD 0, MERGE 0, tau 0.25 ===
+   inside whole-read-chosen reads (D=5): 21.6% of 1-kb windows were already at depth (deficit < tau) = bases that stretch-level skipping could still save
+-- D=5 mode read: 21336 stretches, 139 Mb basecalled = 51.3% of all bases (saving 48.7%)
+-- D=5 mode window: 34444 stretches, 145 Mb basecalled = 53.5% of all bases (saving 46.5%)
+PARTIAL_DONE
+
+=== partial-read triage KPC2: 31422 reads, 271 Mb, PAD 0, MERGE 0, tau 0.25 ===
+   inside whole-read-chosen reads (D=5): 21.6% of 1-kb windows were already at depth (deficit < tau) = bases that stretch-level skipping could still save
+-- D=5 mode read: 21336 stretches, 139 Mb basecalled = 51.3% of all bases (saving 48.7%)
+-- D=5 mode window: 34345 stretches, 129 Mb basecalled = 47.7% of all bases (saving 52.3%)
+  whole-read triage                  139 Mb  depth  21.6x | SNP F1  99.97 | indel P  93.59 R  86.90 F1  90.12
+  window-level triage                129 Mb  depth  19.8x | SNP F1  99.97 | indel P  89.38 R  85.12 F1  87.20
+  first-come, same bases as window   129 Mb  depth  21.2x | SNP F1  99.98 | indel P  88.82 R  85.12 F1  86.93
+  random reads, same bases (mean 2)   129 Mb  depth  21.2x | SNP F1  99.97 | indel F1  88.44
+PARTIAL_DONE
+
+=== partial-read triage KPC2: 31422 reads, 271 Mb, PAD 250, MERGE 500, tau 0.25 ===
+   inside whole-read-chosen reads (D=5): 21.6% of 1-kb windows were already at depth (deficit < tau) = bases that stretch-level skipping could still save
+-- D=5 mode read: 21336 stretches, 139 Mb basecalled = 51.3% of all bases (saving 48.7%)
+-- D=5 mode window: 34039 stretches, 132 Mb basecalled = 48.7% of all bases (saving 51.3%)
+  whole-read triage                  139 Mb  depth  21.6x | SNP F1  99.97 | indel P  93.59 R  86.90 F1  90.12
+  window-level triage                132 Mb  depth  20.3x | SNP F1  99.97 | indel P  87.80 R  85.71 F1  86.75
+  first-come, same bases as window   132 Mb  depth  21.7x | SNP F1  99.98 | indel P  88.82 R  85.12 F1  86.93
+  random reads, same bases (mean 2)   132 Mb  depth  21.7x | SNP F1  99.97 | indel F1  88.44
+PARTIAL_DONE

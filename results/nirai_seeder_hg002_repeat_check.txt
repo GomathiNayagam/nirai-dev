@@ -1,0 +1,48 @@
+
+=== repeat check [real] zs_votes_v4_sim70.pkl: candidate pairs S>=0.4: 5086; true 1793; share of pairs with both regions >=50% repeat 65.4%, one 15.6%, none 19.0% ===
+S>=0.4: pairs 5086, precision 35.3%; by repeat share of the matched regions: both repeat: precision 24.1% (n 3328, 65% of pairs) | one repeat: precision 29.1% (n 791, 16% of pairs) | neither: precision 78.8% (n 967, 19% of pairs)
+   false pairs: share with both regions repeat 77%, at least one 94%; dominant repeat class of query region (false / true pairs): LINE 71%/39%, SINE 9%/32%, LTR 8%/14%, Retroposon 5%/0%, none 2%/4%
+   ORACLE repeat mask (drop pairs with either matched region >=50% repeat): precision 78.8% (before 35.3%), recall 500-1k/1-2k/2-4k/4k+ 8/20/39/37 (before 17/47/86/91), pairs kept 967 of 5086
+S>=1.0: pairs 1691, precision 72.2%; by repeat share of the matched regions: both repeat: precision 70.2% (n 796, 47% of pairs) | one repeat: precision 51.3% (n 273, 16% of pairs) | neither: precision 83.9% (n 622, 37% of pairs)
+   false pairs: share with both regions repeat 50%, at least one 79%; dominant repeat class of query region (false / true pairs): LINE 56%/42%, SINE 23%/34%, LTR 13%/15%, Satellite 3%/2%, DNA 2%/4%
+   ORACLE repeat mask (drop pairs with either matched region >=50% repeat): precision 83.9% (before 72.2%), recall 500-1k/1-2k/2-4k/4k+ 0/5/24/35 (before 1/10/50/85), pairs kept 622 of 1691
+S>=2.0: pairs 1099, precision 81.9%; by repeat share of the matched regions: both repeat: precision 84.7% (n 490, 45% of pairs) | one repeat: precision 61.3% (n 173, 16% of pairs) | neither: precision 86.9% (n 436, 40% of pairs)
+   false pairs: share with both regions repeat 38%, at least one 71%; dominant repeat class of query region (false / true pairs): LINE 47%/44%, SINE 29%/34%, LTR 15%/15%, Satellite 3%/1%, DNA 2%/3%
+   ORACLE repeat mask (drop pairs with either matched region >=50% repeat): precision 86.9% (before 81.9%), recall 500-1k/1-2k/2-4k/4k+ 0/0/8/30 (before 0/1/17/72), pairs kept 436 of 1099
+REPEATCHECK_DONE real
+
+=== repeat check [sim] sim_votes_v4_sim70.pkl: candidate pairs S>=0.4: 16396; true 2972; share of pairs with both regions >=50% repeat 88.7%, one 1.5%, none 9.8% ===
+S>=0.4: pairs 16396, precision 18.1%; by repeat share of the matched regions: both repeat: precision 10.2% (n 14538, 89% of pairs) | one repeat: precision 25.9% (n 251, 2% of pairs) | neither: precision 88.3% (n 1607, 10% of pairs)
+   false pairs: share with both regions repeat 97%, at least one 99%; dominant repeat class of query region (false / true pairs): LINE 71%/30%, LTR 15%/13%, Retroposon 9%/0%, SINE 2%/31%, Satellite 2%/3%
+   ORACLE repeat mask (drop pairs with either matched region >=50% repeat): precision 88.3% (before 18.1%), recall 500-1k/1-2k/2-4k/4k+ 29/36/48/44 (before 60/81/95/100), pairs kept 1607 of 16396
+S>=1.0: pairs 5865, precision 41.1%; by repeat share of the matched regions: both repeat: precision 26.7% (n 4510, 77% of pairs) | one repeat: precision 49.4% (n 85, 1% of pairs) | neither: precision 91.5% (n 1270, 22% of pairs)
+   false pairs: share with both regions repeat 96%, at least one 97%; dominant repeat class of query region (false / true pairs): LINE 71%/32%, LTR 14%/14%, Retroposon 10%/0%, SINE 2%/32%, Satellite 2%/3%
+   ORACLE repeat mask (drop pairs with either matched region >=50% repeat): precision 91.5% (before 41.1%), recall 500-1k/1-2k/2-4k/4k+ 22/32/45/44 (before 42/69/89/99), pairs kept 1270 of 5865
+S>=2.0: pairs 2822, precision 66.8%; by repeat share of the matched regions: both repeat: precision 52.8% (n 1803, 64% of pairs) | one repeat: precision 57.4% (n 47, 2% of pairs) | neither: precision 93.1% (n 972, 34% of pairs)
+   false pairs: share with both regions repeat 91%, at least one 93%; dominant repeat class of query region (false / true pairs): LINE 70%/34%, LTR 17%/15%, Retroposon 4%/0%, SINE 3%/33%, Satellite 3%/2%
+   ORACLE repeat mask (drop pairs with either matched region >=50% repeat): precision 93.1% (before 66.8%), recall 500-1k/1-2k/2-4k/4k+ 11/24/41/44 (before 19/52/82/97), pairs kept 972 of 2822
+REPEATCHECK_DONE sim
+
+=== repeat check [real] zs_votes_v4_sim70.pkl: candidate pairs S>=0.4: 5086; true 1793; share of pairs with both regions >=50% repeat 65.4%, one 15.6%, none 19.0% ===
+S>=0.4: pairs 5086, precision 35.3%; by repeat share of the matched regions: both repeat: precision 24.1% (n 3328, 65% of pairs) | one repeat: precision 29.1% (n 791, 16% of pairs) | neither: precision 78.8% (n 967, 19% of pairs)
+   false pairs: share with both regions repeat 77%, at least one 94%; dominant repeat class of query region (false / true pairs): LINE 71%/39%, SINE 9%/32%, LTR 8%/14%, Retroposon 5%/0%, none 2%/4%
+   ORACLE repeat mask (drop pairs with either matched region >=50% repeat): precision 78.8% (before 35.3%), recall 500-1k/1-2k/2-4k/4k+ 8/20/39/37 (before 17/47/86/91), pairs kept 967 of 5086
+S>=1.0: pairs 1691, precision 72.2%; by repeat share of the matched regions: both repeat: precision 70.2% (n 796, 47% of pairs) | one repeat: precision 51.3% (n 273, 16% of pairs) | neither: precision 83.9% (n 622, 37% of pairs)
+   false pairs: share with both regions repeat 50%, at least one 79%; dominant repeat class of query region (false / true pairs): LINE 56%/42%, SINE 23%/34%, LTR 13%/15%, Satellite 3%/2%, DNA 2%/4%
+   ORACLE repeat mask (drop pairs with either matched region >=50% repeat): precision 83.9% (before 72.2%), recall 500-1k/1-2k/2-4k/4k+ 0/5/24/35 (before 1/10/50/85), pairs kept 622 of 1691
+S>=2.0: pairs 1099, precision 81.9%; by repeat share of the matched regions: both repeat: precision 84.7% (n 490, 45% of pairs) | one repeat: precision 61.3% (n 173, 16% of pairs) | neither: precision 86.9% (n 436, 40% of pairs)
+   false pairs: share with both regions repeat 38%, at least one 71%; dominant repeat class of query region (false / true pairs): LINE 47%/44%, SINE 29%/34%, LTR 15%/15%, Satellite 3%/1%, DNA 2%/3%
+   ORACLE repeat mask (drop pairs with either matched region >=50% repeat): precision 86.9% (before 81.9%), recall 500-1k/1-2k/2-4k/4k+ 0/0/8/30 (before 0/1/17/72), pairs kept 436 of 1099
+REPEATCHECK_DONE real
+
+=== repeat check [sim] sim_votes_v4_sim70.pkl: candidate pairs S>=0.4: 16396; true 2972; share of pairs with both regions >=50% repeat 88.7%, one 1.5%, none 9.8% ===
+S>=0.4: pairs 16396, precision 18.1%; by repeat share of the matched regions: both repeat: precision 10.2% (n 14538, 89% of pairs) | one repeat: precision 25.9% (n 251, 2% of pairs) | neither: precision 88.3% (n 1607, 10% of pairs)
+   false pairs: share with both regions repeat 97%, at least one 99%; dominant repeat class of query region (false / true pairs): LINE 71%/30%, LTR 15%/13%, Retroposon 9%/0%, SINE 2%/31%, Satellite 2%/3%
+   ORACLE repeat mask (drop pairs with either matched region >=50% repeat): precision 88.3% (before 18.1%), recall 500-1k/1-2k/2-4k/4k+ 29/36/48/44 (before 60/81/95/100), pairs kept 1607 of 16396
+S>=1.0: pairs 5865, precision 41.1%; by repeat share of the matched regions: both repeat: precision 26.7% (n 4510, 77% of pairs) | one repeat: precision 49.4% (n 85, 1% of pairs) | neither: precision 91.5% (n 1270, 22% of pairs)
+   false pairs: share with both regions repeat 96%, at least one 97%; dominant repeat class of query region (false / true pairs): LINE 71%/32%, LTR 14%/14%, Retroposon 10%/0%, SINE 2%/32%, Satellite 2%/3%
+   ORACLE repeat mask (drop pairs with either matched region >=50% repeat): precision 91.5% (before 41.1%), recall 500-1k/1-2k/2-4k/4k+ 22/32/45/44 (before 42/69/89/99), pairs kept 1270 of 5865
+S>=2.0: pairs 2822, precision 66.8%; by repeat share of the matched regions: both repeat: precision 52.8% (n 1803, 64% of pairs) | one repeat: precision 57.4% (n 47, 2% of pairs) | neither: precision 93.1% (n 972, 34% of pairs)
+   false pairs: share with both regions repeat 91%, at least one 93%; dominant repeat class of query region (false / true pairs): LINE 70%/34%, LTR 17%/15%, Retroposon 4%/0%, SINE 3%/33%, Satellite 3%/2%
+   ORACLE repeat mask (drop pairs with either matched region >=50% repeat): precision 93.1% (before 66.8%), recall 500-1k/1-2k/2-4k/4k+ 11/24/41/44 (before 19/52/82/97), pairs kept 972 of 2822
+REPEATCHECK_DONE sim

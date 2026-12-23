@@ -1,0 +1,22 @@
+embedding 31422 reads: 1005 s
+
+=== KPC2 pooled 31422 reads, NO partner chains, K=64, blocks of 100; all reads 271 Mb SNP F1 99.97 indel F1 92.41 ===
+-- D=5 T=0.75: chosen 94.6% of reads, saving 6.2% of bases; search+index 1352 s
+  no-partner                 254 Mb  depth  41.6x | SNP F1  99.97 | indel P  98.00 R  87.50 F1  92.45
+  first-come, same bases     254 Mb  depth  41.8x | SNP F1  99.97 | indel P  97.35 R  87.50 F1  92.16
+-- D=5 T=0.8: chosen 99.7% of reads, saving 0.2% of bases; search+index 1422 s
+  no-partner                 270 Mb  depth  44.5x | SNP F1  99.97 | indel P  98.65 R  86.90 F1  92.41
+  first-come, same bases     270 Mb  depth  44.5x | SNP F1  99.97 | indel P  98.65 R  86.90 F1  92.41
+-- D=5 T=0.85: chosen 99.9% of reads, saving 0.0% of bases; search+index 1424 s
+  no-partner                 271 Mb  depth  44.6x | SNP F1  99.97 | indel P  98.65 R  86.90 F1  92.41
+  first-come, same bases     271 Mb  depth  44.6x | SNP F1  99.97 | indel P  98.65 R  86.90 F1  92.41
+-- D=10 T=0.75: chosen 99.2% of reads, saving 0.7% of bases; search+index 1435 s
+  no-partner                 269 Mb  depth  44.3x | SNP F1  99.97 | indel P  98.65 R  86.90 F1  92.41
+  first-come, same bases     269 Mb  depth  44.3x | SNP F1  99.97 | indel P  98.65 R  86.90 F1  92.41
+-- D=10 T=0.8: chosen 99.8% of reads, saving 0.1% of bases; search+index 1428 s
+  no-partner                 270 Mb  depth  44.5x | SNP F1  99.97 | indel P  98.65 R  86.90 F1  92.41
+  first-come, same bases     271 Mb  depth  44.5x | SNP F1  99.97 | indel P  98.65 R  86.90 F1  92.41
+-- D=10 T=0.85: chosen 99.9% of reads, saving 0.0% of bases; search+index 1428 s
+  no-partner                 271 Mb  depth  44.6x | SNP F1  99.97 | indel P  98.65 R  86.90 F1  92.41
+  first-come, same bases     271 Mb  depth  44.6x | SNP F1  99.97 | indel P  98.65 R  86.90 F1  92.41
+KPC2NOPARTNEREND

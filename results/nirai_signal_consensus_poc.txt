@@ -1,0 +1,17 @@
+Signal-consensus proof of concept (scripts/signal_consensus_poc.py, dtw_band.c). KPC2, + strand reads, 2,500-base windows, Dorado fast v5.2.0 on CPU, 20 trials per run (6-trial smoke tests not shown), one seed. Overlaps taken from TRUTH positions with a random +-600-sample start error (mimics the seeder's coarse match); real seeder anchors not used yet.
+STAGE 1, banded DTW alignment of an overlapping read to a backbone window, checked against truth (Dorado moves + minimap2): 139 alignments, 4.35 million sample positions: median |error| 0.44 bases; within 1 base 76.7%, within 2 87.1%, within 5 91.7%, within 20 93.0%. 93% of alignments have a median error <=2 bases. DTW cost per point tracks error (Spearman 0.64), so bad alignments can be filtered without labels (not yet used). Truth comes from a basecaller, so it has ~1-2 bases of its own noise.
+STAGE 2, backbone + N-1 aligned reads merged sample by sample, basecalled once (error = (mismatch+indel)/aligned length, minimap2 to the reference):
+  reads merged   error    mismatch  indel    (median merge)
+  1 (single)     10.37%   4.77%     5.59%
+  3              13.60%   6.24%     7.36%
+  5              14.70%   6.74%     7.96%
+  8              19.55%   9.14%     10.41%   (19 of 20 mapped)
+  Merging made basecalling WORSE, more so with more reads.
+  Move-table alignment instead of DTW (ORACLE=1): 19.07% / 20.96% / 26.74% (8 of 20 mapped for 8 reads), worse, so this is not a pure alignment-accuracy problem (move tables only fix base positions, not sample positions inside a base).
+  Mean merge with 5-sample box smoothing: 0 of 20 mapped for 3, 5 and 8 reads.
+Conclusion: the alignment half works; the naive merge of raw signals does not help Dorado fast. Likely cause (not tested): sub-base misalignment blurs the level steps and dwell structure that the basecaller reads. Not tested: event-level merge, QC filtering of alignments, hac, a learned multi-read model.
+
+VARIANTS (7 Dec, same 20 trials, fast model; "mapped" = reads that aligned to the reference):
+  Alignment-quality filter (drop alignments with DTW cost > 0.34 per point), median merge: 1 read 10.37% | 3 reads 11.85% (20/20) | 5 reads 13.69% (18/20) | 8 reads 18.59% (6/20 mapped, alignments dropped). Better than the unfiltered 13.60 / 14.70 / 19.55 but still worse than the single read (10.37%).
+  Chunk-mean ("event") merge, 6- and 12-sample chunks, with and without the filter: the single read chunked the same way (control) already fails to basecall (0 of 20 map), and so do all merged arms. Dorado fast cannot read piecewise-constant signal without noise; adding noise back was not tried.
+Conclusion: no hand-built merge beats the single read. The filter is a real but insufficient help. The learned multi-read basecaller is the remaining route.

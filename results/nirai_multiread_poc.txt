@@ -1,0 +1,1911 @@
+[smoke] reads usable 1500 of 1500, steps 30, NMAX 4, jitter 0, threads 12
+[smoke] reads usable 19994 of 20000, steps 30, NMAX 4, jitter 0, threads 12
+[smoke] test loci 150 (held-out last quarter of chromosome_1), 4 reads each
+[smoke] step 0 loss 2.405 1s
+[smoke] step 29 TEST accuracy by number of reads: n=1: 0.0% n=2: 0.0% n=3: 0.0% n=4: 0.0%
+[smoke] MULTIREAD_DONE
+[smoke] reads usable 19994 of 20000, steps 201, NMAX 4, jitter 0, threads 12
+[smoke] test loci 150 (held-out last quarter of chromosome_1), 4 reads each
+[smoke] step 0 loss 2.405 0s
+[smoke] step 100 loss 1.191 35s
+[smoke] step 200 loss 1.110 70s
+[smoke] step 200 TEST accuracy by number of reads: n=1: 44.7% n=2: 36.1% n=3: 29.7% n=4: 24.8%
+[smoke] MULTIREAD_DONE
+[n1] reads usable 46220 of 46250, steps 20000, NMAX 1, jitter 0, threads 12
+[n4] reads usable 46220 of 46250, steps 20000, NMAX 4, jitter 0, threads 12
+[n1] test loci 1500 (held-out last quarter of chromosome_1), 4 reads each
+[n4] test loci 1500 (held-out last quarter of chromosome_1), 4 reads each
+[n1] step 0 loss 2.404 0s
+[n4] step 0 loss 2.413 0s
+[n1] step 100 loss 1.337 51s
+[n4] step 100 loss 1.350 54s
+[n1] step 200 loss 1.250 105s
+[n4] step 200 loss 1.282 120s
+[n1] step 300 loss 1.145 161s
+[n4] step 300 loss 1.213 179s
+[n1] step 400 loss 1.088 215s
+[n4] step 400 loss 1.188 239s
+[n1] step 500 loss 1.064 272s
+[n4] step 500 loss 1.172 298s
+[n1] step 600 loss 1.017 327s
+[n4] step 600 loss 1.133 361s
+[n1] step 700 loss 0.990 386s
+[n4] step 700 loss 1.131 425s
+[n1] step 800 loss 0.958 444s
+[n4] step 800 loss 1.100 490s
+[n1] step 900 loss 0.949 501s
+[n4] step 900 loss 1.079 552s
+[n1] step 1000 loss 0.972 560s
+[n4] step 1000 loss 1.095 618s
+[n1] step 1100 loss 0.924 619s
+[n1] step 1200 loss 0.925 679s
+[n4] step 1100 loss 1.071 681s
+[n1] step 1300 loss 0.896 736s
+[n4] step 1200 loss 1.031 746s
+[n1] step 1400 loss 0.875 793s
+[n4] step 1300 loss 1.014 813s
+[n1] step 1500 loss 0.859 852s
+[n4] step 1400 loss 1.025 880s
+[n1] step 1600 loss 0.840 909s
+[n4] step 1500 loss 1.036 946s
+[n1] step 1700 loss 0.847 968s
+[n4] step 1600 loss 1.041 1013s
+[n1] step 1800 loss 0.788 1027s
+[n4] step 1700 loss 1.010 1078s
+[n1] step 1900 loss 0.769 1086s
+[n4] step 1800 loss 0.977 1139s
+[n1] step 1999 TEST accuracy by number of reads: n=1: 69.9%
+[n1] step 2000 loss 0.753 1149s
+[n4] step 1900 loss 0.977 1199s
+[n1] step 2100 loss 0.756 1208s
+[n1] step 2200 loss 0.760 1264s
+[n4] step 1999 TEST accuracy by number of reads: n=1: 65.0% n=2: 58.4% n=3: 56.7% n=4: 55.1%
+[n4] step 2000 loss 0.962 1280s
+[n1] step 2300 loss 0.745 1315s
+[n4] reads usable 46220 of 46250, steps 20000, NMAX 4, jitter 0, threads 12
+[n4] test loci 1500 (held-out last quarter of chromosome_1), 4 reads each
+[n4] step 0 loss 2.416 1s
+[n1] step 2400 loss 0.727 1354s
+[n4] step 100 loss 1.335 56s
+[n1] step 2500 loss 0.809 1409s
+[n4] step 200 loss 1.286 116s
+[n1] step 2600 loss 0.740 1466s
+[n4] step 300 loss 1.223 178s
+[n1] step 2700 loss 0.682 1519s
+[n1] step 2800 loss 0.704 1568s
+[n4] step 400 loss 1.186 235s
+[n1] step 2900 loss 0.660 1622s
+[n4] step 500 loss 1.171 297s
+[n1] step 3000 loss 0.678 1677s
+[n4] step 600 loss 1.119 355s
+[n1] step 3100 loss 0.674 1731s
+[n4] step 700 loss 1.120 418s
+[n1] step 3200 loss 0.699 1785s
+[n4] step 800 loss 1.106 478s
+[n1] step 3300 loss 0.670 1842s
+[n4] step 900 loss 1.080 538s
+[n1] step 3400 loss 0.692 1899s
+[n4] step 1000 loss 1.079 601s
+[n1] step 3500 loss 0.635 1958s
+[n4] step 1100 loss 1.079 661s
+[n1] step 3600 loss 0.627 2015s
+[n4] step 1200 loss 1.044 727s
+[n1] step 3700 loss 0.609 2070s
+[n1] step 3800 loss 0.665 2128s
+[n4] step 1300 loss 1.033 791s
+[n1] step 3900 loss 0.644 2183s
+[n4] step 1400 loss 1.028 846s
+[n1] step 3999 TEST accuracy by number of reads: n=1: 75.4%
+[n1] step 4000 loss 0.623 2241s
+[n4] step 1500 loss 1.032 905s
+[n1] step 4100 loss 0.632 2298s
+[n4] step 1600 loss 1.041 968s
+[n1] step 4200 loss 0.638 2355s
+[n4] step 1700 loss 0.991 1025s
+[n1] step 4300 loss 0.662 2412s
+[n4] step 1800 loss 0.994 1077s
+[n1] step 4400 loss 0.622 2464s
+[n4] step 1900 loss 0.991 1140s
+[n1] step 4500 loss 0.650 2510s
+[n4] step 1999 TEST accuracy by number of reads: n=1: 64.2% n=2: 58.9% n=3: 57.7% n=4: 57.1%
+[n4] step 2000 loss 0.965 1222s
+[n1] step 4600 loss 0.614 2569s
+[n1] step 4700 loss 0.604 2613s
+[n4] reads usable 46220 of 46250, steps 20000, NMAX 4, jitter 0, threads 12
+[n4] test loci 1500 (held-out last quarter of chromosome_1), 4 reads each
+[n4] step 0 loss 2.404 0s
+[n4] step 100 loss 1.330 46s
+[n1] step 4800 loss 0.595 2664s
+[n1] step 4900 loss 0.598 2718s
+[n4] step 200 loss 1.235 108s
+[n1] step 5000 loss 0.626 2771s
+[n4] step 300 loss 1.149 170s
+[n1] step 5100 loss 0.641 2826s
+[n4] step 400 loss 1.078 227s
+[n1] step 5200 loss 0.578 2878s
+[n4] step 500 loss 1.050 282s
+[n1] step 5300 loss 0.644 2928s
+[n4] step 600 loss 0.986 346s
+[n1] step 5400 loss 0.617 2981s
+[n4] step 700 loss 0.982 411s
+[n1] step 5500 loss 0.591 3036s
+[n4] step 800 loss 0.970 470s
+[n1] step 5600 loss 0.577 3090s
+[n1] step 5700 loss 0.566 3145s
+[n4] step 900 loss 0.939 532s
+[n1] step 5800 loss 0.656 3193s
+[n4] step 1000 loss 0.907 597s
+[n1] step 5900 loss 0.577 3246s
+[n4] step 1100 loss 0.911 660s
+[n1] step 5999 TEST accuracy by number of reads: n=1: 79.0%
+[n1] step 6000 loss 0.586 3307s
+[n4] step 1200 loss 0.878 720s
+[n1] step 6100 loss 0.598 3362s
+[n4] step 1300 loss 0.836 776s
+[n1] step 6200 loss 0.603 3414s
+[n4] step 1400 loss 0.797 835s
+[n1] step 6300 loss 0.548 3467s
+[n4] step 1500 loss 0.854 890s
+[n1] step 6400 loss 0.581 3522s
+[n4] step 1600 loss 0.813 953s
+[n1] step 6500 loss 0.561 3577s
+[n1] step 6600 loss 0.590 3628s
+[n4] step 1700 loss 0.799 1012s
+[n1] step 6700 loss 0.627 3670s
+[n4] step 1800 loss 0.764 1073s
+[n1] step 6800 loss 0.576 3724s
+[n4] step 1900 loss 0.755 1134s
+[n1] step 6900 loss 0.546 3780s
+[n1] step 7000 loss 0.582 3834s
+[n4] step 1999 TEST accuracy by number of reads: n=1: 68.5% n=2: 70.5% n=3: 72.3% n=4: 73.5%
+[n4] step 2000 loss 0.714 1218s
+[n1] step 7100 loss 0.541 3885s
+[n4] step 2100 loss 0.705 1281s
+[n1] step 7200 loss 0.573 3938s
+[n4] step 2200 loss 0.684 1346s
+[n1] step 7300 loss 0.566 3990s
+[n4] step 2300 loss 0.645 1408s
+[n1] step 7400 loss 0.562 4045s
+[n4] step 2400 loss 0.690 1471s
+[n1] step 7500 loss 0.541 4098s
+[n1] step 7600 loss 0.555 4153s
+[n4] step 2500 loss 0.717 1537s
+[n1] step 7700 loss 0.563 4206s
+[n4] step 2600 loss 0.654 1603s
+[n1] step 7800 loss 0.534 4258s
+[n4] step 2700 loss 0.668 1666s
+[n1] step 7900 loss 0.570 4313s
+[n4] step 2800 loss 0.613 1731s
+[n1] step 7999 TEST accuracy by number of reads: n=1: 79.7%
+[n1] step 8000 loss 0.544 4374s
+[n4] step 2900 loss 0.608 1789s
+[n1] step 8100 loss 0.564 4430s
+[n4] step 3000 loss 0.647 1852s
+[n1] step 8200 loss 0.550 4475s
+[n1] step 8300 loss 0.540 4528s
+[n4] step 3100 loss 0.642 1915s
+[n1] step 8400 loss 0.555 4583s
+[n4] step 3200 loss 0.587 1975s
+[n1] step 8500 loss 0.511 4635s
+[n4] step 3300 loss 0.549 2037s
+[n1] step 8600 loss 0.516 4688s
+[n4] step 3400 loss 0.599 2091s
+[n1] step 8700 loss 0.539 4737s
+[n4] step 3500 loss 0.590 2149s
+[n1] step 8800 loss 0.527 4788s
+[n4] step 3600 loss 0.547 2211s
+[n1] step 8900 loss 0.561 4836s
+[n4] step 3700 loss 0.569 2273s
+[n1] step 9000 loss 0.509 4889s
+[n1] step 9100 loss 0.534 4940s
+[n4] step 3800 loss 0.508 2330s
+[n1] step 9200 loss 0.553 4989s
+[n4] step 3900 loss 0.554 2385s
+[n1] step 9300 loss 0.538 5042s
+[n4] step 3999 TEST accuracy by number of reads: n=1: 74.5% n=2: 78.1% n=3: 80.5% n=4: 81.9%
+[n4] step 4000 loss 0.566 2464s
+[n1] step 9400 loss 0.499 5098s
+[n4] step 4100 loss 0.543 2514s
+[n1] step 9500 loss 0.518 5151s
+[n4] step 4200 loss 0.516 2570s
+[n1] step 9600 loss 0.532 5205s
+[n4] step 4300 loss 0.497 2632s
+[n1] step 9700 loss 0.548 5260s
+[n4] step 4400 loss 0.512 2684s
+[n1] step 9800 loss 0.571 5309s
+[n4] step 4500 loss 0.535 2742s
+[n1] step 9900 loss 0.545 5364s
+[n4] step 4600 loss 0.519 2797s
+[n1] step 9999 TEST accuracy by number of reads: n=1: 80.4%
+[n1] step 10000 loss 0.523 5421s
+[n1] step 10100 loss 0.535 5471s
+[n4] step 4700 loss 0.506 2860s
+[n1] step 10200 loss 0.521 5523s
+[n4] step 4800 loss 0.505 2919s
+[n1] step 10300 loss 0.517 5576s
+[n4] step 4900 loss 0.529 2983s
+[n1] step 10400 loss 0.499 5615s
+[n4] step 5000 loss 0.555 3046s
+[n1] step 10500 loss 0.529 5669s
+[n1] step 10600 loss 0.562 5724s
+[n4] step 5100 loss 0.530 3109s
+[n1] step 10700 loss 0.527 5773s
+[n4] step 5200 loss 0.509 3172s
+[n1] step 10800 loss 0.550 5829s
+[n4] step 5300 loss 0.471 3237s
+[n1] step 10900 loss 0.519 5882s
+[n4] step 5400 loss 0.489 3301s
+[n1] step 11000 loss 0.498 5937s
+[n4] step 5500 loss 0.529 3363s
+[n1] step 11100 loss 0.535 5990s
+[n4] step 5600 loss 0.506 3425s
+[n1] step 11200 loss 0.522 6044s
+[n1] step 11300 loss 0.521 6094s
+[n4] step 5700 loss 0.447 3489s
+[n1] step 11400 loss 0.509 6139s
+[n4] step 5800 loss 0.509 3547s
+[n1] step 11500 loss 0.523 6193s
+[n4] step 5900 loss 0.498 3609s
+[n1] step 11600 loss 0.503 6246s
+[n1] step 11700 loss 0.503 6284s
+[n4] step 5999 TEST accuracy by number of reads: n=1: 75.4% n=2: 79.4% n=3: 82.0% n=4: 83.6%
+[n4] step 6000 loss 0.462 3687s
+[n1] step 11800 loss 0.484 6341s
+[n4] step 6100 loss 0.444 3748s
+[n1] step 11900 loss 0.510 6394s
+[eval_n4_step6000] reads usable 46220 of 46250, steps 20000, NMAX 4, jitter 0, threads 4
+[eval_n4_step6000] EVAL of /home/sgomathi/rawsamble_work/multiread/n4_step6000.pt
+[n4] step 6200 loss 0.537 3806s
+[eval_n4_step6000] reads usable 46220 of 46250, steps 20000, NMAX 4, jitter 0, threads 4
+[eval_n4_step6000] EVAL of /home/sgomathi/rawsamble_work/multiread/n4_step6000.pt
+[n1] step 11999 TEST accuracy by number of reads: n=1: 81.4%
+[n1] step 12000 loss 0.501 6464s
+[eval_n4_step6000] alignment error 0 samples: n=1: 75.2% n=2: 79.5% n=3: 82.1% n=4: 83.6%
+[n4] step 6300 loss 0.492 3896s
+[eval_n4_step6000] alignment error 5 samples: n=1: 75.3% n=2: 76.5% n=3: 78.6% n=4: 79.7%
+[n1] step 12100 loss 0.463 6537s
+[eval_n4_step6000] alignment error 12 samples: n=1: 75.5% n=2: 70.3% n=3: 70.7% n=4: 70.7%
+[n4] step 6400 loss 0.435 3980s
+[n1] step 12200 loss 0.462 6600s
+[n1] step 12300 loss 0.538 6660s
+[n4] step 6500 loss 0.438 4048s
+[n1] step 12400 loss 0.465 6706s
+[n4j] reads usable 46220 of 46250, steps 20000, NMAX 4, jitter 12, threads 12
+[n4j] test loci 1500 (held-out last quarter of chromosome_1), 4 reads each
+[n4j] step 0 loss 2.414 1s
+[n1] step 12500 loss 0.471 6752s
+[n4j] step 100 loss 1.325 63s
+[n1] step 12600 loss 0.459 6807s
+[n4j] step 200 loss 1.256 120s
+[n1] step 12700 loss 0.468 6860s
+[n4j] step 300 loss 1.181 182s
+[n1] step 12800 loss 0.465 6915s
+[n4j] step 400 loss 1.075 245s
+[n1] step 12900 loss 0.482 6972s
+[n4j] step 500 loss 1.072 312s
+[n1] step 13000 loss 0.470 7030s
+[n4j] step 600 loss 1.049 372s
+[n1] step 13100 loss 0.487 7087s
+[n1] step 13200 loss 0.486 7137s
+[n4j] step 700 loss 1.018 435s
+[n1] step 13300 loss 0.449 7191s
+[n4j] step 800 loss 1.037 500s
+[n1] step 13400 loss 0.505 7239s
+[n4j] step 900 loss 1.007 562s
+[n1] step 13500 loss 0.476 7291s
+[n4j] step 1000 loss 0.928 617s
+[n1] step 13600 loss 0.505 7347s
+[n4j] step 1100 loss 0.964 676s
+[n1] step 13700 loss 0.499 7403s
+[n4j] step 1200 loss 0.976 736s
+[n1] step 13800 loss 0.512 7457s
+[n1] step 13900 loss 0.447 7511s
+[n4j] step 1300 loss 0.923 798s
+[n1] step 13999 TEST accuracy by number of reads: n=1: 82.3%
+[n1] step 14000 loss 0.492 7569s
+[n4j] step 1400 loss 0.895 855s
+[n1] step 14100 loss 0.466 7620s
+[n4j] step 1500 loss 0.869 919s
+[n1] step 14200 loss 0.467 7673s
+[n4j] step 1600 loss 0.892 979s
+[n1] step 14300 loss 0.440 7723s
+[n4j] step 1700 loss 0.882 1039s
+[n1] step 14400 loss 0.491 7771s
+[n4j] step 1800 loss 0.866 1102s
+[n1] step 14500 loss 0.466 7825s
+[n4j] step 1900 loss 0.816 1163s
+[n1] step 14600 loss 0.429 7880s
+[n1] step 14700 loss 0.453 7932s
+[n4j] step 1999 TEST accuracy by number of reads: n=1: 65.6% n=2: 64.9% n=3: 65.5% n=4: 66.3%
+[n4j] step 2000 loss 0.775 1242s
+[n1] step 14800 loss 0.485 7989s
+[n4j] step 2100 loss 0.761 1302s
+[n1] step 14900 loss 0.462 8041s
+[n4j] step 2200 loss 0.791 1366s
+[n1] step 15000 loss 0.436 8095s
+[n4j] step 2300 loss 0.742 1430s
+[n1] step 15100 loss 0.434 8152s
+[n1] step 15200 loss 0.449 8204s
+[n4j] step 2400 loss 0.726 1494s
+[n1] step 15300 loss 0.454 8259s
+[n4j] step 2500 loss 0.743 1553s
+[n1] step 15400 loss 0.464 8313s
+[n4j] step 2600 loss 0.697 1614s
+[n1] step 15500 loss 0.456 8364s
+[n4j] step 2700 loss 0.697 1672s
+[n1] step 15600 loss 0.454 8415s
+[n4j] step 2800 loss 0.755 1725s
+[n1] step 15700 loss 0.446 8468s
+[n4j] step 2900 loss 0.696 1775s
+[n1] step 15800 loss 0.461 8523s
+[n4j] step 3000 loss 0.660 1831s
+[n1] step 15900 loss 0.441 8575s
+[n4j] step 3100 loss 0.659 1892s
+[n1] step 15999 TEST accuracy by number of reads: n=1: 83.1%
+[n1] step 16000 loss 0.457 8631s
+[n4j] step 3200 loss 0.679 1948s
+[n1] step 16100 loss 0.463 8683s
+[n4j] step 3300 loss 0.630 2007s
+[n1] step 16200 loss 0.477 8737s
+[n4j] step 3400 loss 0.607 2063s
+[n1] step 16300 loss 0.417 8790s
+[n4j] step 3500 loss 0.650 2125s
+[n1] step 16400 loss 0.455 8845s
+[n4j] step 3600 loss 0.641 2185s
+[n1] step 16500 loss 0.462 8901s
+[n4j] step 3700 loss 0.623 2230s
+[n1] step 16600 loss 0.480 8954s
+[n4j] step 3800 loss 0.611 2284s
+[n1] step 16700 loss 0.413 9001s
+[n1] step 16800 loss 0.461 9055s
+[n4j] step 3900 loss 0.603 2342s
+[n1] step 16900 loss 0.469 9109s
+[n4j] step 3999 TEST accuracy by number of reads: n=1: 73.8% n=2: 75.1% n=3: 77.2% n=4: 78.5%
+[n4j] step 4000 loss 0.639 2424s
+[n1] step 17000 loss 0.418 9168s
+[n4j] step 4100 loss 0.611 2492s
+[n1] step 17100 loss 0.466 9223s
+[n4j] step 4200 loss 0.564 2558s
+[n1] step 17200 loss 0.412 9275s
+[n1] step 17300 loss 0.442 9329s
+[n4j] step 4300 loss 0.648 2621s
+[n1] step 17400 loss 0.443 9387s
+[n4j] step 4400 loss 0.581 2684s
+[n1] step 17500 loss 0.455 9442s
+[n4j] step 4500 loss 0.566 2745s
+[n1] step 17600 loss 0.473 9491s
+[n4j] step 4600 loss 0.634 2805s
+[n1] step 17700 loss 0.480 9546s
+[n4j] step 4700 loss 0.580 2867s
+[n1] step 17800 loss 0.450 9601s
+[n4j] step 4800 loss 0.594 2930s
+[n1] step 17900 loss 0.401 9655s
+[n4j] step 4900 loss 0.584 2998s
+[n1] step 17999 TEST accuracy by number of reads: n=1: 83.6%
+[n1] step 18000 loss 0.464 9715s
+[n1] step 18100 loss 0.421 9768s
+[n4j] step 5000 loss 0.574 3060s
+[n1] step 18200 loss 0.457 9823s
+[n4j] step 5100 loss 0.579 3123s
+[n1] step 18300 loss 0.436 9876s
+[n4j] step 5200 loss 0.547 3186s
+[n1] step 18400 loss 0.484 9928s
+[n4j] step 5300 loss 0.611 3244s
+[n1] step 18500 loss 0.448 9980s
+[n4j] step 5400 loss 0.566 3305s
+[n1] step 18600 loss 0.459 10031s
+[n4j] step 5500 loss 0.583 3370s
+[n1] step 18700 loss 0.467 10085s
+[n1] step 18800 loss 0.459 10141s
+[n4j] step 5600 loss 0.571 3431s
+[n1] step 18900 loss 0.395 10197s
+[n4j] step 5700 loss 0.526 3494s
+[n1] step 19000 loss 0.478 10254s
+[n4j] step 5800 loss 0.533 3558s
+[n1] step 19100 loss 0.443 10306s
+[n4j] step 5900 loss 0.572 3622s
+[n1] step 19200 loss 0.426 10358s
+[n1] step 19300 loss 0.437 10400s
+[n4j] step 5999 TEST accuracy by number of reads: n=1: 75.9% n=2: 77.5% n=3: 79.5% n=4: 80.9%
+[n4j] step 6000 loss 0.571 3702s
+[n1] step 19400 loss 0.442 10458s
+[n4j] step 6100 loss 0.581 3757s
+[eval_n4j_step6000] reads usable 46220 of 46250, steps 20000, NMAX 4, jitter 0, threads 4
+[eval_n4j_step6000] EVAL of /home/sgomathi/rawsamble_work/multiread/n4j_step6000.pt
+[n1] step 19500 loss 0.432 10519s
+[eval_n4j_step6000] alignment error 0 samples: n=1: 75.9% n=2: 80.0% n=3: 82.6% n=4: 83.8%
+[n4j] step 6200 loss 0.636 3846s
+[eval_n4j_step6000] alignment error 3 samples: n=1: 75.7% n=2: 79.2% n=3: 81.8% n=4: 83.1%
+[n1] step 19600 loss 0.453 10597s
+[eval_n4j_step6000] alignment error 5 samples: n=1: 75.7% n=2: 78.4% n=3: 80.7% n=4: 81.8%
+[eval_n4j_step6000] alignment error 8 samples: n=1: 76.0% n=2: 76.3% n=3: 78.1% n=4: 78.9%
+[n4j] step 6300 loss 0.570 3942s
+[n1] step 19700 loss 0.458 10674s
+[eval_n4j_step6000] alignment error 12 samples: n=1: 76.4% n=2: 73.9% n=3: 75.1% n=4: 75.8%
+[n4j] step 6400 loss 0.579 4016s
+[n1] step 19800 loss 0.415 10731s
+[n1] step 19900 loss 0.463 10786s
+[n4j] step 6500 loss 0.550 4081s
+[n1] step 19999 TEST accuracy by number of reads: n=1: 83.7%
+[n1] MULTIREAD_DONE
+[n4j] step 6600 loss 0.553 4137s
+[n4j] step 6700 loss 0.563 4172s
+[n4j] step 6800 loss 0.525 4206s
+[n4j] step 6900 loss 0.514 4241s
+[dtw_n4j_step6000] reads usable 46220 of 46250, steps 20000, NMAX 4, jitter 0, threads 4
+[dtw_n4j_step6000] EVAL with REAL DTW alignment of /home/sgomathi/rawsamble_work/multiread/n4j_step6000.pt (coarse start = truth +-600 samples)
+[dtw_n4j_step6000] 1500 loci, 9464 aligned reads: median alignment error 0.45 bases; within 0.5 / 1 / 2 / 5 bases: 58% / 76% / 79% / 82%
+[dtw_n4j_step6000] Spearman(DTW cost, error) = 0.60
+[n4j] step 7000 loss 0.540 4277s
+[dtw_n4j_step6000] no filter: 1500 loci, n=1: 76.1% n=2: 75.0% n=3: 75.5% n=4: 75.9%
+[dtw_n4j_step6000] drop reads with DTW cost above the 90th percentile (0.524): 1387 loci, n=1: 76.1% n=2: 75.7% n=3: 76.6% n=4: 77.2%
+[n4j] step 7100 loss 0.530 4318s
+[dtw_n4j_step6000] drop reads with DTW cost above the 75th percentile (0.450): 1207 loci, n=1: 76.1% n=2: 76.7% n=3: 77.9% n=4: 78.6%
+[dtw_n4j_step6000] drop reads with DTW cost above the 50th percentile (0.383): 853 loci, n=1: 76.2% n=2: 78.5% n=3: 79.7% n=4: 80.5%
+[n4j] step 7200 loss 0.521 4354s
+[n4j] step 7300 loss 0.548 4389s
+[n4j] step 7400 loss 0.552 4423s
+[n4j] step 7500 loss 0.548 4458s
+[n4j] step 7600 loss 0.540 4492s
+[n4j] step 7700 loss 0.520 4527s
+[n4j] step 7800 loss 0.551 4561s
+[n4j] step 7900 loss 0.532 4596s
+[n4j] step 7999 TEST accuracy by number of reads: n=1: 77.4% n=2: 79.3% n=3: 81.1% n=4: 82.4%
+[n4j] step 8000 loss 0.551 4641s
+[n4j] step 8100 loss 0.537 4677s
+[n4j] step 8200 loss 0.531 4711s
+[n4j] step 8300 loss 0.532 4746s
+[n4j] step 8400 loss 0.547 4780s
+[n4j] step 8500 loss 0.548 4814s
+[n4j] step 8600 loss 0.521 4849s
+[n4j] step 8700 loss 0.537 4883s
+[n4j] step 8800 loss 0.532 4917s
+[n4j] step 8900 loss 0.501 4951s
+[n4j] step 9000 loss 0.460 4986s
+[n4j] step 9100 loss 0.481 5020s
+[n4j] step 9200 loss 0.517 5055s
+[n4j] step 9300 loss 0.494 5089s
+[n4j] step 9400 loss 0.460 5123s
+[n4j] step 9500 loss 0.491 5157s
+[n4j] step 9600 loss 0.465 5191s
+[n4j] step 9700 loss 0.513 5225s
+[n4j] step 9800 loss 0.505 5260s
+[n4j] step 9900 loss 0.525 5295s
+[n4j] step 9999 TEST accuracy by number of reads: n=1: 77.6% n=2: 79.8% n=3: 82.0% n=4: 83.3%
+[n4j] step 10000 loss 0.535 5342s
+[n4j] step 10100 loss 0.504 5376s
+[n4j] step 10200 loss 0.539 5411s
+[n4j] step 10300 loss 0.495 5446s
+[n4j] step 10400 loss 0.458 5480s
+[n4j] step 10500 loss 0.506 5514s
+[n4j] step 10600 loss 0.501 5549s
+[n4j] step 10700 loss 0.493 5584s
+[n4j] step 10800 loss 0.465 5619s
+[n4j] step 10900 loss 0.508 5654s
+[n4j] step 11000 loss 0.508 5688s
+[n4j] step 11100 loss 0.524 5723s
+[n4j] step 11200 loss 0.481 5758s
+[n4j] step 11300 loss 0.408 5793s
+[n4j] step 11400 loss 0.530 5828s
+[n4j] step 11500 loss 0.472 5863s
+[n4j] step 11600 loss 0.521 5898s
+[n4j] step 11700 loss 0.514 5934s
+[n4j] step 11800 loss 0.496 5969s
+[n4j] step 11900 loss 0.497 6004s
+[n4j] step 11999 TEST accuracy by number of reads: n=1: 79.2% n=2: 81.4% n=3: 83.4% n=4: 84.9%
+[n4j] step 12000 loss 0.508 6051s
+[n4j] step 12100 loss 0.475 6086s
+[n4j] step 12200 loss 0.543 6121s
+[n4j] step 12300 loss 0.472 6156s
+[n4j] step 12400 loss 0.493 6190s
+[n4j] step 12500 loss 0.445 6225s
+[n4j] step 12600 loss 0.448 6259s
+[n4j] step 12700 loss 0.461 6294s
+[n4j] step 12800 loss 0.453 6329s
+[n4j] step 12900 loss 0.473 6363s
+[n4j] step 13000 loss 0.433 6397s
+[n4j] step 13100 loss 0.438 6432s
+[n4j] step 13200 loss 0.420 6466s
+[n4j] step 13300 loss 0.429 6501s
+[n4j] step 13400 loss 0.442 6535s
+[n4j] step 13500 loss 0.494 6570s
+[n4j] step 13600 loss 0.434 6605s
+[n4j] step 13700 loss 0.499 6639s
+[n4j] step 13800 loss 0.493 6673s
+[n4j] step 13900 loss 0.461 6708s
+[n4j] step 13999 TEST accuracy by number of reads: n=1: 79.9% n=2: 82.4% n=3: 84.4% n=4: 86.1%
+[n4j] step 14000 loss 0.459 6754s
+[n4j] step 14100 loss 0.432 6789s
+[n4j] step 14200 loss 0.438 6825s
+[n4j] step 14300 loss 0.437 6860s
+[n4j] step 14400 loss 0.470 6894s
+[n4j] step 14500 loss 0.436 6929s
+[n4j] step 14600 loss 0.464 6964s
+[n4j] step 14700 loss 0.438 7000s
+[n4j] step 14800 loss 0.425 7034s
+[n4j] step 14900 loss 0.413 7070s
+[n4j] step 15000 loss 0.425 7104s
+[n4j] step 15100 loss 0.434 7139s
+[n4j] step 15200 loss 0.406 7174s
+[n4j] step 15300 loss 0.442 7208s
+[n4j] step 15400 loss 0.420 7243s
+[n4j] step 15500 loss 0.471 7277s
+[n4j] step 15600 loss 0.417 7312s
+[n4j] step 15700 loss 0.477 7347s
+[n4j] step 15800 loss 0.430 7381s
+[n4j] step 15900 loss 0.402 7416s
+[n4j] step 15999 TEST accuracy by number of reads: n=1: 80.6% n=2: 83.2% n=3: 85.6% n=4: 87.1%
+[n4j] step 16000 loss 0.394 7464s
+[n4j] step 16100 loss 0.390 7499s
+[n4j] step 16200 loss 0.375 7534s
+[n4j] step 16300 loss 0.413 7569s
+[n4j] step 16400 loss 0.447 7604s
+[n4j] step 16500 loss 0.450 7638s
+[n4j] step 16600 loss 0.438 7672s
+[n4j] step 16700 loss 0.405 7707s
+[n4j] step 16800 loss 0.433 7742s
+[n4j] step 16900 loss 0.403 7777s
+[n4j] step 17000 loss 0.417 7811s
+[n4j] step 17100 loss 0.507 7847s
+[n4j] step 17200 loss 0.411 7881s
+[n4j] step 17300 loss 0.399 7916s
+[n4j] step 17400 loss 0.384 7950s
+[n4j] step 17500 loss 0.376 7985s
+[n4j] step 17600 loss 0.383 8020s
+[n4j] step 17700 loss 0.446 8055s
+[n4j] step 17800 loss 0.401 8089s
+[n4j] step 17900 loss 0.434 8124s
+[n4j] step 17999 TEST accuracy by number of reads: n=1: 81.3% n=2: 83.9% n=3: 86.2% n=4: 87.9%
+[n4j] step 18000 loss 0.410 8169s
+[n4j] step 18100 loss 0.391 8204s
+[n4j] step 18200 loss 0.422 8239s
+[n4j] step 18300 loss 0.401 8274s
+[n4j] step 18400 loss 0.388 8309s
+[n4j] step 18500 loss 0.436 8344s
+[n4j] step 18600 loss 0.396 8379s
+[n4j] step 18700 loss 0.446 8414s
+[n4j] step 18800 loss 0.433 8449s
+[n4j] step 18900 loss 0.379 8484s
+[n4j] step 19000 loss 0.391 8519s
+[n4j] step 19100 loss 0.384 8554s
+[n4j] step 19200 loss 0.390 8589s
+[n4j] step 19300 loss 0.429 8624s
+[n4j] step 19400 loss 0.376 8659s
+[n4j] step 19500 loss 0.353 8694s
+[n4j] step 19600 loss 0.441 8729s
+[n4j] step 19700 loss 0.397 8763s
+[n4j] step 19800 loss 0.450 8798s
+[n4j] step 19900 loss 0.410 8833s
+[n4j] step 19999 TEST accuracy by number of reads: n=1: 81.3% n=2: 84.1% n=3: 86.4% n=4: 88.0%
+[n4j] MULTIREAD_DONE
+[final_jit] reads usable 46220 of 46250, steps 20000, NMAX 4, jitter 0, threads 4
+[final_jit] EVAL of /home/sgomathi/rawsamble_work/multiread/n4j_final.pt
+[final_jit] alignment error 0 samples: n=1: 81.3% n=2: 86.0% n=3: 88.6% n=4: 90.0%
+[final_jit] alignment error 3 samples: n=1: 81.4% n=2: 85.5% n=3: 88.1% n=4: 89.5%
+[final_jit] alignment error 5 samples: n=1: 81.3% n=2: 84.9% n=3: 87.4% n=4: 88.7%
+[final_jit] alignment error 8 samples: n=1: 81.6% n=2: 83.3% n=3: 85.3% n=4: 86.8%
+[final_jit] alignment error 12 samples: n=1: 81.8% n=2: 80.8% n=3: 82.4% n=4: 83.5%
+[final_dtw] reads usable 46220 of 46250, steps 20000, NMAX 4, jitter 0, threads 4
+[final_dtw] EVAL with REAL DTW alignment of /home/sgomathi/rawsamble_work/multiread/n4j_final.pt (coarse start = truth +-600 samples)
+[final_dtw] 1500 loci, 9456 aligned reads: median alignment error 0.45 bases; within 0.5 / 1 / 2 / 5 bases: 58% / 76% / 79% / 82%
+[final_dtw] Spearman(DTW cost, error) = 0.60
+[final_dtw] no filter: 1500 loci, n=1: 81.4% n=2: 79.9% n=3: 81.3% n=4: 82.0%
+[final_dtw] drop reads with DTW cost above the 90th percentile (0.524): 1387 loci, n=1: 81.5% n=2: 80.9% n=3: 82.4% n=4: 83.3%
+[final_dtw] drop reads with DTW cost above the 75th percentile (0.451): 1202 loci, n=1: 81.5% n=2: 82.1% n=3: 83.9% n=4: 85.0%
+[final_dtw] drop reads with DTW cost above the 50th percentile (0.383): 854 loci, n=1: 81.7% n=2: 83.8% n=3: 86.2% n=4: 87.3%
+[seeder_n4j] reads usable 46220 of 46250, steps 20000, NMAX 4, jitter 0, threads 4
+[seeder_n4j] EVAL with REAL DTW alignment of /home/sgomathi/rawsamble_work/multiread/n4j_final.pt (coarse start = SEEDER ANCHORS)
+[seeder_n4j] seeder encode 0/46250 0s
+[seeder_n4j] seeder encode 5000/46250 17s
+[seeder_n4j] seeder encode 10000/46250 33s
+[seeder_n4j] seeder encode 15000/46250 53s
+[seeder_n4j] seeder encode 20000/46250 73s
+[seeder_n4j] seeder encode 25000/46250 89s
+[seeder_n4j] seeder encode 30000/46250 107s
+[seeder_n4j] seeder encode 35000/46250 129s
+[seeder_n4j] seeder encode 40000/46250 151s
+[seeder_n4j] seeder encode 45000/46250 171s
+[seeder_n4j] seeder bank 1476620 windows from 46250 reads (178s)
+[seeder_n4j] seeder: 1376 backbone reads searched (228s)
+[seeder_n4j] 1500 loci chosen; seeder gave a usable overlap for the window to median 0 reads; loci with >=3 aligned reads: 77; median coarse-start error 12.86 bases, within 12 / 48 / 100 bases: 47% / 87% / 96%
+[seeder_n4j] 1500 loci, 9254 aligned reads: median alignment error 0.45 bases; within 0.5 / 1 / 2 / 5 bases: 58% / 75% / 78% / 80%
+[seeder_n4j] Spearman(DTW cost, error) = 0.59
+[seeder_n4j] no filter: 1500 loci, n=1: 81.4% n=2: 79.5% n=3: 80.3% n=4: 81.3%
+[seeder_n4j] drop reads with DTW cost above the 90th percentile (0.519): 1369 loci, n=1: 81.5% n=2: 80.5% n=3: 81.7% n=4: 82.6%
+[seeder_n4j] drop reads with DTW cost above the 75th percentile (0.445): 1170 loci, n=1: 81.6% n=2: 81.8% n=3: 83.3% n=4: 84.6%
+[seeder_n4j] drop reads with DTW cost above the 50th percentile (0.379): 833 loci, n=1: 81.7% n=2: 83.8% n=3: 85.7% n=4: 87.1%
+[seeder_n4j] reads usable 46220 of 46250, steps 20000, NMAX 4, jitter 0, threads 4
+[seeder_n4j] EVAL with REAL DTW alignment of /home/sgomathi/rawsamble_work/multiread/n4j_final.pt (coarse start = SEEDER ANCHORS)
+[seeder_n4j] seeder encode 0/46250 0s
+[seeder_n4j] seeder encode 5000/46250 17s
+[seeder_n4j] seeder encode 10000/46250 34s
+[seeder_n4j] seeder encode 15000/46250 53s
+[seeder_n4j] seeder encode 20000/46250 73s
+[seeder_n4j] seeder encode 25000/46250 89s
+[seeder_n4j] seeder encode 30000/46250 108s
+[seeder_n4j] seeder encode 35000/46250 129s
+[seeder_n4j] seeder encode 40000/46250 152s
+[seeder_n4j] seeder encode 45000/46250 172s
+[seeder_n4j] seeder bank 1476620 windows from 46250 reads (179s)
+[seeder_n4j] seeder: 1376 backbone reads searched (228s)
+[seeder_n4j] per locus: reported overlaps median 0 (mean 0.7); window inside reported span median 0; within 1000 samples of the span median 0; loci with none inside span 83%
+[seeder_n4j] 1500 loci chosen; seeder gave a usable overlap for the window to median 0 reads; loci with >=3 aligned reads: 77; median coarse-start error 12.86 bases, within 12 / 48 / 100 bases: 47% / 87% / 96%
+[seeder_n4j] 77 loci, 287 aligned reads: median alignment error 0.46 bases; within 0.5 / 1 / 2 / 5 bases: 57% / 74% / 79% / 82%
+[seeder_n4j] Spearman(DTW cost, error) = 0.57
+[seeder_n4j] no filter: 77 loci, n=1: 82.6% n=2: 79.8% n=3: 81.9% n=4: 81.9%
+[seeder_n4j] drop reads with DTW cost above the 90th percentile (0.533): 68 loci, n=1: 83.2% n=2: 80.9% n=3: 83.3% n=4: 83.8%
+[seeder_n4j] drop reads with DTW cost above the 75th percentile (0.470): 55 loci, n=1: 83.5% n=2: 82.7% n=3: 85.6% n=4: 85.9%
+[seeder_n4j] drop reads with DTW cost above the 50th percentile (0.388): 31 loci, n=1: 83.5% n=2: 84.5% n=3: 88.2% n=4: 88.2%
+[seeder_n4j_S0.5] reads usable 46220 of 46250, steps 20000, NMAX 4, jitter 0, threads 4
+[seeder_n4j_S0.25] reads usable 46220 of 46250, steps 20000, NMAX 4, jitter 0, threads 4
+[seeder_n4j_S0.5] EVAL with REAL DTW alignment of /home/sgomathi/rawsamble_work/multiread/n4j_final.pt (coarse start = SEEDER ANCHORS)
+[seeder_n4j_S0.25] EVAL with REAL DTW alignment of /home/sgomathi/rawsamble_work/multiread/n4j_final.pt (coarse start = SEEDER ANCHORS)
+[seeder_n4j_S0.5] seeder encode 0/46250 0s
+[seeder_n4j_S0.25] seeder encode 0/46250 0s
+[seeder_n4j_S0.5] seeder encode 5000/46250 19s
+[seeder_n4j_S0.25] seeder encode 5000/46250 19s
+[seeder_n4j_S0.5] seeder encode 10000/46250 39s
+[seeder_n4j_S0.25] seeder encode 10000/46250 39s
+[seeder_n4j_S0.25] seeder encode 15000/46250 63s
+[seeder_n4j_S0.5] seeder encode 15000/46250 63s
+[seeder_n4j_S0.25] seeder encode 20000/46250 86s
+[seeder_n4j_S0.5] seeder encode 20000/46250 86s
+[seeder_n4j_S0.25] seeder encode 25000/46250 106s
+[seeder_n4j_S0.5] seeder encode 25000/46250 106s
+[seeder_n4j_S0.25] seeder encode 30000/46250 128s
+[seeder_n4j_S0.5] seeder encode 30000/46250 129s
+[seeder_n4j_S0.25] seeder encode 35000/46250 154s
+[seeder_n4j_S0.5] seeder encode 35000/46250 155s
+[seeder_n4j_S0.25] seeder encode 40000/46250 181s
+[seeder_n4j_S0.5] seeder encode 40000/46250 182s
+[seeder_n4j_S0.25] seeder encode 45000/46250 204s
+[seeder_n4j_S0.5] seeder encode 45000/46250 206s
+[seeder_n4j_S0.25] seeder bank 1476620 windows from 46250 reads (212s)
+[seeder_n4j_S0.5] seeder bank 1476620 windows from 46250 reads (213s)
+[seeder_n4j_S0.25] seeder: 1376 backbone reads searched (268s)
+[seeder_n4j_S0.5] seeder: 1376 backbone reads searched (269s)
+[seeder_n4j_S0.5] per locus: reported overlaps median 0 (mean 1.7); window inside reported span median 0; within 1000 samples of the span median 0; loci with none inside span 64%
+[seeder_n4j_S0.5] 1500 loci chosen; seeder gave a usable overlap for the window to median 0 reads; loci with >=3 aligned reads: 188; median coarse-start error 8.63 bases, within 12 / 48 / 100 bases: 61% / 93% / 98%
+[seeder_n4j_S0.5] 188 loci, 770 aligned reads: median alignment error 0.46 bases; within 0.5 / 1 / 2 / 5 bases: 58% / 73% / 76% / 77%
+[seeder_n4j_S0.5] Spearman(DTW cost, error) = 0.56
+[seeder_n4j_S0.25] per locus: reported overlaps median 1 (mean 3.3); window inside reported span median 1; within 1000 samples of the span median 1; loci with none inside span 42%
+[seeder_n4j_S0.25] 1500 loci chosen; seeder gave a usable overlap for the window to median 1 reads; loci with >=3 aligned reads: 322; median coarse-start error 6.72 bases, within 12 / 48 / 100 bases: 69% / 95% / 99%
+[seeder_n4j_S0.25] 322 loci, 1342 aligned reads: median alignment error 0.45 bases; within 0.5 / 1 / 2 / 5 bases: 59% / 74% / 77% / 79%
+[seeder_n4j_S0.25] Spearman(DTW cost, error) = 0.54
+[seeder_n4j_S0.5] no filter: 188 loci, n=1: 81.9% n=2: 79.8% n=3: 81.3% n=4: 81.4%
+[seeder_n4j_S0.25] no filter: 322 loci, n=1: 81.8% n=2: 80.1% n=3: 81.8% n=4: 82.3%
+[seeder_n4j_S0.5] drop reads with DTW cost above the 90th percentile (0.536): 168 loci, n=1: 82.1% n=2: 80.6% n=3: 82.6% n=4: 82.8%
+[seeder_n4j_S0.5] drop reads with DTW cost above the 75th percentile (0.473): 138 loci, n=1: 82.5% n=2: 82.5% n=3: 84.8% n=4: 85.3%
+[seeder_n4j_S0.5] drop reads with DTW cost above the 50th percentile (0.389): 78 loci, n=1: 82.7% n=2: 84.1% n=3: 86.8% n=4: 87.1%
+[seeder_n4j_S0.25] drop reads with DTW cost above the 90th percentile (0.532): 286 loci, n=1: 81.9% n=2: 80.9% n=3: 82.9% n=4: 83.5%
+[seeder_n4j_S0.25] drop reads with DTW cost above the 75th percentile (0.457): 238 loci, n=1: 82.3% n=2: 82.7% n=3: 85.2% n=4: 85.7%
+[seeder_n4j_S0.25] drop reads with DTW cost above the 50th percentile (0.382): 143 loci, n=1: 82.6% n=2: 84.2% n=3: 86.7% n=4: 87.7%
+[kpc2_seeder_S0.5] reads usable 22930 of 22935, steps 20000, NMAX 4, jitter 0, threads 6
+[kpc2_seeder_S0.5] EVAL with REAL DTW alignment of /home/sgomathi/rawsamble_work/multiread/n4j_final.pt (coarse start = SEEDER ANCHORS)
+[kpc2_seeder_S0.5] seeder encode 0/31422 0s
+[kpc2_seeder_S1.0] reads usable 22930 of 22935, steps 20000, NMAX 4, jitter 0, threads 6
+[kpc2_seeder_S1.0] EVAL with REAL DTW alignment of /home/sgomathi/rawsamble_work/multiread/n4j_final.pt (coarse start = SEEDER ANCHORS)
+[kpc2_seeder_S1.0] seeder encode 0/31422 0s
+[kpc2_seeder_S0.5] seeder encode 5000/31422 143s
+[kpc2_seeder_S1.0] seeder encode 5000/31422 150s
+[kpc2_seeder_S0.5] seeder encode 10000/31422 303s
+[kpc2_seeder_S1.0] seeder encode 10000/31422 307s
+[kpc2_seeder_S0.5] seeder encode 15000/31422 451s
+[kpc2_seeder_S1.0] seeder encode 15000/31422 460s
+[kpc2_seeder_S0.5] seeder encode 20000/31422 604s
+[kpc2_seeder_S1.0] seeder encode 20000/31422 611s
+[kpc2_seeder_S0.5] seeder encode 25000/31422 743s
+[kpc2_seeder_S1.0] seeder encode 25000/31422 748s
+[kpc2_seeder_S0.5] seeder encode 30000/31422 886s
+[kpc2_seeder_S1.0] seeder encode 30000/31422 893s
+[kpc2_seeder_S0.5] seeder bank 7007100 windows from 31422 reads (928s)
+[kpc2_seeder_S1.0] seeder bank 7007100 windows from 31422 reads (931s)
+[kpc2_seeder_S0.5] seeder: 920 backbone reads searched (2540s)
+[kpc2_seeder_S0.5] per locus: reported overlaps median 20 (mean 25.6); window inside reported span median 12; within 1000 samples of the span median 12; loci with none inside span 14%
+[kpc2_seeder_S0.5] 1000 loci chosen; seeder gave a usable overlap for the window to median 8 reads; loci with >=3 aligned reads: 759; median coarse-start error 26.26 bases, within 12 / 48 / 100 bases: 29% / 68% / 86%
+[kpc2_seeder_S0.5] 759 loci, 5598 aligned reads: median alignment error 0.47 bases; within 0.5 / 1 / 2 / 5 bases: 55% / 70% / 73% / 74%
+[kpc2_seeder_S0.5] Spearman(DTW cost, error) = 0.66
+[kpc2_seeder_S0.5] no filter: 759 loci, n=1: 77.6% n=2: 76.1% n=3: 76.9% n=4: 77.6%
+[kpc2_seeder_S1.0] seeder: 920 backbone reads searched (2564s)
+[kpc2_seeder_S0.5] drop reads with DTW cost above the 90th percentile (0.503): 704 loci, n=1: 77.8% n=2: 77.2% n=3: 78.3% n=4: 79.1%
+[kpc2_seeder_S0.5] drop reads with DTW cost above the 75th percentile (0.440): 622 loci, n=1: 77.9% n=2: 78.7% n=3: 80.4% n=4: 81.5%
+[kpc2_seeder_S1.0] per locus: reported overlaps median 11 (mean 16.9); window inside reported span median 7; within 1000 samples of the span median 8; loci with none inside span 28%
+[kpc2_seeder_S1.0] 1000 loci chosen; seeder gave a usable overlap for the window to median 7 reads; loci with >=3 aligned reads: 617; median coarse-start error 33.11 bases, within 12 / 48 / 100 bases: 22% / 62% / 84%
+[kpc2_seeder_S1.0] 617 loci, 4514 aligned reads: median alignment error 0.48 bases; within 0.5 / 1 / 2 / 5 bases: 54% / 69% / 71% / 73%
+[kpc2_seeder_S1.0] Spearman(DTW cost, error) = 0.67
+[kpc2_seeder_S0.5] drop reads with DTW cost above the 50th percentile (0.379): 467 loci, n=1: 77.9% n=2: 81.1% n=3: 83.5% n=4: 84.6%
+[kpc2_seeder_S1.0] no filter: 617 loci, n=1: 77.9% n=2: 75.9% n=3: 76.6% n=4: 77.2%
+[kpc2_seeder_S1.0] drop reads with DTW cost above the 90th percentile (0.507): 570 loci, n=1: 78.0% n=2: 76.9% n=3: 78.1% n=4: 78.8%
+[kpc2_seeder_S1.0] drop reads with DTW cost above the 75th percentile (0.441): 500 loci, n=1: 78.1% n=2: 78.4% n=3: 80.1% n=4: 81.2%
+[kpc2_seeder_S1.0] drop reads with DTW cost above the 50th percentile (0.380): 385 loci, n=1: 78.1% n=2: 81.2% n=3: 83.6% n=4: 84.7%
+[items_melb2] reads usable 46220 of 46250, steps 20000, NMAX 4, jitter 0, threads 4
+[items_melb2] EVAL with REAL DTW alignment of /home/sgomathi/rawsamble_work/multiread/n4j_final.pt (coarse start = SEEDER ANCHORS)
+[items_melb2] seeder encode 0/46250 0s
+[items_melb2] seeder encode 5000/46250 17s
+[items_kpc2] reads usable 22930 of 22935, steps 20000, NMAX 4, jitter 0, threads 6
+[items_kpc2] EVAL with REAL DTW alignment of /home/sgomathi/rawsamble_work/multiread/n4j_final.pt (coarse start = SEEDER ANCHORS)
+[items_kpc2] seeder encode 0/31422 0s
+[items_melb2] seeder encode 10000/46250 35s
+[items_melb2] seeder encode 15000/46250 62s
+[cost_gen_smoke] reads usable 46220 of 46250, steps 20000, NMAX 4, jitter 0, threads 2
+[cost_gen_smoke] gen 0/300 0s
+[cost_gen_smoke] GEN_DONE 300 loci in 1s; partner error: median 0.44 bases, within 2 bases 68%, over 5 bases or decoy 31%
+[items_melb2] seeder encode 20000/46250 90s
+[cost_gen] reads usable 46220 of 46250, steps 20000, NMAX 4, jitter 0, threads 2
+[cost_gen] gen 0/60000 0s
+[cost_gen] gen 1000/60000 1s
+[cost_gen] gen 2000/60000 2s
+[cost_gen] gen 3000/60000 2s
+[cost_gen] gen 4000/60000 3s
+[cost_gen] gen 5000/60000 4s
+[cost_gen] gen 6000/60000 4s
+[cost_gen] gen 7000/60000 5s
+[cost_gen] gen 8000/60000 5s
+[cost_gen] gen 9000/60000 6s
+[cost_gen] gen 10000/60000 7s
+[cost_gen] gen 11000/60000 7s
+[cost_gen] gen 12000/60000 8s
+[cost_gen] gen 13000/60000 9s
+[cost_gen] gen 14000/60000 9s
+[cost_gen] gen 15000/60000 10s
+[cost_gen] gen 16000/60000 10s
+[cost_gen] gen 17000/60000 11s
+[cost_gen] gen 18000/60000 12s
+[cost_gen] gen 19000/60000 12s
+[cost_gen] gen 20000/60000 13s
+[cost_gen] gen 21000/60000 14s
+[cost_gen] gen 22000/60000 14s
+[cost_gen] gen 23000/60000 15s
+[cost_gen] gen 24000/60000 15s
+[cost_gen] gen 25000/60000 16s
+[cost_gen] gen 26000/60000 17s
+[cost_gen] gen 27000/60000 17s
+[cost_gen] gen 28000/60000 18s
+[cost_gen] gen 29000/60000 18s
+[cost_gen] gen 30000/60000 19s
+[cost_gen] gen 31000/60000 20s
+[cost_gen] gen 32000/60000 20s
+[cost_gen] gen 33000/60000 21s
+[cost_gen] gen 34000/60000 21s
+[cost_gen] gen 35000/60000 22s
+[cost_gen] gen 36000/60000 23s
+[cost_gen] gen 37000/60000 23s
+[cost_gen] gen 38000/60000 24s
+[cost_gen] gen 39000/60000 24s
+[cost_gen] gen 40000/60000 25s
+[cost_gen] gen 41000/60000 26s
+[cost_gen] gen 42000/60000 26s
+[cost_gen] gen 43000/60000 27s
+[cost_gen] gen 44000/60000 28s
+[cost_gen] gen 45000/60000 29s
+[cost_gen] gen 46000/60000 29s
+[cost_gen] gen 47000/60000 30s
+[cost_gen] gen 48000/60000 31s
+[cost_gen] gen 49000/60000 31s
+[cost_gen] gen 50000/60000 32s
+[cost_gen] gen 51000/60000 32s
+[cost_gen] gen 52000/60000 33s
+[cost_gen] gen 53000/60000 34s
+[cost_gen] gen 54000/60000 34s
+[cost_gen] gen 55000/60000 35s
+[cost_gen] gen 56000/60000 35s
+[cost_gen] gen 57000/60000 36s
+[cost_gen] gen 58000/60000 37s
+[cost_gen] gen 59000/60000 37s
+[cost_gen] GEN_DONE 60000 loci in 39s; partner error: median 0.45 bases, within 2 bases 66%, over 5 bases or decoy 32%
+[items_melb2] seeder encode 25000/46250 133s
+[cost_train_0] reads usable 46220 of 46250, steps 20000, NMAX 4, jitter 0, threads 6
+[cost_train_0] load /home/sgomathi/rawsamble_work/multiread/n4j_final.pt: _IncompatibleKeys(missing_keys=['cemb.weight', 'cemb.bias', 'cw.0.weight', 'cw.0.bias', 'cw.2.weight', 'cw.2.bias'], unexpected_keys=[])
+[cost_train_1] reads usable 46220 of 46250, steps 20000, NMAX 4, jitter 0, threads 6
+[cost_train_1] load /home/sgomathi/rawsamble_work/multiread/n4j_final.pt: _IncompatibleKeys(missing_keys=['cemb.weight', 'cemb.bias', 'cw.0.weight', 'cw.0.bias', 'cw.2.weight', 'cw.2.bias'], unexpected_keys=[])
+[cost_train_0] step 0 loss 0.540 1s
+[cost_train_1] step 0 loss 0.539 1s
+[items_melb2] seeder encode 30000/46250 175s
+[items_kpc2] seeder encode 5000/31422 187s
+[items_melb2] seeder encode 35000/46250 232s
+[items_melb2] seeder encode 40000/46250 295s
+[cost_train_0] step 200 loss 0.546 151s
+[cost_train_1] step 200 loss 0.543 158s
+[items_melb2] seeder encode 45000/46250 349s
+[items_melb2] seeder bank 1476620 windows from 46250 reads (368s)
+[cost_train_0] step 400 loss 0.611 312s
+[items_kpc2] seeder encode 10000/31422 427s
+[cost_train_1] step 400 loss 0.607 324s
+[items_melb2] seeder: 1376 backbone reads searched (473s)
+[items_melb2] per locus: reported overlaps median 1 (mean 3.3); window inside reported span median 1; within 1000 samples of the span median 1; loci with none inside span 42%
+[items_melb2] 1500 loci chosen; seeder gave a usable overlap for the window to median 1 reads; loci with >=3 aligned reads: 322; median coarse-start error 6.72 bases, within 12 / 48 / 100 bases: 69% / 95% / 99%
+[items_melb2] 322 loci, 1342 aligned reads: median alignment error 0.45 bases; within 0.5 / 1 / 2 / 5 bases: 59% / 74% / 77% / 79%
+[items_melb2] Spearman(DTW cost, error) = 0.54
+[items_melb2] no filter: 322 loci, n=1: 81.8% n=2: 80.1% n=3: 81.8% n=4: 82.3%
+[items_melb2] drop reads with DTW cost above the 90th percentile (0.532): 286 loci, n=1: 81.9% n=2: 80.9% n=3: 82.9% n=4: 83.5%
+[items_melb2] drop reads with DTW cost above the 75th percentile (0.457): 238 loci, n=1: 82.3% n=2: 82.7% n=3: 85.2% n=4: 85.7%
+[items_melb2] drop reads with DTW cost above the 50th percentile (0.382): 143 loci, n=1: 82.6% n=2: 84.2% n=3: 86.7% n=4: 87.7%
+[cost_train_0] step 600 loss 0.570 448s
+[cost_train_1] step 600 loss 0.568 460s
+[items_kpc2] seeder encode 15000/31422 648s
+[cost_train_0] step 800 loss 0.531 565s
+[cost_train_1] step 800 loss 0.516 581s
+[cost_train_0] step 1000 loss 0.550 683s
+[cost_train_1] step 1000 loss 0.495 736s
+[items_kpc2] seeder encode 20000/31422 861s
+[cost_train_0] step 1200 loss 0.622 811s
+[cost_train_1] step 1200 loss 0.512 899s
+[cost_train_0] step 1400 loss 0.493 916s
+[items_kpc2] seeder encode 25000/31422 1060s
+[cost_train_1] step 1400 loss 0.429 1037s
+[cost_train_0] step 1600 loss 0.589 1061s
+[items_kpc2] seeder encode 30000/31422 1269s
+[cost_train_1] step 1600 loss 0.475 1160s
+[cost_train_0] step 1800 loss 0.520 1175s
+[items_kpc2] seeder bank 7007100 windows from 31422 reads (1328s)
+[cost_train_1] step 1800 loss 0.450 1290s
+[cost_train_0] step 2000 loss 0.591 1330s
+[cost_train_1] step 2000 loss 0.471 1423s
+[cost_train_0] step 2200 loss 0.575 1495s
+[cost_train_1] step 2200 loss 0.441 1559s
+[cost_train_0] step 2400 loss 0.533 1619s
+[cost_train_1] step 2400 loss 0.468 1698s
+[cost_train_0] step 2600 loss 0.580 1765s
+[cost_train_1] step 2600 loss 0.478 1838s
+[cost_train_0] step 2800 loss 0.605 1896s
+[cost_train_1] step 2800 loss 0.502 1997s
+[cost_train_0] step 3000 loss 0.572 2044s
+[cost_train_1] step 3000 loss 0.460 2144s
+[cost_train_0] step 3200 loss 0.540 2192s
+[cost_train_1] step 3200 loss 0.493 2274s
+[cost_train_0] step 3400 loss 0.503 2339s
+[cost_train_1] step 3400 loss 0.434 2419s
+[cost_train_0] step 3600 loss 0.537 2505s
+[cost_train_1] step 3600 loss 0.481 2552s
+[cost_train_0] step 3800 loss 0.523 2664s
+[cost_train_1] step 3800 loss 0.446 2702s
+[items_kpc2] seeder: 920 backbone reads searched (2859s)
+[items_kpc2] per locus: reported overlaps median 20 (mean 25.6); window inside reported span median 12; within 1000 samples of the span median 12; loci with none inside span 14%
+[items_kpc2] 1000 loci chosen; seeder gave a usable overlap for the window to median 8 reads; loci with >=3 aligned reads: 759; median coarse-start error 26.26 bases, within 12 / 48 / 100 bases: 29% / 68% / 86%
+[items_kpc2] 759 loci, 5598 aligned reads: median alignment error 0.47 bases; within 0.5 / 1 / 2 / 5 bases: 55% / 70% / 73% / 74%
+[items_kpc2] Spearman(DTW cost, error) = 0.66
+[items_kpc2] no filter: 759 loci, n=1: 77.6% n=2: 76.1% n=3: 76.9% n=4: 77.6%
+[items_kpc2] drop reads with DTW cost above the 90th percentile (0.503): 704 loci, n=1: 77.8% n=2: 77.2% n=3: 78.3% n=4: 79.1%
+[items_kpc2] drop reads with DTW cost above the 75th percentile (0.440): 622 loci, n=1: 77.9% n=2: 78.7% n=3: 80.4% n=4: 81.5%
+[items_kpc2] drop reads with DTW cost above the 50th percentile (0.379): 467 loci, n=1: 77.9% n=2: 81.1% n=3: 83.5% n=4: 84.6%
+[cost_train_0] step 4000 loss 0.550 2803s
+[cost_train_1] step 4000 loss 0.452 2829s
+[cost_train_0] step 4200 loss 0.571 2902s
+[cost_train_1] step 4200 loss 0.466 2930s
+[cost_train_0] step 4400 loss 0.518 3002s
+[cost_train_1] step 4400 loss 0.433 3032s
+[cost_train_0] step 4600 loss 0.518 3102s
+[cost_train_1] step 4600 loss 0.411 3133s
+[cost_train_0] step 4800 loss 0.597 3201s
+[cost_train_1] step 4800 loss 0.499 3237s
+[cost_train_0] step 5000 loss 0.530 3302s
+[cost_train_1] step 5000 loss 0.468 3343s
+[cost_train_0] step 5200 loss 0.493 3404s
+[cost_train_1] step 5200 loss 0.405 3443s
+[cost_train_0] step 5400 loss 0.550 3503s
+[cost_train_1] step 5400 loss 0.432 3548s
+[cost_train_0] step 5600 loss 0.500 3603s
+[cost_train_1] step 5600 loss 0.423 3648s
+[cost_train_0] step 5800 loss 0.509 3705s
+[cost_train_1] step 5800 loss 0.424 3749s
+[cost_train_0] step 6000 loss 0.468 3807s
+[cost_train_1] step 6000 loss 0.393 3856s
+[cost_train_0] step 6200 loss 0.498 3907s
+[cost_train_1] step 6200 loss 0.425 3962s
+[cost_train_0] step 6400 loss 0.456 4006s
+[cost_train_1] step 6400 loss 0.373 4066s
+[cost_train_0] step 6600 loss 0.483 4109s
+[cost_train_1] step 6600 loss 0.391 4171s
+[cost_train_0] step 6800 loss 0.494 4211s
+[cost_train_1] step 6800 loss 0.372 4272s
+[cost_train_0] step 7000 loss 0.444 4311s
+[cost_train_1] step 7000 loss 0.363 4377s
+[cost_train_0] step 7200 loss 0.490 4413s
+[cost_train_1] step 7200 loss 0.392 4474s
+[cost_train_0] step 7400 loss 0.468 4515s
+[cost_train_1] step 7400 loss 0.389 4578s
+[cost_train_0] step 7600 loss 0.458 4613s
+[cost_train_1] step 7600 loss 0.408 4680s
+[cost_train_0] step 7800 loss 0.475 4717s
+[cost_train_1] step 7800 loss 0.397 4784s
+[cost_train_0] TRAIN_DONE
+[cost_train_1] TRAIN_DONE
+[cost_eval] reads usable 46220 of 46250, steps 20000, NMAX 4, jitter 0, threads 8
+[cost_eval] items /home/sgomathi/rawsamble_work/multiread/items/melb2_S0.25.pkl: 322 loci (>=3 partners)
+[cost_eval] melb2_S0.25.pkl n4j_old (seeder-order, first 3 partners): n=1: 81.8% n=2: 80.1% n=3: 81.8% n=4: 82.3%
+[cost_eval] melb2_S0.25.pkl n4j_old (lowest-cost, first 3 partners): n=1: 81.8% n=2: 82.9% n=3: 83.6% n=4: 83.4%
+[cost_eval] melb2_S0.25.pkl cost_hidden (seeder-order, first 3 partners): n=1: 81.9% n=2: 82.1% n=3: 83.7% n=4: 84.1%
+[cost_eval] melb2_S0.25.pkl cost_hidden (lowest-cost, first 3 partners): n=1: 81.9% n=2: 83.8% n=3: 84.9% n=4: 85.1%
+[cost_eval] melb2_S0.25.pkl cost_input (seeder-order, first 3 partners): n=1: 82.2% n=2: 84.3% n=3: 85.7% n=4: 86.5%
+[cost_eval] melb2_S0.25.pkl cost_input (lowest-cost, first 3 partners): n=1: 82.2% n=2: 85.2% n=3: 86.3% n=4: 87.0%
+[cost_eval] items /home/sgomathi/rawsamble_work/multiread/items/kpc2_S0.5.pkl: 759 loci (>=3 partners)
+[cost_eval] kpc2_S0.5.pkl n4j_old (seeder-order, first 3 partners): n=1: 77.6% n=2: 76.1% n=3: 76.9% n=4: 77.6%
+[cost_eval] kpc2_S0.5.pkl n4j_old (lowest-cost, first 3 partners): n=1: 77.6% n=2: 79.9% n=3: 81.1% n=4: 81.4%
+[cost_eval] kpc2_S0.5.pkl cost_hidden (seeder-order, first 3 partners): n=1: 78.1% n=2: 77.9% n=3: 78.9% n=4: 79.5%
+[cost_eval] kpc2_S0.5.pkl cost_hidden (lowest-cost, first 3 partners): n=1: 78.1% n=2: 80.8% n=3: 82.3% n=4: 82.6%
+[cost_eval] kpc2_S0.5.pkl cost_input (seeder-order, first 3 partners): n=1: 78.3% n=2: 80.7% n=3: 82.2% n=4: 83.0%
+[cost_eval] kpc2_S0.5.pkl cost_input (lowest-cost, first 3 partners): n=1: 78.3% n=2: 82.0% n=3: 83.5% n=4: 84.3%
+[cost_eval_n1] reads usable 46220 of 46250, steps 20000, NMAX 4, jitter 0, threads 8
+[cost_eval_n1] items /home/sgomathi/rawsamble_work/multiread/items/melb2_S0.25.pkl: 322 loci (>=3 partners)
+[cost_eval_n1] melb2_S0.25.pkl n1_baseline (seeder-order, first 3 partners): n=1: 83.8% n=2: 74.5% n=3: 70.2% n=4: 65.3%
+[cost_eval_n1] melb2_S0.25.pkl n1_baseline (lowest-cost, first 3 partners): n=1: 83.8% n=2: 77.8% n=3: 73.5% n=4: 67.5%
+[cost_eval_n1] items /home/sgomathi/rawsamble_work/multiread/items/kpc2_S0.5.pkl: 759 loci (>=3 partners)
+[cost_eval_n1] kpc2_S0.5.pkl n1_baseline (seeder-order, first 3 partners): n=1: 80.0% n=2: 70.7% n=3: 64.9% n=4: 59.6%
+[cost_eval_n1] kpc2_S0.5.pkl n1_baseline (lowest-cost, first 3 partners): n=1: 80.0% n=2: 75.9% n=3: 71.5% n=4: 66.8%
+[verify] reads usable 46220 of 46250, steps 20000, NMAX 4, jitter 0, threads 12
+[whole_smoke] reads usable 46220 of 46250, steps 20000, NMAX 4, jitter 0, threads 2
+[whole_smoke] gen 0/400 0s
+[whole_smoke] GEN_DONE 400 windows in 1s; mean bases per window 99.8
+[whole_warm_melb2] reads usable 46220 of 46250, steps 20000, NMAX 4, jitter 0, threads 4
+[whole_gen] reads usable 46220 of 46250, steps 20000, NMAX 4, jitter 0, threads 2
+[whole_gen] gen 0/150000 1s
+[whole_gen] gen 5000/150000 3s
+[whole_gen] gen 10000/150000 6s
+[whole_gen] gen 15000/150000 9s
+[whole_gen] gen 20000/150000 12s
+[whole_gen] gen 25000/150000 15s
+[whole_gen] gen 30000/150000 18s
+[whole_gen] gen 35000/150000 21s
+[whole_gen] gen 40000/150000 24s
+[whole_gen] gen 45000/150000 27s
+[whole_gen] gen 50000/150000 30s
+[whole_gen] gen 55000/150000 33s
+[whole_gen] gen 60000/150000 36s
+[whole_gen] gen 65000/150000 39s
+[whole_gen] gen 70000/150000 42s
+[whole_gen] gen 75000/150000 46s
+[whole_gen] gen 80000/150000 49s
+[whole_warm_melb2] reads usable 46220 of 46250, steps 20000, NMAX 4, jitter 0, threads 4
+[whole_warm_melb2] seeder encode 0/46250 0s
+[whole_gen] gen 85000/150000 52s
+[whole_gen] gen 90000/150000 55s
+[whole_gen] gen 95000/150000 59s
+[whole_gen] gen 100000/150000 62s
+[whole_gen] gen 105000/150000 65s
+[whole_gen] gen 110000/150000 68s
+[whole_gen] gen 115000/150000 72s
+[whole_gen] gen 120000/150000 75s
+[whole_gen] gen 125000/150000 79s
+[whole_gen] gen 130000/150000 82s
+[whole_gen] gen 135000/150000 85s
+[whole_gen] gen 140000/150000 88s
+[whole_gen] gen 145000/150000 91s
+[whole_warm_melb2] seeder encode 5000/46250 46s
+[whole_gen] GEN_DONE 150000 windows in 96s; mean bases per window 99.5
+[whole_warm_kpc2] reads usable 22930 of 22935, steps 20000, NMAX 4, jitter 0, threads 4
+[whole_warm_kpc2] seeder encode 0/31422 0s
+[whole_train_stack] reads usable 46220 of 46250, steps 20000, NMAX 4, jitter 0, threads 10
+[whole_train_single] reads usable 46220 of 46250, steps 20000, NMAX 4, jitter 0, threads 10
+[whole_train_stack] load /home/sgomathi/rawsamble_work/multiread/cost/cost1.pt: <All keys matched successfully>
+[whole_train_single] load /home/sgomathi/rawsamble_work/multiread/cost/cost1.pt: <All keys matched successfully>
+[whole_train_stack] step 0 loss 0.697 0s
+[whole_train_single] step 0 loss 0.806 0s
+[whole_warm_melb2] seeder encode 10000/46250 81s
+[whole_warm_melb2] seeder encode 15000/46250 137s
+[whole_warm_melb2] seeder encode 20000/46250 193s
+[whole_train_single] step 200 loss 0.600 150s
+[whole_train_stack] step 200 loss 0.585 158s
+[whole_warm_melb2] seeder encode 25000/46250 239s
+[whole_warm_melb2] seeder encode 30000/46250 290s
+[whole_warm_melb2] seeder encode 35000/46250 352s
+[whole_train_single] step 400 loss 0.614 308s
+[whole_warm_kpc2] seeder encode 5000/31422 328s
+[whole_train_stack] step 400 loss 0.501 324s
+[whole_warm_melb2] seeder encode 40000/46250 422s
+[whole_warm_melb2] seeder encode 45000/46250 480s
+[whole_warm_melb2] seeder bank 1476620 windows from 46250 reads (501s)
+[whole_warm_melb2] seeder search 0/6 502s
+[whole_warm_melb2] read 0/6 windows 84 5s smoke: 80.9% dorado_fast: 94.6%
+[whole_train_single] step 600 loss 0.580 471s
+[whole_warm_melb2] FINAL 6 reads, 705 windows, mean partners used per window 2.46, share of windows with 0 / 3 partners 3% / 67%
+[whole_warm_melb2] smoke: pooled accuracy 79.96% (bases 36178), per-read mean 80.33%, median 80.99%, reads 6
+[whole_warm_melb2] dorado_fast: pooled accuracy 93.81% (bases 36178), per-read mean 93.80%, median 94.17%, reads 6
+[whole_train_stack] step 600 loss 0.556 503s
+[whole_train_single] step 800 loss 0.588 602s
+[whole_train_stack] step 800 loss 0.525 648s
+[whole_warm_kpc2] seeder encode 10000/31422 667s
+[whole_train_single] step 1000 loss 0.555 727s
+[whole_train_stack] step 1000 loss 0.516 789s
+[whole_train_single] step 1200 loss 0.561 860s
+[whole_train_stack] step 1200 loss 0.483 922s
+[whole_warm_kpc2] seeder encode 15000/31422 945s
+[whole_train_single] step 1400 loss 0.517 988s
+[whole_train_stack] step 1400 loss 0.506 1054s
+[whole_train_single] step 1600 loss 0.504 1113s
+[whole_train_stack] step 1600 loss 0.520 1194s
+[whole_warm_kpc2] seeder encode 20000/31422 1212s
+[whole_train_single] step 1800 loss 0.549 1240s
+[whole_train_stack] step 1800 loss 0.485 1326s
+[whole_train_single] step 2000 loss 0.602 1362s
+[whole_warm_kpc2] seeder encode 25000/31422 1464s
+[whole_train_stack] step 2000 loss 0.460 1458s
+[whole_train_single] step 2200 loss 0.581 1478s
+[whole_train_stack] step 2200 loss 0.488 1588s
+[whole_train_single] step 2400 loss 0.591 1595s
+[whole_warm_kpc2] seeder encode 30000/31422 1720s
+[whole_train_stack] step 2400 loss 0.480 1722s
+[whole_train_single] step 2600 loss 0.581 1724s
+[whole_warm_kpc2] seeder bank 7007100 windows from 31422 reads (1796s)
+[whole_warm_kpc2] seeder search 0/6 1827s
+[whole_train_single] step 2800 loss 0.558 1845s
+[whole_train_stack] step 2600 loss 0.551 1853s
+[whole_train_single] step 3000 loss 0.577 1963s
+[whole_warm_kpc2] read 0/6 windows 492 30s smoke: 65.2% dorado_fast: 86.6%
+[whole_train_stack] step 2800 loss 0.533 1983s
+[whole_train_single] step 3200 loss 0.546 2086s
+[whole_warm_kpc2] FINAL 6 reads, 2213 windows, mean partners used per window 2.98, share of windows with 0 / 3 partners 0% / 99%
+[whole_warm_kpc2] smoke: pooled accuracy 74.93% (bases 111403), per-read mean 76.15%, median 76.38%, reads 6
+[whole_warm_kpc2] dorado_fast: pooled accuracy 90.36% (bases 111403), per-read mean 89.78%, median 90.48%, reads 6
+[whole_train_stack] step 3000 loss 0.538 2113s
+[whole_train_single] step 3400 loss 0.541 2207s
+[whole_train_stack] step 3200 loss 0.544 2238s
+[whole_train_single] step 3600 loss 0.536 2326s
+[whole_train_stack] step 3400 loss 0.512 2363s
+[whole_train_single] step 3800 loss 0.571 2444s
+[whole_train_stack] step 3600 loss 0.509 2490s
+[whole_train_single] step 4000 loss 0.539 2561s
+[whole_train_stack] step 3800 loss 0.493 2623s
+[whole_train_single] step 4200 loss 0.554 2665s
+[whole_train_stack] step 4000 loss 0.509 2746s
+[whole_train_single] step 4400 loss 0.567 2776s
+[whole_train_stack] step 4200 loss 0.581 2867s
+[whole_train_single] step 4600 loss 0.582 2882s
+[whole_train_stack] step 4400 loss 0.492 2993s
+[whole_train_single] step 4800 loss 0.559 2997s
+[whole_train_single] step 5000 loss 0.569 3112s
+[whole_train_stack] step 4600 loss 0.489 3120s
+[whole_train_single] step 5200 loss 0.525 3228s
+[whole_train_stack] step 4800 loss 0.516 3248s
+[whole_train_single] step 5400 loss 0.586 3341s
+[whole_train_stack] step 5000 loss 0.515 3382s
+[whole_train_single] step 5600 loss 0.545 3440s
+[whole_train_stack] step 5200 loss 0.540 3517s
+[whole_train_single] step 5800 loss 0.553 3540s
+[whole_train_stack] step 5400 loss 0.553 3642s
+[whole_train_single] step 6000 loss 0.530 3659s
+[whole_train_stack] step 5600 loss 0.516 3770s
+[whole_train_single] step 6200 loss 0.516 3779s
+[whole_train_single] step 6400 loss 0.542 3892s
+[whole_train_stack] step 5800 loss 0.490 3898s
+[whole_train_single] step 6600 loss 0.544 3995s
+[whole_train_stack] step 6000 loss 0.489 4031s
+[whole_train_single] step 6800 loss 0.532 4105s
+[whole_train_stack] step 6200 loss 0.519 4163s
+[whole_train_single] step 7000 loss 0.517 4223s
+[whole_train_stack] step 6400 loss 0.463 4289s
+[whole_train_single] step 7200 loss 0.520 4340s
+[whole_train_stack] step 6600 loss 0.486 4417s
+[whole_train_single] step 7400 loss 0.522 4459s
+[whole_train_stack] step 6800 loss 0.503 4543s
+[whole_train_single] step 7600 loss 0.541 4566s
+[whole_train_stack] step 7000 loss 0.453 4670s
+[whole_train_single] step 7800 loss 0.547 4682s
+[whole_train_stack] step 7200 loss 0.479 4795s
+[whole_train_single] step 8000 loss 0.513 4803s
+[whole_train_single] step 8200 loss 0.527 4900s
+[whole_train_stack] step 7400 loss 0.476 4927s
+[whole_train_single] step 8400 loss 0.479 5019s
+[whole_train_stack] step 7600 loss 0.475 5054s
+[whole_train_single] step 8600 loss 0.519 5124s
+[whole_train_stack] step 7800 loss 0.475 5177s
+[whole_train_single] step 8800 loss 0.537 5239s
+[whole_train_stack] step 8000 loss 0.482 5294s
+[whole_train_single] step 9000 loss 0.480 5357s
+[whole_train_stack] step 8200 loss 0.441 5428s
+[whole_train_single] step 9200 loss 0.535 5454s
+[whole_train_stack] step 8400 loss 0.463 5562s
+[whole_train_single] step 9400 loss 0.501 5570s
+[whole_train_single] step 9600 loss 0.479 5680s
+[whole_train_stack] step 8600 loss 0.514 5690s
+[whole_train_single] step 9800 loss 0.508 5793s
+[whole_train_stack] step 8800 loss 0.472 5811s
+[whole_train_single] step 10000 loss 0.498 5910s
+[whole_train_stack] step 9000 loss 0.460 5927s
+[whole_train_single] step 10200 loss 0.496 6024s
+[whole_train_stack] step 9200 loss 0.480 6042s
+[whole_train_single] step 10400 loss 0.525 6123s
+[whole_train_stack] step 9400 loss 0.457 6165s
+[whole_train_single] step 10600 loss 0.539 6241s
+[whole_train_stack] step 9600 loss 0.467 6290s
+[whole_train_single] step 10800 loss 0.556 6321s
+[whole_train_stack] step 9800 loss 0.454 6413s
+[whole_train_single] step 11000 loss 0.493 6433s
+[whole_train_stack] step 10000 loss 0.494 6537s
+[whole_train_single] step 11200 loss 0.485 6544s
+[whole_train_single] step 11400 loss 0.521 6651s
+[whole_train_stack] step 10200 loss 0.441 6664s
+[whole_train_single] step 11600 loss 0.489 6759s
+[whole_train_stack] step 10400 loss 0.448 6790s
+[whole_train_single] step 11800 loss 0.493 6876s
+[whole_train_stack] step 10600 loss 0.423 6918s
+[whole_train_single] TRAIN_DONE
+[whole_train_stack] step 10800 loss 0.441 7017s
+[whole_train_stack] step 11000 loss 0.455 7092s
+[whole_train_stack] step 11200 loss 0.429 7166s
+[whole_train_stack] step 11400 loss 0.461 7240s
+[whole_train_stack] step 11600 loss 0.442 7314s
+[whole_train_stack] step 11800 loss 0.455 7388s
+[whole_train_stack] TRAIN_DONE
+[whole_call_melb2] reads usable 46220 of 46250, steps 20000, NMAX 4, jitter 0, threads 4
+[whole_call_melb2] seeder bank 1476620 windows from 46250 reads (0s)
+[whole_call_melb2] seeder search 0/200 1s
+[whole_call_kpc2] reads usable 22930 of 22935, steps 20000, NMAX 4, jitter 0, threads 4
+[whole_call_melb2] seeder search 50/200 36s
+[whole_call_melb2] seeder search 100/200 69s
+[whole_call_melb2] seeder search 150/200 97s
+[whole_call_melb2] read 0/200 windows 84 3s stack: 90.6% single: 85.0% dorado_fast: 94.6%
+[whole_call_melb2] read 20/200 windows 2475 69s stack: 88.2% single: 83.6% dorado_fast: 93.5%
+[whole_call_melb2] read 40/200 windows 4161 118s stack: 87.8% single: 83.2% dorado_fast: 93.1%
+[whole_call_melb2] read 60/200 windows 7174 208s stack: 88.1% single: 83.3% dorado_fast: 93.4%
+[whole_call_melb2] read 80/200 windows 9267 264s stack: 88.0% single: 83.2% dorado_fast: 93.2%
+[whole_call_melb2] read 100/200 windows 11057 315s stack: 88.0% single: 83.2% dorado_fast: 93.2%
+[whole_call_melb2] read 120/200 windows 12780 363s stack: 88.0% single: 83.2% dorado_fast: 93.2%
+[whole_call_melb2] read 140/200 windows 14721 417s stack: 88.0% single: 83.2% dorado_fast: 93.3%
+[whole_call_melb2] read 160/200 windows 16979 479s stack: 88.0% single: 83.3% dorado_fast: 93.4%
+[whole_call_melb2] read 180/200 windows 19162 539s stack: 88.0% single: 83.2% dorado_fast: 93.3%
+[whole_call_melb2] FINAL 200 reads, 21929 windows, mean partners used per window 2.42, share of windows with 0 / 3 partners 5% / 65%
+[whole_call_melb2] stack: pooled accuracy 87.85% (bases 1072733), per-read mean 87.67%, median 88.14%, reads 200
+[whole_call_melb2] single: pooled accuracy 82.91% (bases 1072733), per-read mean 83.10%, median 83.64%, reads 200
+[whole_call_melb2] dorado_fast: pooled accuracy 92.94% (bases 1072733), per-read mean 93.21%, median 93.65%, reads 200
+[whole_call_kpc2] reads usable 22930 of 22935, steps 20000, NMAX 4, jitter 0, threads 4
+[whole_call_kpc2] seeder bank 7007100 windows from 31422 reads (1s)
+[whole_call_kpc2] seeder search 0/150 14s
+[whole_call_kpc2] seeder search 50/150 457s
+[whole_call_kpc2] seeder search 100/150 877s
+[whole_call_kpc2] read 0/150 windows 492 19s stack: 84.3% single: 75.3% dorado_fast: 86.6%
+[whole_call_kpc2] read 20/150 windows 8971 345s stack: 86.1% single: 78.5% dorado_fast: 90.6%
+[whole_call_kpc2] read 40/150 windows 15158 585s stack: 86.0% single: 78.7% dorado_fast: 90.6%
+[whole_call_kpc2] read 60/150 windows 20569 793s stack: 86.2% single: 79.0% dorado_fast: 90.8%
+[whole_call_kpc2] read 80/150 windows 27061 1043s stack: 86.1% single: 79.1% dorado_fast: 91.0%
+[whole_call_kpc2] read 100/150 windows 33147 1281s stack: 86.1% single: 79.2% dorado_fast: 91.0%
+[whole_call_kpc2] read 120/150 windows 40987 1579s stack: 86.1% single: 79.0% dorado_fast: 90.8%
+[whole_call_kpc2] read 140/150 windows 47275 1822s stack: 86.2% single: 79.2% dorado_fast: 91.0%
+[whole_call_kpc2] FINAL 150 reads, 49007 windows, mean partners used per window 2.97, share of windows with 0 / 3 partners 1% / 98%
+[whole_call_kpc2] stack: pooled accuracy 86.24% (bases 2420005), per-read mean 86.00%, median 86.87%, reads 150
+[whole_call_kpc2] single: pooled accuracy 79.17% (bases 2420005), per-read mean 78.84%, median 79.58%, reads 150
+[whole_call_kpc2] dorado_fast: pooled accuracy 90.95% (bases 2420005), per-read mean 90.78%, median 92.35%, reads 150
+[whole_chk_melb2] reads usable 46220 of 46250, steps 20000, NMAX 4, jitter 0, threads 4
+[whole_chk_melb2] seeder bank 1476620 windows from 46250 reads (0s)
+[whole_chk_melb2] seeder search 0/40 1s
+[whole_chk_melb2] read 0/40 windows 84 3s stack: 90.6% dorado_fast: 94.6% chk: 90.6%
+[whole_chk_melb2] read 20/40 windows 2475 84s stack: 88.2% dorado_fast: 93.5% chk: 88.2%
+[whole_chk_melb2] FINAL 40 reads, 4119 windows, mean partners used per window 2.46, share of windows with 0 / 3 partners 5% / 66%
+[whole_chk_melb2] stack: pooled accuracy 87.77% (bases 205919), per-read mean 87.72%, median 88.13%, reads 40
+[whole_chk_melb2] dorado_fast: pooled accuracy 93.14% (bases 205919), per-read mean 93.16%, median 93.86%, reads 40
+[whole_chk_melb2] chk: pooled accuracy 87.77% (bases 205919), per-read mean 87.72%, median 88.14%, reads 40
+[whole_chk2_melb2] reads usable 46220 of 46250, steps 20000, NMAX 4, jitter 0, threads 4
+[whole_chk2_melb2] seeder bank 1476620 windows from 46250 reads (0s)
+[whole_chk2_melb2] seeder search 0/15 1s
+[whole_chk2_melb2] CHK2 (research n, released n, shared, max slope diff, max span diff): [(7, 7, 7, np.float64(0.0), 0.0), (13, 13, 13, np.float64(0.0), 0.0), (12, 12, 12, np.float64(0.0), 0.0), (7, 7, 7, np.float64(0.0), 0.0), (6, 6, 6, np.float64(0.0), 0.0), (15, 15, 15, np.float64(0.0), 0.0), (14, 14, 14, np.float64(0.0), 0.0), (0, 0, 0, 0, 0), (15, 15, 15, np.float64(0.0), 0.0), (12, 12, 12, np.float64(0.0), 0.0), (14, 14, 14, np.float64(0.0), 0.0), (15, 15, 15, np.float64(0.0), 0.0), (13, 13, 13, np.float64(0.0), 0.0), (2, 2, 2, np.float64(0.0), 0.0), (4, 4, 4, np.float64(0.0), 0.0)]
+[big_gen_kpc2] reads usable 22930 of 22935, steps 20000, NMAX 4, jitter 0, threads 2
+[big_gen_kpc2] gen 0/75000 2s
+[big_gen_kpc2] gen 5000/75000 7s
+[big_gen_kpc2] gen 10000/75000 12s
+[big_gen_kpc2] gen 15000/75000 16s
+[big_gen_kpc2] gen 20000/75000 21s
+[big_gen_kpc2] gen 25000/75000 26s
+[big_gen_kpc2] gen 30000/75000 31s
+[big_gen_kpc2] gen 35000/75000 36s
+[big_gen_kpc2] gen 40000/75000 41s
+[big_gen_kpc2] gen 45000/75000 46s
+[big_gen_kpc2] gen 50000/75000 51s
+[big_gen_kpc2] gen 55000/75000 56s
+[big_gen_kpc2] gen 60000/75000 61s
+[big_gen_kpc2] gen 65000/75000 66s
+[big_gen_kpc2] gen 70000/75000 71s
+[big_gen_kpc2] GEN_DONE 75000 windows in 77s; mean bases per window 100.0
+[big_train_x1] reads usable 46220 of 46250, steps 20000, NMAX 4, jitter 0, threads 8
+[big_train_x4] reads usable 46220 of 46250, steps 20000, NMAX 4, jitter 0, threads 18
+[big_train_x1] width 1, parameters 622342, windows 225000
+[big_train_x1] from scratch
+[big_train_x4] width 2, parameters 2477510, windows 225000
+[big_train_x4] from scratch
+[big_train_x1] step 0 loss 2.021 2s
+[big_train_x4] step 0 loss 2.006 3s
+[big_train_x1] step 200 loss 1.349 135s
+[big_train_x4] step 200 loss 1.268 242s
+[big_train_x1] step 400 loss 1.244 270s
+[big_train_x1] step 600 loss 1.181 415s
+[big_train_x4] step 400 loss 1.156 486s
+[big_train_x1] step 800 loss 1.122 553s
+[big_train_x1] step 1000 loss 1.059 685s
+[big_train_x4] step 600 loss 1.110 715s
+[big_train_x1] step 1200 loss 1.026 824s
+[big_train_x4] step 800 loss 1.072 936s
+[big_train_x1] step 1400 loss 1.017 952s
+[big_train_x1] step 1600 loss 1.000 1095s
+[big_train_x4] step 1000 loss 1.000 1166s
+[big_train_x1] step 1800 loss 0.908 1237s
+[big_train_x1] step 2000 loss 0.897 1374s
+[big_train_x4] step 1200 loss 0.963 1405s
+[big_train_x1] step 2200 loss 0.875 1505s
+[big_train_x4] step 1400 loss 0.944 1633s
+[big_train_x1] step 2400 loss 0.821 1647s
+[big_train_x1] step 2600 loss 0.825 1790s
+[big_train_x4] step 1600 loss 0.935 1862s
+[big_train_x1] step 2800 loss 0.772 1922s
+[big_train_x1] step 3000 loss 0.765 2052s
+[big_train_x4] step 1800 loss 0.835 2091s
+[big_train_x1] step 3200 loss 0.750 2192s
+[big_train_x4] step 2000 loss 0.822 2318s
+[big_train_x1] step 3400 loss 0.805 2321s
+[big_train_x1] step 3600 loss 0.744 2457s
+[big_train_x4] step 2200 loss 0.781 2560s
+[big_train_x1] step 3800 loss 0.699 2600s
+[big_train_x1] step 4000 loss 0.706 2739s
+[big_train_x4] step 2400 loss 0.746 2805s
+[big_train_x1] step 4200 loss 0.723 2881s
+[big_train_x1] step 4400 loss 0.677 3022s
+[big_train_x4] step 2600 loss 0.751 3037s
+[big_train_x1] step 4600 loss 0.707 3164s
+[big_train_x4] step 2800 loss 0.682 3273s
+[big_train_x1] step 4800 loss 0.632 3300s
+[big_train_x1] step 5000 loss 0.651 3438s
+[big_train_x4] step 3000 loss 0.695 3518s
+[big_train_x1] step 5200 loss 0.608 3580s
+[big_train_x1] step 5400 loss 0.658 3724s
+[big_train_x4] step 3200 loss 0.705 3761s
+[big_train_x1] step 5600 loss 0.729 3863s
+[big_train_x1] step 5800 loss 0.687 4006s
+[big_train_x4] step 3400 loss 0.714 4007s
+[big_train_x1] step 6000 loss 0.672 4138s
+[big_train_x4] step 3600 loss 0.670 4239s
+[big_train_x1] step 6200 loss 0.624 4274s
+[big_train_x1] step 6400 loss 0.566 4413s
+[big_train_x4] step 3800 loss 0.622 4476s
+[big_train_x1] step 6600 loss 0.588 4550s
+[big_train_x1] step 6800 loss 0.622 4687s
+[big_train_x4] step 4000 loss 0.640 4712s
+[big_train_x1] step 7000 loss 0.583 4820s
+[big_train_x4] step 4200 loss 0.633 4943s
+[big_train_x1] step 7200 loss 0.613 4956s
+[big_train_x1] step 7400 loss 0.632 5089s
+[big_train_x4] step 4400 loss 0.600 5177s
+[big_train_x1] step 7600 loss 0.626 5217s
+[big_train_x1] step 7800 loss 0.612 5362s
+[big_train_x4] step 4600 loss 0.627 5412s
+[big_train_x1] step 8000 loss 0.626 5505s
+[big_train_x1] step 8200 loss 0.587 5640s
+[big_train_x4] step 4800 loss 0.567 5646s
+[big_train_x1] step 8400 loss 0.598 5782s
+[big_train_x4] step 5000 loss 0.576 5874s
+[big_train_x1] step 8600 loss 0.594 5920s
+[big_train_x1] step 8800 loss 0.530 6061s
+[big_train_x4] step 5200 loss 0.552 6113s
+[big_train_x1] step 9000 loss 0.581 6197s
+[big_train_x1] step 9200 loss 0.554 6330s
+[big_train_x4] step 5400 loss 0.617 6340s
+[big_train_x1] step 9400 loss 0.594 6466s
+[big_train_x4] step 5600 loss 0.644 6563s
+[big_train_x1] step 9600 loss 0.596 6601s
+[big_train_x1] step 9800 loss 0.590 6738s
+[big_train_x4] step 5800 loss 0.634 6788s
+[big_train_x1] step 10000 loss 0.572 6880s
+[big_train_x1] step 10200 loss 0.536 7008s
+[big_train_x4] step 6000 loss 0.607 7027s
+[big_train_x1] step 10400 loss 0.561 7147s
+[big_train_x4] step 6200 loss 0.593 7260s
+[big_train_x1] step 10600 loss 0.535 7282s
+[big_train_x1] step 10800 loss 0.536 7419s
+[big_train_x4] step 6400 loss 0.533 7485s
+[big_train_x1] step 11000 loss 0.558 7546s
+[big_train_x1] step 11200 loss 0.530 7679s
+[big_train_x4] step 6600 loss 0.559 7720s
+[big_train_x1] step 11400 loss 0.555 7816s
+[big_train_x1] step 11600 loss 0.530 7947s
+[big_train_x4] step 6800 loss 0.547 7961s
+[big_train_x1] step 11800 loss 0.514 8080s
+[big_train_x4] step 7000 loss 0.535 8203s
+[big_train_x1] step 12000 loss 0.521 8220s
+[big_train_x1] step 12200 loss 0.541 8355s
+[big_train_x4] step 7200 loss 0.555 8447s
+[big_train_x1] step 12400 loss 0.538 8484s
+[big_train_x1] step 12600 loss 0.577 8617s
+[big_train_x4] step 7400 loss 0.550 8686s
+[big_train_x1] step 12800 loss 0.535 8754s
+[big_train_x1] step 13000 loss 0.504 8889s
+[big_train_x4] step 7600 loss 0.533 8921s
+[big_train_x1] step 13200 loss 0.468 9023s
+[big_train_x4] step 7800 loss 0.556 9157s
+[big_train_x1] step 13400 loss 0.521 9165s
+[big_train_x1] step 13600 loss 0.497 9307s
+[big_train_x4] step 8000 loss 0.597 9394s
+[big_train_x1] step 13800 loss 0.561 9452s
+[big_train_x1] step 14000 loss 0.522 9587s
+[big_train_x4] step 8200 loss 0.524 9634s
+[big_train_x1] step 14200 loss 0.565 9733s
+[big_train_x1] step 14400 loss 0.493 9867s
+[big_train_x4] step 8400 loss 0.541 9876s
+[big_train_x1] step 14600 loss 0.513 10001s
+[big_train_x4] step 8600 loss 0.537 10118s
+[big_train_x1] step 14800 loss 0.496 10137s
+[big_train_x1] step 15000 loss 0.524 10282s
+[big_train_x4] step 8800 loss 0.516 10353s
+[big_train_x1] step 15200 loss 0.530 10420s
+[big_train_x1] step 15400 loss 0.506 10559s
+[big_train_x4] step 9000 loss 0.555 10590s
+[big_train_x1] step 15600 loss 0.501 10688s
+[big_train_x1] step 15800 loss 0.575 10826s
+[big_train_x4] step 9200 loss 0.508 10827s
+[big_train_x1] TRAIN_DONE
+[big_train_x4] step 9400 loss 0.533 11037s
+[big_train_x4] step 9600 loss 0.559 11205s
+[big_train_x4] step 9800 loss 0.526 11370s
+[big_train_x4] step 10000 loss 0.503 11538s
+[big_train_x4] step 10200 loss 0.484 11702s
+[big_train_x4] step 10400 loss 0.497 11869s
+[big_train_x4] step 10600 loss 0.466 12036s
+[big_train_x4] step 10800 loss 0.470 12205s
+[big_train_x4] step 11000 loss 0.494 12371s
+[big_train_x4] step 11200 loss 0.450 12537s
+[big_train_x4] step 11400 loss 0.485 12705s
+[big_train_x4] step 11600 loss 0.458 12872s
+[big_train_x4] step 11800 loss 0.440 13038s
+[big_train_x4] step 12000 loss 0.473 13205s
+[big_train_x4] step 12200 loss 0.477 13371s
+[big_train_x4] step 12400 loss 0.476 13539s
+[big_train_x4] step 12600 loss 0.521 13706s
+[big_train_x4] step 12800 loss 0.468 13873s
+[big_train_x4] step 13000 loss 0.450 14040s
+[big_train_x4] step 13200 loss 0.403 14206s
+[big_train_x4] step 13400 loss 0.453 14371s
+[big_train_x4] step 13600 loss 0.419 14537s
+[big_train_x4] step 13800 loss 0.513 14705s
+[big_train_x4] step 14000 loss 0.453 14871s
+[big_train_x4] step 14200 loss 0.496 15037s
+[big_train_x4] step 14400 loss 0.421 15200s
+[big_train_x4] step 14600 loss 0.453 15366s
+[big_train_x4] step 14800 loss 0.430 15532s
+[big_train_x4] step 15000 loss 0.468 15699s
+[big_train_x4] step 15200 loss 0.465 15865s
+[big_train_x4] step 15400 loss 0.433 16033s
+[big_train_x4] step 15600 loss 0.425 16201s
+[big_train_x4] step 15800 loss 0.502 16369s
+[big_train_x4] TRAIN_DONE
+[big_call_melb2] reads usable 46220 of 46250, steps 20000, NMAX 4, jitter 0, threads 4
+[big_call_melb2] seeder bank 1476620 windows from 46250 reads (0s)
+[big_call_melb2] seeder search 0/200 1s
+[big_call_melb2] seeder search 50/200 36s
+[big_call_kpc2] reads usable 22930 of 22935, steps 20000, NMAX 4, jitter 0, threads 4
+[big_call_kpc2] seeder bank 7007100 windows from 31422 reads (2s)
+[big_call_kpc2] seeder search 0/150 20s
+[big_call_melb2] seeder search 100/200 77s
+[big_call_melb2] seeder search 150/200 114s
+[big_call_melb2] read 0/200 windows 84 6s stack_old: 90.6% single_old: 85.0% x1: 87.9% x4: 90.7% dorado_fast: 94.6%
+[big_call_melb2] read 20/200 windows 2475 180s stack_old: 88.2% single_old: 83.6% x1: 85.1% x4: 88.0% dorado_fast: 93.5%
+[big_call_kpc2] seeder search 50/150 357s
+[big_call_melb2] read 40/200 windows 4161 303s stack_old: 87.8% single_old: 83.2% x1: 84.8% x4: 87.6% dorado_fast: 93.1%
+[big_call_melb2] read 60/200 windows 7174 528s stack_old: 88.1% single_old: 83.3% x1: 85.1% x4: 87.9% dorado_fast: 93.4%
+[big_call_melb2] read 80/200 windows 9267 674s stack_old: 88.0% single_old: 83.2% x1: 85.0% x4: 87.8% dorado_fast: 93.2%
+[big_call_kpc2] seeder search 100/150 912s
+[big_call_melb2] read 100/200 windows 11057 805s stack_old: 88.0% single_old: 83.2% x1: 85.0% x4: 87.8% dorado_fast: 93.2%
+[big_call_melb2] read 120/200 windows 12780 926s stack_old: 88.0% single_old: 83.2% x1: 85.0% x4: 87.8% dorado_fast: 93.2%
+[big_call_melb2] read 140/200 windows 14721 1064s stack_old: 88.0% single_old: 83.2% x1: 85.0% x4: 87.8% dorado_fast: 93.3%
+[big_call_melb2] read 160/200 windows 16979 1219s stack_old: 88.0% single_old: 83.3% x1: 85.0% x4: 87.8% dorado_fast: 93.4%
+[big_call_kpc2] read 0/150 windows 554 39s stack_old: 86.1% single_old: 80.5% x1: 85.8% x4: 88.4% dorado_fast: 92.3%
+[big_call_melb2] read 180/200 windows 19162 1347s stack_old: 88.0% single_old: 83.2% x1: 85.0% x4: 87.7% dorado_fast: 93.3%
+[big_call_kpc2] read 20/150 windows 3609 260s stack_old: 87.0% single_old: 80.2% x1: 86.3% x4: 89.0% dorado_fast: 91.7%
+[big_call_melb2] FINAL 200 reads, 21929 windows, mean partners used per window 2.42, share of windows with 0 / 3 partners 5% / 65%
+[big_call_melb2] stack_old: pooled accuracy 87.85% (bases 1072733), per-read mean 87.67%, median 88.14%, reads 200
+[big_call_melb2] single_old: pooled accuracy 82.91% (bases 1072733), per-read mean 83.10%, median 83.64%, reads 200
+[big_call_melb2] x1: pooled accuracy 84.88% (bases 1072733), per-read mean 84.75%, median 85.22%, reads 200
+[big_call_melb2] x4: pooled accuracy 87.65% (bases 1072733), per-read mean 87.49%, median 87.97%, reads 200
+[big_call_melb2] dorado_fast: pooled accuracy 92.94% (bases 1072733), per-read mean 93.21%, median 93.65%, reads 200
+[big_call_kpc2] read 40/150 windows 7362 512s stack_old: 86.9% single_old: 79.5% x1: 86.2% x4: 88.9% dorado_fast: 90.6%
+[big_call_kpc2] read 60/150 windows 14756 994s stack_old: 87.1% single_old: 80.1% x1: 86.4% x4: 89.1% dorado_fast: 91.7%
+[big_call_kpc2] read 80/150 windows 20436 1370s stack_old: 86.9% single_old: 79.5% x1: 86.3% x4: 89.0% dorado_fast: 90.8%
+[big_call_kpc2] read 100/150 windows 29827 1983s stack_old: 86.8% single_old: 79.4% x1: 86.2% x4: 88.9% dorado_fast: 90.6%
+[big_call_kpc2] read 120/150 windows 36046 2389s stack_old: 86.8% single_old: 79.5% x1: 86.2% x4: 88.9% dorado_fast: 90.6%
+[big_call_kpc2] read 140/150 windows 41119 2720s stack_old: 86.8% single_old: 79.6% x1: 86.2% x4: 88.9% dorado_fast: 90.8%
+[big_call_kpc2] FINAL 150 reads, 43514 windows, mean partners used per window 2.97, share of windows with 0 / 3 partners 1% / 98%
+[big_call_kpc2] stack_old: pooled accuracy 86.83% (bases 2111019), per-read mean 86.64%, median 87.22%, reads 150
+[big_call_kpc2] single_old: pooled accuracy 79.64% (bases 2111019), per-read mean 79.50%, median 80.46%, reads 150
+[big_call_kpc2] x1: pooled accuracy 86.23% (bases 2111019), per-read mean 85.99%, median 86.44%, reads 150
+[big_call_kpc2] x4: pooled accuracy 88.95% (bases 2111019), per-read mean 88.70%, median 89.19%, reads 150
+[big_call_kpc2] dorado_fast: pooled accuracy 90.86% (bases 2111019), per-read mean 90.94%, median 92.51%, reads 150
+[big_single_melb2] reads usable 46220 of 46250, steps 20000, NMAX 4, jitter 0, threads 4
+[big_single_melb2] seeder bank 1476620 windows from 46250 reads (0s)
+[big_single_melb2] seeder search 0/100 1s
+[big_single_melb2] seeder search 50/100 35s
+[big_single_melb2] read 0/100 windows 84 5s x4_1read: 85.0% x4_4reads: 90.7% x1_1read: 82.9% single_old: 85.0% dorado_fast: 94.6%
+[big_single_melb2] read 20/100 windows 2475 138s x4_1read: 83.7% x4_4reads: 88.0% x1_1read: 81.0% single_old: 83.6% dorado_fast: 93.5%
+[big_single_melb2] read 40/100 windows 4161 233s x4_1read: 83.3% x4_4reads: 87.6% x1_1read: 80.7% single_old: 83.2% dorado_fast: 93.1%
+[big_single_melb2] read 60/100 windows 7174 415s x4_1read: 83.4% x4_4reads: 87.9% x1_1read: 80.8% single_old: 83.3% dorado_fast: 93.4%
+[big_single_melb2] read 80/100 windows 9267 537s x4_1read: 83.3% x4_4reads: 87.8% x1_1read: 80.7% single_old: 83.2% dorado_fast: 93.2%
+[big_single_melb2] FINAL 100 reads, 10969 windows, mean partners used per window 2.48, share of windows with 0 / 3 partners 5% / 68%
+[big_single_melb2] x4_1read: pooled accuracy 83.26% (bases 542328), per-read mean 83.20%, median 83.80%, reads 100
+[big_single_melb2] x4_4reads: pooled accuracy 87.81% (bases 542328), per-read mean 87.58%, median 88.12%, reads 100
+[big_single_melb2] x1_1read: pooled accuracy 80.68% (bases 542328), per-read mean 80.66%, median 81.32%, reads 100
+[big_single_melb2] single_old: pooled accuracy 83.19% (bases 542328), per-read mean 83.21%, median 83.89%, reads 100
+[big_single_melb2] dorado_fast: pooled accuracy 93.17% (bases 542328), per-read mean 93.17%, median 93.74%, reads 100
+[big2_gen_melb2] reads usable 46220 of 46250, steps 20000, NMAX 4, jitter 0, threads 2
+[big2_gen_melb2] gen 0/400000 1s
+[big2_gen_melb2] gen 5000/400000 1s
+[big2_gen_melb2] gen 10000/400000 1s
+[big2_gen_melb2] gen 15000/400000 1s
+[big2_gen_melb2] gen 20000/400000 1s
+[big2_gen_melb2] gen 25000/400000 1s
+[big2_gen_melb2] gen 30000/400000 1s
+[big2_gen_melb2] gen 35000/400000 1s
+[big2_gen_melb2] gen 40000/400000 1s
+[big2_gen_melb2] gen 45000/400000 1s
+[big2_gen_melb2] gen 50000/400000 1s
+[big2_gen_melb2] gen 55000/400000 1s
+[big2_gen_melb2] gen 60000/400000 1s
+[big2_gen_melb2] gen 65000/400000 1s
+[big2_gen_melb2] gen 70000/400000 1s
+[big2_gen_melb2] gen 75000/400000 1s
+[big2_gen_melb2] gen 80000/400000 1s
+[big2_gen_melb2] gen 85000/400000 1s
+[big2_gen_melb2] gen 90000/400000 2s
+[big2_gen_melb2] gen 95000/400000 2s
+[big2_gen_melb2] gen 100000/400000 2s
+[big2_gen_melb2] gen 105000/400000 2s
+[big2_gen_melb2] gen 110000/400000 2s
+[big2_gen_melb2] gen 115000/400000 2s
+[big2_gen_melb2] gen 120000/400000 2s
+[big2_gen_melb2] gen 125000/400000 2s
+[big2_gen_melb2] gen 130000/400000 2s
+[big2_gen_melb2] gen 135000/400000 2s
+[big2_gen_melb2] gen 140000/400000 2s
+[big2_gen_melb2] gen 145000/400000 2s
+[big2_gen_melb2] gen 150000/400000 2s
+[big2_gen_melb2] gen 155000/400000 2s
+[big2_gen_melb2] gen 160000/400000 2s
+[big2_gen_melb2] gen 165000/400000 2s
+[big2_gen_melb2] gen 170000/400000 2s
+[big2_gen_melb2] gen 175000/400000 2s
+[big2_gen_melb2] gen 180000/400000 3s
+[big2_gen_melb2] gen 185000/400000 3s
+[big2_gen_melb2] gen 190000/400000 3s
+[big2_gen_melb2] gen 195000/400000 3s
+[big2_gen_melb2] gen 200000/400000 3s
+[big2_gen_melb2] gen 205000/400000 3s
+[big2_gen_melb2] gen 210000/400000 3s
+[big2_gen_melb2] gen 215000/400000 3s
+[big2_gen_melb2] gen 220000/400000 3s
+[big2_gen_melb2] gen 225000/400000 3s
+[big2_gen_melb2] gen 230000/400000 3s
+[big2_gen_melb2] gen 235000/400000 3s
+[big2_gen_melb2] gen 240000/400000 3s
+[big2_gen_melb2] gen 245000/400000 3s
+[big2_gen_melb2] gen 250000/400000 3s
+[big2_gen_melb2] gen 255000/400000 3s
+[big2_gen_melb2] gen 260000/400000 3s
+[big2_gen_melb2] gen 265000/400000 3s
+[big2_gen_melb2] gen 270000/400000 4s
+[big2_gen_melb2] gen 275000/400000 4s
+[big2_gen_melb2] gen 280000/400000 4s
+[big2_gen_melb2] gen 285000/400000 4s
+[big2_gen_melb2] gen 290000/400000 4s
+[big2_gen_melb2] gen 295000/400000 4s
+[big2_gen_melb2] gen 300000/400000 4s
+[big2_gen_melb2] gen 305000/400000 4s
+[big2_gen_melb2] gen 310000/400000 4s
+[big2_gen_melb2] gen 315000/400000 4s
+[big2_gen_melb2] gen 320000/400000 4s
+[big2_gen_melb2] gen 325000/400000 4s
+[big2_gen_melb2] gen 330000/400000 4s
+[big2_gen_melb2] gen 335000/400000 4s
+[big2_gen_melb2] gen 340000/400000 4s
+[big2_gen_melb2] gen 345000/400000 4s
+[big2_gen_melb2] gen 350000/400000 4s
+[big2_gen_melb2] gen 355000/400000 4s
+[big2_gen_melb2] gen 360000/400000 4s
+[big2_gen_melb2] gen 365000/400000 5s
+[big2_gen_melb2] gen 370000/400000 5s
+[big2_gen_melb2] gen 375000/400000 5s
+[big2_gen_melb2] gen 380000/400000 5s
+[big2_gen_melb2] gen 385000/400000 5s
+[big2_gen_melb2] gen 390000/400000 5s
+[big2_gen_melb2] gen 395000/400000 5s
+[big2_gen_melb2] GEN_DONE 400000 windows in 7s; mean bases per window 99.5
+[big2_gen_kpc2] reads usable 22930 of 22935, steps 20000, NMAX 4, jitter 0, threads 2
+[big2_gen_kpc2] gen 0/200000 1s
+[big2_gen_kpc2] gen 5000/200000 2s
+[big2_gen_kpc2] gen 10000/200000 2s
+[big2_gen_kpc2] gen 15000/200000 2s
+[big2_gen_kpc2] gen 20000/200000 2s
+[big2_gen_kpc2] gen 25000/200000 2s
+[big2_gen_kpc2] gen 30000/200000 2s
+[big2_gen_kpc2] gen 35000/200000 2s
+[big2_gen_kpc2] gen 40000/200000 2s
+[big2_gen_kpc2] gen 45000/200000 2s
+[big2_gen_kpc2] gen 50000/200000 2s
+[big2_gen_kpc2] gen 55000/200000 2s
+[big2_gen_kpc2] gen 60000/200000 2s
+[big2_gen_kpc2] gen 65000/200000 2s
+[big2_gen_kpc2] gen 70000/200000 2s
+[big2_gen_kpc2] gen 75000/200000 2s
+[big2_gen_kpc2] gen 80000/200000 3s
+[big2_gen_kpc2] gen 85000/200000 3s
+[big2_gen_kpc2] gen 90000/200000 3s
+[big2_gen_kpc2] gen 95000/200000 3s
+[big2_gen_kpc2] gen 100000/200000 3s
+[big2_gen_kpc2] gen 105000/200000 3s
+[big2_gen_kpc2] gen 110000/200000 3s
+[big2_gen_kpc2] gen 115000/200000 3s
+[big2_gen_kpc2] gen 120000/200000 3s
+[big2_gen_kpc2] gen 125000/200000 3s
+[big2_gen_kpc2] gen 130000/200000 3s
+[big2_gen_kpc2] gen 135000/200000 3s
+[big2_gen_kpc2] gen 140000/200000 3s
+[big2_gen_kpc2] gen 145000/200000 3s
+[big2_gen_kpc2] gen 150000/200000 4s
+[big2_gen_kpc2] gen 155000/200000 4s
+[big2_gen_kpc2] gen 160000/200000 4s
+[big2_gen_kpc2] gen 165000/200000 4s
+[big2_gen_kpc2] gen 170000/200000 4s
+[big2_gen_kpc2] gen 175000/200000 4s
+[big2_gen_kpc2] gen 180000/200000 4s
+[big2_gen_kpc2] gen 185000/200000 4s
+[big2_gen_kpc2] gen 190000/200000 4s
+[big2_gen_kpc2] gen 195000/200000 4s
+[big2_gen_kpc2] GEN_DONE 200000 windows in 5s; mean bases per window 99.9
+[big2_pre] reads usable 46220 of 46250, steps 20000, NMAX 4, jitter 0, threads 24
+[big2_pre] width 2, parameters 2477510, windows 600000
+[big2_pre] from scratch
+[big2_pre] step 0 loss 2.060 1s
+[big2_pre] step 200 loss 1.262 239s
+[big2_pre] step 400 loss 1.155 457s
+[big2_pre] reads usable 46220 of 46250, steps 20000, NMAX 4, jitter 0, threads 24
+[big2_pre] width 2, parameters 2477510, windows 600000
+[big2_pre] from scratch
+[big2_pre] step 0 loss 2.060 1s
+[big2_pre] step 200 loss 1.260 163s
+[big2_pre] step 400 loss 1.149 347s
+[big2_pre] step 600 loss 1.096 514s
+[big2_pre] step 800 loss 1.078 659s
+[big2_pre] step 1000 loss 1.024 830s
+[big2_pre] step 1200 loss 0.993 1006s
+[big2_pre] step 1400 loss 0.938 1162s
+[big2_pre] step 1600 loss 0.951 1309s
+[big2_pre] step 1800 loss 0.898 1483s
+[big2_pre] step 2000 loss 0.831 1691s
+[big2_pre] step 2200 loss 0.809 1879s
+[big2_pre] step 2400 loss 0.840 2043s
+[big2_pre] step 2600 loss 0.764 2212s
+[big2_pre] step 2800 loss 0.786 2382s
+[big2_pre] step 3000 loss 0.795 2540s
+[big2_pre] step 3200 loss 0.761 2712s
+[big2_pre] step 3400 loss 0.774 2863s
+[big2_pre] step 3600 loss 0.740 3023s
+[big2_pre] step 3800 loss 0.721 3176s
+[big2_pre] step 4000 loss 0.709 3324s
+[big2_pre] step 4200 loss 0.710 3503s
+[big2_pre] step 4400 loss 0.690 3664s
+[big2_pre] step 4600 loss 0.666 3824s
+[big2_pre] step 4800 loss 0.706 3981s
+[big2_pre] step 5000 loss 0.657 4131s
+[big2_pre] step 5200 loss 0.685 4285s
+[big2_pre] step 5400 loss 0.682 4457s
+[big2_pre] step 5600 loss 0.662 4617s
+[big2_pre] step 5800 loss 0.667 4798s
+[big2_pre] step 6000 loss 0.684 4956s
+[big2_pre] step 6200 loss 0.655 5102s
+[big2_pre] step 6400 loss 0.676 5245s
+[big2_pre] step 6600 loss 0.615 5388s
+[big2_pre] step 6800 loss 0.620 5524s
+[big2_pre] step 7000 loss 0.659 5651s
+[big2_pre] step 7200 loss 0.694 5806s
+[big2_pre] step 7400 loss 0.615 5950s
+[big2_pre] step 7600 loss 0.636 6170s
+[big2_pre] step 7800 loss 0.636 6300s
+[big2_pre] step 8000 loss 0.613 6486s
+[big2_pre] step 8200 loss 0.620 6616s
+[big2_pre] step 8400 loss 0.595 6769s
+[big2_pre] step 8600 loss 0.639 6956s
+[big2_pre] step 8800 loss 0.578 7141s
+[big2_pre] step 9000 loss 0.569 7294s
+[big2_pre] step 9200 loss 0.627 7453s
+[big2_pre] step 9400 loss 0.606 7608s
+[big2_pre] step 9600 loss 0.588 7771s
+[big2_pre] step 9800 loss 0.594 7910s
+[big2_pre] step 10000 loss 0.605 8066s
+[big2_pre] step 10200 loss 0.586 8216s
+[big2_pre] step 10400 loss 0.624 8363s
+[big2_pre] step 10600 loss 0.611 8521s
+[big2_pre] step 10800 loss 0.603 8715s
+[big2_pre] step 11000 loss 0.578 8880s
+[big2_pre] step 11200 loss 0.535 9019s
+[big2_pre] step 11400 loss 0.603 9155s
+[big2_pre] step 11600 loss 0.576 9288s
+[big2_pre] step 11800 loss 0.598 9452s
+[big2_pre] step 12000 loss 0.580 9586s
+[big2_pre] step 12200 loss 0.612 9723s
+[big2_pre] step 12400 loss 0.611 9854s
+[big2_pre] step 12600 loss 0.566 10014s
+[big2_pre] step 12800 loss 0.582 10154s
+[big2_pre] step 13000 loss 0.588 10295s
+[big2_pre] step 13200 loss 0.563 10495s
+[big2_pre] step 13400 loss 0.557 10684s
+[big2_pre] step 13600 loss 0.565 10842s
+[big2_pre] step 13800 loss 0.562 11022s
+[big2_pre] step 14000 loss 0.532 11158s
+[big2_pre] step 14200 loss 0.527 11290s
+[big2_pre] step 14400 loss 0.532 11424s
+[big2_pre] step 14600 loss 0.563 11565s
+[big2_pre] step 14800 loss 0.547 11726s
+[big2_pre] step 15000 loss 0.545 11853s
+[big2_pre] step 15200 loss 0.510 11991s
+[big2_pre] step 15400 loss 0.499 12167s
+[big2_pre] step 15600 loss 0.551 12361s
+[big2_pre] step 15800 loss 0.513 12496s
+[big2_pre] step 16000 loss 0.530 12662s
+[big2_pre] step 16200 loss 0.543 12833s
+[big2_pre] step 16400 loss 0.536 12967s
+[big2_pre] step 16600 loss 0.559 13108s
+[big2_pre] step 16800 loss 0.511 13263s
+[big2_pre] step 17000 loss 0.515 13395s
+[big2_pre] step 17200 loss 0.525 13567s
+[big2_pre] step 17400 loss 0.531 13742s
+[big2_pre] step 17600 loss 0.497 13890s
+[big2_pre] step 17800 loss 0.561 14054s
+[big2_pre] step 18000 loss 0.519 14223s
+[big2_pre] step 18200 loss 0.495 14421s
+[big2_pre] step 18400 loss 0.520 14644s
+[big2_pre] step 18600 loss 0.536 14835s
+[big2_pre] step 18800 loss 0.477 15002s
+[big2_pre] step 19000 loss 0.528 15150s
+[big2_pre] step 19200 loss 0.498 15280s
+[big2_pre] step 19400 loss 0.527 15436s
+[big2_pre] step 19600 loss 0.491 15632s
+[big2_pre] step 19800 loss 0.508 15774s
+[big2_pre] TRAIN_DONE
+[big2_ft] reads usable 46220 of 46250, steps 20000, NMAX 4, jitter 0, threads 24
+[big2_ft] width 2, parameters 2477510, windows 225000
+[big2_ft] load /home/sgomathi/rawsamble_work/multiread/big2/x4_pre.pt: <All keys matched successfully>
+[big2_ft] step 0 loss 1.187 1s
+[big2_ft] step 200 loss 0.888 175s
+[big2_ft] step 400 loss 0.881 329s
+[big2_ft] step 600 loss 0.858 490s
+[big2_ft] step 800 loss 0.898 654s
+[big2_ft] step 1000 loss 0.670 833s
+[big2_ft] step 1200 loss 0.738 1004s
+[big2_ft] step 1400 loss 0.814 1173s
+[big2_ft] step 1600 loss 0.812 1334s
+[big2_ft] step 1800 loss 0.745 1485s
+[big2_ft] step 2000 loss 0.764 1636s
+[big2_ft] step 2200 loss 0.772 1800s
+[big2_ft] step 2400 loss 0.718 1950s
+[big2_ft] step 2600 loss 0.738 2105s
+[big2_ft] step 2800 loss 0.524 2263s
+[big2_ft] step 3000 loss 0.556 2410s
+[big2_ft] step 3200 loss 0.508 2575s
+[big2_ft] step 3400 loss 0.553 2738s
+[big2_ft] step 3600 loss 0.503 2893s
+[big2_ft] step 3800 loss 0.500 3049s
+[big2_ft] step 4000 loss 0.498 3214s
+[big2_ft] step 4200 loss 0.500 3363s
+[big2_ft] step 4400 loss 0.478 3513s
+[big2_ft] step 4600 loss 0.500 3668s
+[big2_ft] step 4800 loss 0.469 3820s
+[big2_ft] step 5000 loss 0.482 3971s
+[big2_ft] step 5200 loss 0.437 4122s
+[big2_ft] step 5400 loss 0.482 4276s
+[big2_ft] step 5600 loss 0.480 4426s
+[big2_ft] step 5800 loss 0.508 4576s
+[big2_ft] step 6000 loss 0.468 4726s
+[big2_ft] step 6200 loss 0.468 4874s
+[big2_ft] step 6400 loss 0.432 5025s
+[big2_ft] step 6600 loss 0.436 5175s
+[big2_ft] step 6800 loss 0.454 5357s
+[big2_ft] step 7000 loss 0.454 5507s
+[big2_ft] step 7200 loss 0.476 5657s
+[big2_ft] step 7400 loss 0.470 5812s
+[big2_ft] step 7600 loss 0.470 5961s
+[big2_ft] step 7800 loss 0.479 6108s
+[big2_ft] TRAIN_DONE
+[big2_call_melb2] reads usable 46220 of 46250, steps 20000, NMAX 4, jitter 0, threads 4
+[big2_call_melb2] seeder bank 1476620 windows from 46250 reads (0s)
+[big2_call_melb2] seeder search 0/200 1s
+[big2_call_melb2] seeder search 50/200 35s
+[big2_call_kpc2] reads usable 22930 of 22935, steps 20000, NMAX 4, jitter 0, threads 4
+[big2_call_kpc2] seeder bank 7007100 windows from 31422 reads (2s)
+[big2_call_kpc2] seeder search 0/150 20s
+[big2_call_melb2] seeder search 100/200 76s
+[big2_call_melb2] seeder search 150/200 111s
+[big2_call_melb2] read 0/200 windows 84 9s stack_old: 90.6% x4: 90.7% x4pre_1read: 86.0% x4ft_1read: 86.0% x4ft_4reads: 88.8% dorado_fast: 94.6%
+[big2_call_kpc2] seeder search 50/150 348s
+[big2_call_melb2] read 20/200 windows 2475 245s stack_old: 88.2% x4: 88.0% x4pre_1read: 83.5% x4ft_1read: 83.8% x4ft_4reads: 86.6% dorado_fast: 93.5%
+[big2_call_melb2] read 40/200 windows 4161 416s stack_old: 87.8% x4: 87.6% x4pre_1read: 83.2% x4ft_1read: 83.4% x4ft_4reads: 86.2% dorado_fast: 93.1%
+[big2_call_melb2] read 60/200 windows 7174 724s stack_old: 88.1% x4: 87.9% x4pre_1read: 83.3% x4ft_1read: 83.5% x4ft_4reads: 86.4% dorado_fast: 93.4%
+[big2_call_kpc2] seeder search 100/150 895s
+[big2_call_melb2] read 80/200 windows 9267 930s stack_old: 88.0% x4: 87.8% x4pre_1read: 83.3% x4ft_1read: 83.5% x4ft_4reads: 86.3% dorado_fast: 93.2%
+[big2_call_melb2] read 100/200 windows 11057 1106s stack_old: 88.0% x4: 87.8% x4pre_1read: 83.2% x4ft_1read: 83.4% x4ft_4reads: 86.4% dorado_fast: 93.2%
+[big2_call_kpc2] read 0/150 windows 554 53s stack_old: 86.1% x4: 88.4% x4pre_1read: 83.6% x4ft_1read: 83.7% x4ft_4reads: 87.1% dorado_fast: 92.3%
+[big2_call_melb2] read 120/200 windows 12780 1258s stack_old: 88.0% x4: 87.8% x4pre_1read: 83.2% x4ft_1read: 83.4% x4ft_4reads: 86.3% dorado_fast: 93.2%
+[big2_call_melb2] read 140/200 windows 14721 1419s stack_old: 88.0% x4: 87.8% x4pre_1read: 83.2% x4ft_1read: 83.4% x4ft_4reads: 86.3% dorado_fast: 93.3%
+[big2_call_kpc2] read 20/150 windows 3609 343s stack_old: 87.0% x4: 89.0% x4pre_1read: 83.3% x4ft_1read: 83.3% x4ft_4reads: 87.6% dorado_fast: 91.7%
+[big2_call_melb2] read 160/200 windows 16979 1603s stack_old: 88.0% x4: 87.8% x4pre_1read: 83.3% x4ft_1read: 83.4% x4ft_4reads: 86.3% dorado_fast: 93.4%
+[big2_call_melb2] read 180/200 windows 19162 1783s stack_old: 88.0% x4: 87.7% x4pre_1read: 83.2% x4ft_1read: 83.4% x4ft_4reads: 86.3% dorado_fast: 93.3%
+[big2_call_kpc2] read 40/150 windows 7362 701s stack_old: 86.9% x4: 88.9% x4pre_1read: 82.8% x4ft_1read: 82.7% x4ft_4reads: 87.4% dorado_fast: 90.6%
+[big2_call_melb2] FINAL 200 reads, 21929 windows, mean partners used per window 2.42, share of windows with 0 / 3 partners 5% / 65%
+[big2_call_melb2] stack_old: pooled accuracy 87.85% (bases 1072733), per-read mean 87.67%, median 88.14%, reads 200
+[big2_call_melb2] x4: pooled accuracy 87.65% (bases 1072733), per-read mean 87.49%, median 87.97%, reads 200
+[big2_call_melb2] x4pre_1read: pooled accuracy 82.91% (bases 1072733), per-read mean 83.06%, median 83.55%, reads 200
+[big2_call_melb2] x4ft_1read: pooled accuracy 83.09% (bases 1072733), per-read mean 83.23%, median 83.79%, reads 200
+[big2_call_melb2] x4ft_4reads: pooled accuracy 86.15% (bases 1072733), per-read mean 86.05%, median 86.65%, reads 200
+[big2_call_melb2] dorado_fast: pooled accuracy 92.94% (bases 1072733), per-read mean 93.21%, median 93.65%, reads 200
+[big2_call_kpc2] read 60/150 windows 14756 1340s stack_old: 87.1% x4: 89.1% x4pre_1read: 83.1% x4ft_1read: 83.2% x4ft_4reads: 87.6% dorado_fast: 91.7%
+[big2_call_kpc2] read 80/150 windows 20436 1824s stack_old: 86.9% x4: 89.0% x4pre_1read: 82.8% x4ft_1read: 82.8% x4ft_4reads: 87.5% dorado_fast: 90.8%
+[big2_call_kpc2] read 100/150 windows 29827 2620s stack_old: 86.8% x4: 88.9% x4pre_1read: 82.8% x4ft_1read: 82.8% x4ft_4reads: 87.4% dorado_fast: 90.6%
+[probe_melb2] reads usable 46220 of 46250, steps 20000, NMAX 4, jitter 0, threads 2
+[probe_melb2] seeder bank 1476620 windows from 46250 reads (0s)
+[probe_melb2] seeder search 0/4 1s
+[probe_melb2] read 0/4 windows 84 7s base: 90.6% single: 85.3% two: 89.9% wrong_partners: 85.3% const_cost: 90.0% worst3: 89.4% dorado_fast: 94.6%
+[probe_melb2] FINAL 410 windows
+[probe_melb2] base: pooled accuracy 89.00% (ref bases 21425)
+[probe_melb2] single: pooled accuracy 83.67% (ref bases 21425)
+[probe_melb2] two: pooled accuracy 88.38% (ref bases 21425)
+[probe_melb2] wrong_partners: pooled accuracy 63.36% (ref bases 21425)
+[probe_melb2] const_cost: pooled accuracy 87.93% (ref bases 21425)
+[probe_melb2] worst3: pooled accuracy 87.79% (ref bases 21425)
+[probe_melb2] dorado_fast: pooled accuracy 94.07% (ref bases 21425)
+[probe_melb2] ERRORS per reference base by homopolymer class (run length 1 / 2 / 3-4 / 5+): substitution, deletion, insertion rates in %
+[probe_melb2] base: bases [11899, 6224, 2888, 414] | sub 5.0 3.1 2.4 3.1 | del 3.9 4.0 6.7 9.4 | ins 3.2 2.0 1.3 0.5
+[probe_melb2] single: bases [11899, 6224, 2888, 414] | sub 6.9 5.2 3.9 3.9 | del 6.3 6.2 8.5 12.8 | ins 4.6 2.8 2.0 1.7
+[probe_melb2] dorado_fast: bases [11899, 6224, 2888, 414] | sub 2.7 1.8 2.1 1.4 | del 2.0 2.1 3.3 6.8 | ins 1.5 1.0 0.7 1.9
+[probe_melb2] WINDOW accuracy by number of partners used (windows, base model %, single-read model %, gain)
+[probe_melb2]   partners=0: windows 15, base 83.6, single 83.6, gain +0.0
+[probe_melb2]   partners=1: windows 36, base 83.8, single 80.3, gain +3.5
+[probe_melb2]   partners=2: windows 26, base 84.1, single 80.5, gain +3.6
+[probe_melb2]   partners=3: windows 332, base 87.7, single 82.1, gain +5.6
+[probe_melb2] WINDOW accuracy for 3-partner windows by mean DTW cost quartile (cost range, base %, single %, gain)
+[probe_melb2]   cost 0.250-0.315: windows 83, base 89.3, single 82.1, gain +7.2
+[probe_melb2]   cost 0.315-0.344: windows 83, base 89.6, single 82.9, gain +6.7
+[probe_melb2]   cost 0.344-0.384: windows 83, base 87.5, single 81.1, gain +6.3
+[probe_melb2]   cost 0.384-0.808: windows 83, base 84.5, single 82.2, gain +2.3
+[big2_call_kpc2] read 120/150 windows 36046 3152s stack_old: 86.8% x4: 88.9% x4pre_1read: 82.8% x4ft_1read: 82.8% x4ft_4reads: 87.4% dorado_fast: 90.6%
+[big2_call_kpc2] read 140/150 windows 41119 3583s stack_old: 86.8% x4: 88.9% x4pre_1read: 82.9% x4ft_1read: 82.9% x4ft_4reads: 87.4% dorado_fast: 90.8%
+[big2_call_kpc2] FINAL 150 reads, 43514 windows, mean partners used per window 2.97, share of windows with 0 / 3 partners 1% / 98%
+[big2_call_kpc2] stack_old: pooled accuracy 86.83% (bases 2111019), per-read mean 86.64%, median 87.22%, reads 150
+[big2_call_kpc2] x4: pooled accuracy 88.95% (bases 2111019), per-read mean 88.70%, median 89.19%, reads 150
+[big2_call_kpc2] x4pre_1read: pooled accuracy 82.88% (bases 2111019), per-read mean 82.67%, median 83.32%, reads 150
+[big2_call_kpc2] x4ft_1read: pooled accuracy 82.89% (bases 2111019), per-read mean 82.68%, median 83.30%, reads 150
+[big2_call_kpc2] x4ft_4reads: pooled accuracy 87.41% (bases 2111019), per-read mean 87.22%, median 87.48%, reads 150
+[big2_call_kpc2] dorado_fast: pooled accuracy 90.86% (bases 2111019), per-read mean 90.94%, median 92.51%, reads 150
+[probe_melb2] reads usable 46220 of 46250, steps 20000, NMAX 4, jitter 0, threads 8
+[probe_melb2] seeder bank 1476620 windows from 46250 reads (0s)
+[probe_melb2] seeder search 0/200 0s
+[probe_melb2] seeder search 50/200 22s
+[probe_melb2] seeder search 100/200 44s
+[probe_melb2] seeder search 150/200 64s
+[probe_melb2] read 0/200 windows 84 7s base: 90.6% single: 85.3% two: 89.9% wrong_partners: 85.3% const_cost: 90.0% worst3: 89.4% dorado_fast: 94.6%
+[probe_melb2] read 20/200 windows 2475 189s base: 88.2% single: 83.3% two: 87.8% wrong_partners: 63.9% const_cost: 87.2% worst3: 87.5% dorado_fast: 93.5%
+[probe_melb2] read 40/200 windows 4161 323s base: 87.8% single: 82.9% two: 87.4% wrong_partners: 62.8% const_cost: 86.7% worst3: 86.9% dorado_fast: 93.1%
+[probe_melb2] read 60/200 windows 7174 565s base: 88.1% single: 83.0% two: 87.6% wrong_partners: 61.7% const_cost: 87.0% worst3: 87.0% dorado_fast: 93.4%
+[probe_melb2] read 80/200 windows 9267 728s base: 88.0% single: 83.0% two: 87.5% wrong_partners: 63.4% const_cost: 86.9% worst3: 86.9% dorado_fast: 93.2%
+[probe_melb2] read 100/200 windows 11057 871s base: 88.0% single: 83.0% two: 87.5% wrong_partners: 63.2% const_cost: 87.0% worst3: 87.0% dorado_fast: 93.2%
+[probe_melb2] read 120/200 windows 12780 1005s base: 88.0% single: 82.9% two: 87.5% wrong_partners: 63.5% const_cost: 86.9% worst3: 86.9% dorado_fast: 93.2%
+[probe_melb2] read 140/200 windows 14721 1158s base: 88.0% single: 83.0% two: 87.5% wrong_partners: 63.7% const_cost: 86.9% worst3: 87.0% dorado_fast: 93.3%
+[probe_melb2] read 160/200 windows 16979 1335s base: 88.0% single: 83.0% two: 87.5% wrong_partners: 63.9% const_cost: 87.0% worst3: 87.0% dorado_fast: 93.4%
+[probe_melb2] read 180/200 windows 19162 1504s base: 88.0% single: 82.9% two: 87.5% wrong_partners: 64.2% const_cost: 86.9% worst3: 87.0% dorado_fast: 93.3%
+[probe_melb2] FINAL 21929 windows
+[probe_melb2] base: pooled accuracy 87.85% (ref bases 1072733)
+[probe_melb2] single: pooled accuracy 82.64% (ref bases 1072733)
+[probe_melb2] two: pooled accuracy 87.37% (ref bases 1072733)
+[probe_melb2] wrong_partners: pooled accuracy 63.67% (ref bases 1072733)
+[probe_melb2] const_cost: pooled accuracy 86.76% (ref bases 1072733)
+[probe_melb2] worst3: pooled accuracy 86.91% (ref bases 1072733)
+[probe_melb2] dorado_fast: pooled accuracy 92.94% (ref bases 1072733)
+[probe_melb2] ERRORS per reference base by homopolymer class (run length 1 / 2 / 3-4 / 5+): substitution, deletion, insertion rates in %
+[probe_melb2] base: bases [587287, 311914, 151249, 22283] | sub 5.6 3.5 3.0 2.6 | del 4.0 4.4 7.3 9.5 | ins 3.7 2.3 1.6 0.9
+[probe_melb2] single: bases [587287, 311914, 151249, 22283] | sub 7.5 5.4 4.7 4.7 | del 6.2 6.5 9.4 13.2 | ins 5.0 3.4 2.3 1.3
+[probe_melb2] dorado_fast: bases [587287, 311914, 151249, 22283] | sub 3.2 2.4 2.2 1.9 | del 2.2 2.4 3.6 6.2 | ins 2.1 1.4 1.1 0.9
+[probe_melb2] WINDOW accuracy by number of partners used (windows, base model %, single-read model %, gain)
+[probe_melb2]   partners=0: windows 1157, base 80.7, single 80.7, gain +0.0
+[probe_melb2]   partners=1: windows 2622, base 83.5, single 80.7, gain +2.9
+[probe_melb2]   partners=2: windows 3918, base 85.3, single 80.7, gain +4.5
+[probe_melb2]   partners=3: windows 14075, base 86.9, single 80.8, gain +6.1
+[probe_melb2] WINDOW accuracy for 3-partner windows by mean DTW cost quartile (cost range, base %, single %, gain)
+[probe_melb2]   cost 0.221-0.311: windows 3519, base 89.1, single 81.3, gain +7.8
+[probe_melb2]   cost 0.311-0.348: windows 3519, base 88.5, single 81.0, gain +7.5
+[probe_melb2]   cost 0.348-0.402: windows 3519, base 86.6, single 80.4, gain +6.2
+[probe_melb2]   cost 0.402-1.740: windows 3519, base 83.2, single 80.4, gain +2.8
+[speed] reads usable 46220 of 46250, steps 20000, NMAX 4, jitter 0, threads 4
+[speed] seeder bank 1476620 windows from 46250 reads (0s)
+[speed] seeder search 0/6 1s
+[speed] read 0/6 windows 84 bases 4456
+[speed] FINAL 705 windows, 36178 reference bases (0.036 Mb), threads 4
+[speed] seconds per Mb (single process, 4 torch threads for the network):
+[speed]   seeder (embed + search for the 200 reads, bank already built): 4.7 s total, 131.2 s/Mb (covers all selected reads, including those skipped for <3 windows)
+[speed]   align8: 4.1 s total, 112.3 s/Mb
+[speed]   align3: 3.0 s total, 82.0 s/Mb
+[speed]   s1_step: 8.5 s total, 234.7 s/Mb
+[speed]   s1_batch: 1.6 s total, 43.8 s/Mb
+[speed]   x4_batch: 4.5 s total, 123.7 s/Mb
+[speed]   s1_single_batch: 1.2 s total, 33.5 s/Mb
+[speed]   x4_single_batch: 3.2 s total, 89.6 s/Mb
+[speed]   accuracy s1_align8: 88.29%
+[speed]   accuracy s1_align3: 87.82%
+[speed] reads usable 46220 of 46250, steps 20000, NMAX 4, jitter 0, threads 4
+[speed] seeder bank 1476620 windows from 46250 reads (0s)
+[speed] seeder search 0/200 1s
+[speed] seeder search 50/200 37s
+[speed] seeder search 100/200 74s
+[speed] seeder search 150/200 107s
+[speed] read 0/200 windows 84 bases 4456
+[speed] read 20/200 windows 2475 bases 125252
+[speed] read 40/200 windows 4161 bases 208080
+[speed] read 60/200 windows 7174 bases 351160
+[speed] read 80/200 windows 9267 bases 456470
+[speed] read 100/200 windows 11057 bases 546693
+[speed] read 120/200 windows 12780 bases 631046
+[speed] read 140/200 windows 14721 bases 723921
+[speed] read 160/200 windows 16979 bases 828179
+[speed] read 180/200 windows 19162 bases 938228
+[speed] FINAL 21929 windows, 1072733 reference bases (1.073 Mb), threads 4
+[speed] seconds per Mb (single process, 4 torch threads for the network):
+[speed]   seeder (embed + search for the selected reads, bank already built): 146.8 s total, 136.8 s/Mb (covers all selected reads, including those skipped for <3 windows)
+[speed]   align8: 132.8 s total, 123.8 s/Mb
+[speed]   align3: 93.2 s total, 86.8 s/Mb
+[speed]   s1_step: 271.0 s total, 252.6 s/Mb
+[speed]   s1_batch: 50.9 s total, 47.4 s/Mb
+[speed]   x4_batch: 146.4 s total, 136.4 s/Mb
+[speed]   s1_single_batch: 39.0 s total, 36.4 s/Mb
+[speed]   x4_single_batch: 107.9 s total, 100.6 s/Mb
+[speed]   accuracy s1_align8: 87.85%
+[speed]   accuracy s1_align3: 87.45%
+[probe2_melb2] reads usable 46220 of 46250, steps 20000, NMAX 4, jitter 0, threads 2
+[probe2_melb2] seeder bank 1476620 windows from 46250 reads (0s)
+[probe2_melb2] seeder search 0/6 1s
+[probe2_melb2] read 0/6 windows 84 3s base: 90.6% single: 85.3% dorado_fast: 94.6%
+[probe2_melb2] FINAL 705 windows
+[probe2_melb2] base: pooled accuracy 88.29% (ref bases 36178)
+[probe2_melb2] single: pooled accuracy 83.46% (ref bases 36178)
+[probe2_melb2] dorado_fast: pooled accuracy 93.81% (ref bases 36178)
+[probe2_melb2] ERRORS per reference base by homopolymer class (run length 1 / 2 / 3-4 / 5+): substitution, deletion, insertion rates in %
+[probe2_melb2] base: bases [20074, 10470, 4922, 712] | sub 5.2 3.2 2.8 2.5 | del 4.1 4.5 7.6 11.5 | ins 3.2 2.2 1.4 0.3
+[probe2_melb2] single: bases [20074, 10470, 4922, 712] | sub 6.9 5.1 4.3 3.8 | del 6.5 6.6 9.4 14.5 | ins 4.3 3.0 1.8 1.1
+[probe2_melb2] dorado_fast: bases [20074, 10470, 4922, 712] | sub 2.8 2.0 2.2 2.0 | del 2.2 2.2 3.5 5.5 | ins 1.5 1.0 0.8 1.4
+[probe2_melb2] SAME WINDOWS: 704 windows with all three calls. Pooled accuracy: stack 86.27, single 81.64, dorado fast 93.84
+[probe2_melb2] share of windows where stack has fewer or equal errors than dorado fast: 13.6%, strictly fewer: 8.7%
+[probe2_melb2] BY NUMBER OF PARTNERS: windows, stack, single, dorado fast, share stack<=dorado
+[probe2_melb2]   partners=0: 21, stack 82.5, single 82.5, dorado 93.9, stack<=dorado 5%
+[probe2_melb2]   partners=1: 104, stack 84.0, single 81.1, dorado 94.0, stack<=dorado 5%
+[probe2_melb2]   partners=2: 110, stack 85.7, single 81.7, dorado 94.4, stack<=dorado 8%
+[probe2_melb2]   partners=3: 469, stack 87.1, single 81.7, dorado 93.7, stack<=dorado 17%
+[probe2_melb2] 3-PARTNER WINDOWS BY MEAN DTW COST QUARTILE: windows, stack, single, dorado fast, share stack<=dorado
+[probe2_melb2]   cost 0.250-0.315: 118, stack 88.8, single 81.9, dorado 93.9, stack<=dorado 20%
+[probe2_melb2]   cost 0.315-0.346: 118, stack 89.7, single 83.1, dorado 94.9, stack<=dorado 19%
+[probe2_melb2]   cost 0.346-0.391: 118, stack 87.5, single 81.9, dorado 92.9, stack<=dorado 25%
+[probe2_melb2]   cost 0.391-0.808: 118, stack 82.5, single 80.0, dorado 92.9, stack<=dorado 5%
+[probe2_melb2] WINDOWS WHERE DORADO FAST IS WORST (top quartile of its error rate): stack 82.6, single 77.0, dorado 86.3
+[probe2_melb2] reads usable 46220 of 46250, steps 20000, NMAX 4, jitter 0, threads 8
+[probe2_melb2] seeder bank 1476620 windows from 46250 reads (0s)
+[probe2_melb2] seeder search 0/200 0s
+[probe2_melb2] seeder search 50/200 22s
+[probe2_melb2] seeder search 100/200 45s
+[probe2_melb2] seeder search 150/200 64s
+[probe2_melb2] read 0/200 windows 84 3s base: 90.6% single: 85.3% dorado_fast: 94.6%
+[probe2_melb2] read 20/200 windows 2475 77s base: 88.2% single: 83.3% dorado_fast: 93.5%
+[probe2_melb2] read 40/200 windows 4161 128s base: 87.8% single: 82.9% dorado_fast: 93.1%
+[probe2_melb2] read 60/200 windows 7174 221s base: 88.1% single: 83.0% dorado_fast: 93.4%
+[probe2_melb2] read 80/200 windows 9267 283s base: 88.0% single: 83.0% dorado_fast: 93.2%
+[probe2_melb2] read 100/200 windows 11057 337s base: 88.0% single: 83.0% dorado_fast: 93.2%
+[probe2_melb2] read 120/200 windows 12780 387s base: 88.0% single: 82.9% dorado_fast: 93.2%
+[probe2_melb2] read 140/200 windows 14721 443s base: 88.0% single: 83.0% dorado_fast: 93.3%
+[probe2_melb2] read 160/200 windows 16979 508s base: 88.0% single: 83.0% dorado_fast: 93.4%
+[probe2_melb2] read 180/200 windows 19162 573s base: 88.0% single: 82.9% dorado_fast: 93.3%
+[probe2_melb2] FINAL 21929 windows
+[probe2_melb2] base: pooled accuracy 87.85% (ref bases 1072733)
+[probe2_melb2] single: pooled accuracy 82.64% (ref bases 1072733)
+[probe2_melb2] dorado_fast: pooled accuracy 92.94% (ref bases 1072733)
+[probe2_melb2] ERRORS per reference base by homopolymer class (run length 1 / 2 / 3-4 / 5+): substitution, deletion, insertion rates in %
+[probe2_melb2] base: bases [587287, 311914, 151249, 22283] | sub 5.6 3.5 3.0 2.6 | del 4.0 4.4 7.3 9.5 | ins 3.7 2.3 1.6 0.9
+[probe2_melb2] single: bases [587287, 311914, 151249, 22283] | sub 7.5 5.4 4.7 4.7 | del 6.2 6.5 9.4 13.2 | ins 5.0 3.4 2.3 1.3
+[probe2_melb2] dorado_fast: bases [587287, 311914, 151249, 22283] | sub 3.2 2.4 2.2 1.9 | del 2.2 2.4 3.6 6.2 | ins 2.1 1.4 1.1 0.9
+[probe2_melb2] SAME WINDOWS: 21772 windows with all three calls. Pooled accuracy: stack 85.83, single 80.75, dorado fast 93.00
+[probe2_melb2] share of windows where stack has fewer or equal errors than dorado fast: 17.2%, strictly fewer: 11.2%
+[probe2_melb2] BY NUMBER OF PARTNERS: windows, stack, single, dorado fast, share stack<=dorado
+[probe2_melb2]   partners=0: 1157, stack 80.7, single 80.7, dorado 92.5, stack<=dorado 6%
+[probe2_melb2]   partners=1: 2622, stack 83.5, single 80.7, dorado 93.1, stack<=dorado 9%
+[probe2_melb2]   partners=2: 3918, stack 85.3, single 80.7, dorado 93.2, stack<=dorado 14%
+[probe2_melb2]   partners=3: 14075, stack 86.9, single 80.8, dorado 93.0, stack<=dorado 21%
+[probe2_melb2] 3-PARTNER WINDOWS BY MEAN DTW COST QUARTILE: windows, stack, single, dorado fast, share stack<=dorado
+[probe2_melb2]   cost 0.221-0.311: 3519, stack 89.1, single 81.3, dorado 93.7, stack<=dorado 26%
+[probe2_melb2]   cost 0.311-0.348: 3519, stack 88.5, single 81.0, dorado 93.1, stack<=dorado 26%
+[probe2_melb2]   cost 0.348-0.402: 3519, stack 86.6, single 80.4, dorado 92.4, stack<=dorado 21%
+[probe2_melb2]   cost 0.402-1.740: 3519, stack 83.2, single 80.4, dorado 92.8, stack<=dorado 9%
+[probe2_melb2] WINDOWS WHERE DORADO FAST IS WORST (top quartile of its error rate): stack 82.3, single 75.9, dorado 84.3

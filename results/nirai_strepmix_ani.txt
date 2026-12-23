@@ -1,0 +1,12 @@
+ANI between the two genomes of the close-pair mix (2026-12-12, fastANI + mash, default settings)
+  S. pyogenes RDH275 (CP149486.1, 1,793,507 bp)  vs  S. dysgalactiae subsp. equisimilis MMC234 (CP149485.1, 2,204,985 bp)
+  fastANI (query pyogenes, ref dysgalactiae): ANI 89.70%, 440 of 597 fragments mapped (73.7%)
+  fastANI (query dysgalactiae, ref pyogenes): ANI 89.68%, 438 of 734 fragments mapped (59.7%)
+  mash distance 0.0812 (about 91.9% identity), 100 of 1000 shared hashes
+Note: fastANI is least reliable below about 80% and counts only the aligned fragments; this is genome-level identity, not read-level. No comparison to S. pneumoniae vs S. mitis/oralis was computed.
+
+All three pairs (fastANI, default settings, same day; references from NCBI assemblies, KPC2 from the NanoVarBench reference):
+  pair                                                   fastANI   fragments mapped   mash distance
+  S. pyogenes RDH275 vs S. dysgalactiae MMC234           89.70%    440 of 597         0.081
+  K. pneumoniae KPC2 vs K. variicola AJ292               94.79%    1566 of 1886       0.049
+  Salmonella enterica ATCC 10708 vs E. coli ATCC 25922   82.12%    911 of 1600        0.192

@@ -1,0 +1,7 @@
+Run-once encoder (frozen v4 conv stack run once per read, windows every 480 samples) vs v4 (one run per 2000-sample window, stride 500). Same reads, same rule (S>=1.0, crowd filter ON, 40-match cap), 7 Dec 2026, single runs.
+Yeast 30,000 reads (nuclear): precision 86.4% vs 86.4%; recall 500-1k/1-2k/2-4k/4k+ 2/10/20/29 vs 1/8/18/29.
+KPC2 44x triage D=5: bases saved 48.8% vs 49.4%, indel F1 90.12 vs 89.78 (first-come 88.54); D=10: 29.8% vs 30.2%, 92.16 vs 92.79 (first-come 91.25); SNP F1 99.97 both.
+Human chr20 REAL (HG002, 25,492 reads): precision 70.2% vs 72.2% (-2.0), reported pairs 1,837 vs 1,691, recall 1/15/56/86 vs 1/10/50/85.
+Human chr20 SIMULATED layout: precision 40.6% vs 41.1% (-0.5), reported 6,050 vs 5,865, recall 42/71/93/99 vs 42/69/89/99.
+Pre-set limits: precision within 1 point, recall within 2 points, bases saved within 2 points, indel F1 within ~1.5. Result: all met EXCEPT precision on real human (-2.0, with recall up to +6). A matched-precision comparison and a stride-normalised score (S x 480/500) were NOT run.
+Encoder speed 3.4x on 300 KPC2 reads (nirai_trunk_once_test.txt). End-to-end time and RAPL energy: unit timingchain, signal_poc/timing/timing.txt.

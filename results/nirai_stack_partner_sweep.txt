@@ -1,0 +1,9 @@
+bank done
+targets 40 median partners 7.0
+3 partners (default): pooled identity 85.85%, per-read mean 85.97%, mapped 40/40, 14 s (0.204 M samples/s)
+3 lowest-cost of 8 aligned: pooled identity 86.43%, per-read mean 86.52%, mapped 40/40, 18 s (0.161 M samples/s)
+5 partners: pooled identity 86.69%, per-read mean 86.83%, mapped 40/40, 19 s (0.157 M samples/s)
+8 partners: pooled identity 86.90%, per-read mean 87.05%, mapped 40/40, 21 s (0.137 M samples/s)
+no partners: pooled identity 80.09%, per-read mean 80.15%, mapped 40/40, 6 s (0.494 M samples/s)
+PSDONE
+PSEND
