@@ -1,0 +1,8 @@
+Does merging help variant calling? KPC2, 31,422-read stream (44x), triage D=5, 21,297 kept reads, merge with up to 8 kept partners (release code), minimap2 + bcftools, NanoVarBench truth. 2026-12-23, one run. q20 = every base given quality 20 (merged reads have no qualities; fast_q20 and hac_q20 are the matching controls).
+hac               21.1x | SNP P  99.99 R  99.96 F1  99.98 | indel P  92.99 R  86.90 F1  89.85
+hac_merge_q20     21.2x | SNP P  99.99 R  99.92 F1  99.96 | indel P  85.96 R  91.07 F1  88.44
+fast_merge_q20    20.7x | SNP P  99.02 R  97.56 F1  98.28 | indel P   7.16 R  34.52 F1  11.86
+hac_q20           21.1x | SNP P 100.00 R  99.92 F1  99.96 | indel P  93.08 R  88.10 F1  90.52
+fast              20.5x | SNP P  99.77 R  97.51 F1  98.63 | indel P  68.00 R  10.12 F1  17.62
+fast_q20          20.5x | SNP P  99.72 R  96.84 F1  98.26 | indel P  87.50 R   8.33 F1  15.22
+Reading: NO benefit. Merged reads share partners' errors, so a caller sees the same mistake in many reads: indel precision falls (fast 87.5 -> 7.2, hac 93.1 -> 86.0 against the q20 controls). hac recall rises 88.1 -> 91.1 but F1 drops 90.5 -> 88.4 (random draws of reads varied by ~2 points in the index test, so the hac F1 drop is small; the fast result is clear). Use the original calls for variant calling.

@@ -1,0 +1,21 @@
+Assembly of merged vs unmerged reads, KPC2, D=5 triage, same 21,297 reads (~21x) in every arm, 2026-12-23 (scripts/merge_assembly.py)
+Flye, one run per arm; compared with the true genome (chromosome + 3 plasmids). Errors counted only where contigs align to it.
+Result: every arm gives a closed chromosome and covers ~100% of the genome. Merging does not improve contiguity, and the fast+merge
+assembly has about 2x the errors of the fast assembly. One racon round with the ORIGINAL fast reads brings fast+merge back to about the
+fast level, not beyond. hac and hac+merge are both near perfect. Extra contigs at 3-8x depth exist in all arms; origin not checked.
+
+reference 5.66 Mb
+fast nano-raw                      contigs  16 total  6.18 Mb N50  5.40 Mb blocks   7 | covered 100.00% | per 100 kb: wrong letters    68.9, indels   105.5 | QV  27.5 |   100 s
+  + racon with original fast       contigs  16 total  6.18 Mb N50  5.40 Mb blocks   7 | covered  99.99% | per 100 kb: wrong letters    44.9, indels   112.2 | QV  27.8 |    11 s
+fast_merge nano-raw                contigs  23 total  6.70 Mb N50  5.39 Mb blocks  14 | covered 100.00% | per 100 kb: wrong letters   189.9, indels   174.3 | QV  24.3 |   106 s
+  + racon with original fast       contigs  23 total  6.69 Mb N50  5.39 Mb blocks  14 | covered 100.00% | per 100 kb: wrong letters    63.3, indels   136.0 | QV  26.8 |    11 s
+hac nano-raw                       contigs  18 total  6.32 Mb N50  5.40 Mb blocks   9 | covered 100.00% | per 100 kb: wrong letters     0.1, indels     0.5 | QV  52.6 |   110 s
+hac_merge nano-raw                 contigs  23 total  6.65 Mb N50  5.40 Mb blocks   9 | covered 100.00% | per 100 kb: wrong letters     0.5, indels     1.6 | QV  46.9 |   116 s
+fast nano-hq                       contigs  11 total  5.91 Mb N50  5.40 Mb blocks   8 | covered 100.00% | per 100 kb: wrong letters    68.4, indels   105.5 | QV  27.5 |    92 s
+  + racon with original fast       contigs  11 total  5.90 Mb N50  5.40 Mb blocks   8 | covered 100.00% | per 100 kb: wrong letters    43.7, indels   112.2 | QV  27.9 |    11 s
+fast_merge nano-hq                 contigs  13 total  6.17 Mb N50  5.39 Mb blocks   8 | covered 100.00% | per 100 kb: wrong letters   181.3, indels   161.7 | QV  24.6 |    78 s
+  + racon with original fast       contigs  13 total  6.17 Mb N50  5.39 Mb blocks   8 | covered 100.00% | per 100 kb: wrong letters    46.6, indels   116.6 | QV  27.7 |    11 s
+hac nano-hq                        contigs  13 total  6.22 Mb N50  5.40 Mb blocks   9 | covered 100.00% | per 100 kb: wrong letters     0.6, indels     0.9 | QV  48.0 |    71 s
+hac_merge nano-hq                  contigs  13 total  6.19 Mb N50  5.40 Mb blocks   8 | covered 100.00% | per 100 kb: wrong letters     0.4, indels     1.5 | QV  47.2 |    72 s
+ASMEND
+EXIT 0
