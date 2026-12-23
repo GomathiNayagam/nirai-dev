@@ -1,0 +1,12 @@
+Genes and resistance genes in KPC2 assemblies (D=5 triaged reads, Flye --nano-hq; polished = 1 racon round with original fast reads), 2026-12-23.
+Genes: prodigal on the true genome (5,281, >= 150 bases) mapped to each assembly; the method itself tops out at 98.2% (repeated/short genes). AMR: AMRFinderPlus 4.0.19, database 2025-07-16.1, 14 AMR genes + 2 point mutations in the truth. One genome, one assembly per arm.
+AMR genes whole/broken/missing, mutations: fast 6/6/2, 0; fast polished 9/4/1, 2; fast+merge 4/7/3, 0; fast+merge polished 9/3/2, 0; hac 14/0/0, 2; hac+merge 14/0/0, 2.
+
+5281 genes in the true genome
+truth                  found 5187 (98.2%) | reading frame intact 5187 (98.2%) | letter-perfect 5187 (98.2%)
+fast                   found 5179 (98.1%) | reading frame intact 2536 (48.0%) | letter-perfect 1752 (33.2%)
+fast_polished          found 5177 (98.0%) | reading frame intact 2334 (44.2%) | letter-perfect 1847 (35.0%)
+fast_merge             found 5173 (98.0%) | reading frame intact 1768 (33.5%) | letter-perfect 829 (15.7%)
+fast_merge_polished    found 5177 (98.0%) | reading frame intact 2240 (42.4%) | letter-perfect 1775 (33.6%)
+hac                    found 5186 (98.2%) | reading frame intact 5175 (98.0%) | letter-perfect 5174 (98.0%)
+hac_merge              found 5185 (98.2%) | reading frame intact 5150 (97.5%) | letter-perfect 5130 (97.1%)

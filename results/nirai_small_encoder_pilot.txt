@@ -1,0 +1,26 @@
+Small seeder encoder pilot, 2026-12-23. Half-width student (153,648 parameters, v4 has 333,472) distilled from the frozen v4 vectors, 15,000 steps, 31 min CPU; trained on Salmonella, Listeria, C. jejuni, M. tuberculosis, E. coli, Vibrio, human; never on KPC2, K. variicola, S. dysgalactiae, S. aureus.
+Rules (set before): encoder >= 2x faster; precision within 1 point; recall within 2 points of v4 per read-length bin; bases saved within 2 points; indel F1 within 1.5.
+VERDICT: all pass on KPC2. On strep the 2-5 kb recall bin is 2.4 points lower (limit 2.0), so the pilot misses one rule by 0.4 and v4 stays the default. On course for a longer training run.
+
+step 14999 cosine 0.974 sim-mse 0.0021 | val (S. aureus) cosine mean 0.987, lowest 5% 0.979 | 1840 s
+TRAINDONE
+31422 of 31422 reads embedded in 339 s; KPC2 cosine to v4: 0.989
+v4: whole encoder step 28.7 ms/read (mean 99k samples)
+student: whole encoder step 13.5 ms/read (mean 99k samples)
+v4: whole encoder step 28.6 ms/read (mean 99k samples)
+student: whole encoder step 13.3 ms/read (mean 99k samples)
+IndexHNSWSQ 100 128
+student      search 4.7 + add 18.9 = 23.6 ms/read (last 1000 reads 25.3); loop 885 s; reads chosen 68.6%, samples kept 50.7%; peak RSS 3.9 GB; chunks 7007100
+31422 reads, 21891 with a chromosome alignment; truth = same-strand reference overlap >= 500 bases with a read of an earlier block
+release      reported 233485, true 98.7%; found of all true overlaps 54.7% (query <1 kb/1-2/2-5/5+: 0.8/8.2/40.0/64.6); same decision as release 100.0%
+student      reported 228802, true 98.7%; found of all true overlaps 53.6% (query <1 kb/1-2/2-5/5+: 0.7/7.4/38.2/63.6); same decision as release 97.2%
+all           270.7 Mb   44.6x  >=10x 100.0%  SNP F1  99.97  indel F1  92.41
+release       135.8 Mb   21.0x  >=10x 100.0%  SNP F1  99.97  indel F1  89.44
+student       135.4 Mb   21.0x  >=10x 100.0%  SNP F1  99.98  indel F1  89.91
+random1       135.8 Mb   22.3x  >=10x  99.6%  SNP F1  99.97  indel F1  88.34
+random2       135.8 Mb   22.3x  >=10x  99.0%  SNP F1  99.97  indel F1  86.34
+random3       135.8 Mb   22.4x  >=10x  99.6%  SNP F1  99.97  indel F1  88.40
+10000 reads, 9367 placed
+v4       reported 16587, true 93.7%; found 35.7% (<1/1-2/2-5/5+ kb: 1.5/15.9/40.5/49.9); samples saved 9.5%; same decision as v4 100.0%; 188 s
+student  reported 15799, true 93.7%; found 34.0% (<1/1-2/2-5/5+ kb: 1.3/14.4/38.1/48.2); samples saved 9.3%; same decision as v4 99.1%; 149 s
+EXIT 0
