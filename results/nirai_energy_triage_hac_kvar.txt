@@ -1,0 +1,23 @@
+Energy and time: Nirai triage (D=5) + Dorado hac on the kept reads vs Dorado hac on all reads, 2026-12-23/24. MEASURED end to end, one run per arm.
+Data: first 20,000 reads (2,230 M samples) of the K. variicola AJ292 run in arrival order (SQK-NBD114-96); organism never used to train the seeder.
+Machine: Intel i7-14700 desktop, pinned to 4 physical P-cores (CPU 0,2,4,6), Dorado 2.1.2 --device cpu, hac v6.0.0; `nirai run --model hac --gate off --no-merge` (0.6.x, seeder v4, 8-bit index, all reads indexed). Energy = CPU package (RAPL, read every 5 s, idle included; idle 9.5 W); not memory, disk, screen.
+
+                       time       energy     energy above idle  peak memory
+hac on all             28,417 s   2,844.6 kJ   2,575 kJ         40.0 GB
+triage + hac           19,765 s   1,947.1 kJ   1,759 kJ         39.4 GB
+  of which triage       1,024 s      91 kJ
+SAVED                  30.4%      31.6%        31.7%
+
+Triage kept 14,739 reads (73.7%), 65.3% of the samples (34.7% saved); called bases 118.4 vs 183.3 Mb. Triage costs 3.6% of the time and 3.2% of the energy of hac on all.
+Machine check: same 200 reads with hac before / after: 272.6 / 273.4 s, 27.5 / 27.4 kJ; idle 9.5 / 9.5 W.
+Limits: one run per arm; desktop CPU, not a laptop or a GPU (with a faster basecaller triage takes a larger share of the time); hac needs ~37-40 GB of memory on this CPU; downstream accuracy was not tested on this read set. The saving depends on how often the same DNA was already read.
+
+{"tag": "idle", "rc": 0, "wall_s": 120.0, "kJ": 1.121, "W": 9.3, "cpu_s": 0, "peakGB": 0.0}
+{"tag": "hac_4cores", "rc": 0, "wall_s": 272.6, "kJ": 27.527, "W": 101.0, "cpu_s": 1077, "peakGB": 36.8}
+{"tag": "hac_4cores_1read", "rc": 0, "wall_s": 85.8, "kJ": 8.345, "W": 97.2, "cpu_s": 337, "peakGB": 29.7}
+{"tag": "hac_all", "rc": 0, "wall_s": 222.9, "kJ": 23.991, "W": 107.6, "cpu_s": 1172, "peakGB": 40.4}
+{"tag": "idle_before", "rc": 0, "wall_s": 120.0, "kJ": 1.139, "W": 9.5, "cpu_s": 0, "peakGB": 0.0}
+{"tag": "B_triage_hac", "rc": 0, "wall_s": 19765.1, "kJ": 1947.138, "W": 98.5, "cpu_s": 78781, "peakGB": 39.4}
+{"tag": "A_all_hac", "rc": 0, "wall_s": 28416.6, "kJ": 2844.597, "W": 100.1, "cpu_s": 113571, "peakGB": 40.0}
+{"tag": "hac_4cores_after", "rc": 0, "wall_s": 273.4, "kJ": 27.368, "W": 100.1, "cpu_s": 1080, "peakGB": 35.9}
+{"tag": "idle_after", "rc": 0, "wall_s": 120.0, "kJ": 1.136, "W": 9.5, "cpu_s": 0, "peakGB": 0.0}
