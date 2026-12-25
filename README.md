@@ -115,6 +115,21 @@ Open questions: fast-model accuracy at these depths (homopolymers, methylation c
 2. Signal-consensus proof of concept: event-level merge and alignment filter (running), then hac, then anchors from the real seeder instead of truth positions.
 3. If any merge variant beats the single read: write the learned multi-read basecaller as a funded aim (training data: move-table labels and references already exist for KPC2, melb2, HG002, yeast).
 
+### Research project (added 24 Dec 2026): voting with the raw signal to fix run-length errors
+
+**Problem.** Fast calls merged across overlapping reads still get the length of same-letter runs wrong (AAAA read as AAAAA). On KPC2 at D=10, voting with partners from both strands fixes most wrong letters in the assembly (48 -> 29 per 100 kb) but not the extra or missing ones (86 -> 123; hac 0.4). In a vote of all fast reads at each position, 71% of the mistakes left are in runs of four or more. Letters alone do not hold the answer there; the signal might.
+
+**Idea.** Keep the letter vote everywhere, and go back to the raw signal of the overlapping reads, from both strands, only at the doubtful spots.
+
+**First try: no gain.** We added up the Dorado fast network's own scores over the partners at each doubtful spot. Errors per 1,000 letters, letter vote -> with signal: 10.78 -> 10.90 (8 same-strand partners), 2.89 -> 2.94 (4 + 4 from both strands), 1.18 -> 2.07 (8 + 8). Likely reason, not tested: the scores come from the same network, so they repeat its mistakes. Limits: one genome, 101 reads, partners placed with the true genome, and our rebuilt decoder agrees with Dorado's letters at 95.9%.
+
+**What the project would do.**
+1. Train a small network for this one question: how long is this run, given the signal of several reads from both strands? Train on several organisms and test on organisms it has never seen; no reference and no setting per organism at run time.
+2. Compute it only at doubtful spots (about 30-40 per 1,000 letters in this test) and measure time and energy against hac.
+3. Judge it on assembly indels, genes with an intact reading frame and resistance genes, not only on accuracy per read.
+
+**Stop if** it does not clearly lower assembly indels against polished fast reads, or if it costs as much as hac. Needs the raw signal kept until merging is done. Until then, use triage + hac for assembly, variants and genes.
+
 ### Planned (added 30 Nov 2026): energy and time of the seeder against Dorado hac and sup
 
 Measured so far (`results/nirai_seeder_vs_dorado_melb2.txt`): on 4 cores and 8 GB, for 20,000 melb2 reads, Dorado **fast** needs 1,071 s and 39.9 kJ above idle; seeder v2 with search needs 558 s and 21.9 kJ (55% of fast). Triage skips 19 to 34% of bases, so against `fast` it is a net loss. Open: the same test with Dorado **hac** (and sup), same reads, same 4 cores, RAPL energy, seeder at stride 500 and 250. Dorado hac on CPU needs more than 38 GB of memory, so run it alone with a 50 GB cap. Net saving = share of basecalling skipped minus seeder cost as a share of basecalling cost. Also test GPU: encoder and gate on a GPU next to a GPU basecaller (no GPU on this machine yet; needs a cluster or cloud node).
