@@ -1,0 +1,41 @@
+Merge with partners from both strands (nirai 0.7.0), 2026-12-24. Partners = minimap2 all-vs-all of the called letters of the triage-kept reads; no reference used by the tool, truth genomes only for scoring.
+
+1. KPC2, 44x stream, triage D=10, 25,085 reads (scripts/merge_both_strands_kpc2_accuracy.py)
+15458 same reads; 13842 of them with 6+ partners voting
+fast                                      90.95% | reads with 6+ partners  91.13% | median read 91.98%
+same strand, seeder overlaps (old)        95.37% | reads with 6+ partners  95.57% | median read 95.58%
+same strand, partners from letters        96.84% | reads with 6+ partners  97.00% | median read 97.18%
+both strands, no relatedness filter       97.44% | reads with 6+ partners  97.60% | median read 97.77%
+RELEASE 0.7.0: fast + merge               97.34% | reads with 6+ partners  97.52% | median read 97.75%
+hac                                       97.32% | reads with 6+ partners  97.46% | median read 98.21%
+hac + merge, same strand (old)            99.18% | reads with 6+ partners  99.29% | median read 99.46%
+RELEASE 0.7.0: hac + merge                99.71% | reads with 6+ partners  99.79% | median read 99.88%
+
+2. Why it works: fast mistakes depend on the strand (scripts/merge_strand_error_check.py; partners placed with the true genome, 939 reads with 8+ partners per strand)
+read alone 91.03% | 8 same strand 98.86% | 8 opposite 99.26% | 4 + 4 99.68% | 8 + 8 99.87%. Where the same-strand vote is wrong, the opposite-strand vote is right in 97%.
+Vote of all reads at each position, errors per 100,000 letters: + strand 751, - strand 871, wrong on both 16, both strands voting together 81; 71% of those last are in runs of 4 or more of one letter.
+
+3. Assembly and genes, KPC2 D=10 (Flye --nano-hq; both strands = up to 16 partners, BEFORE the relatedness filter of 0.7.0; one run per arm)
+                          wrong letters, indels per 100 kb   reading frame intact   AMR genes whole of 14, mutations of 2
+fast                            48.4   85.6                       55.0%                   6, 0
+fast + merge, same strand      131.1  128.8                       41.2%                   7, 0
+fast + merge, both strands      29.2  123.1                       42.9%                   9, 0
+  polished with original fast   30.5   87.8                       51.9%                   9, 2
+fast, polished                  37.2   89.6                       52.9%                   9, 2
+hac                              0.1    0.4                       98.0%                  14, 2
+Reading: wrong letters are fixed, indels are not. Do not assemble merged reads.
+
+4. Strep mix, 10,000 reads (S. dysgalactiae + the rarer S. pyogenes, ~90% identical), kept reads (scripts/merge_both_strands_strep.py, _cutoff.py). HARM FOUND without a filter: 13.6% of S. pyogenes reads got worse by >0.5 points and 224 of 1,510 ended closer to the other species.
+Filter in 0.7.0: drop an overlap when minimap2's divergence is more than 0.70 x the sum of the two reads' mean error from base qualities.
+                         S. dysgalactiae (7,658)   S. pyogenes (1,510)   S. pyogenes worse by >0.5   S. pyogenes closer to the other species
+fast                          91.18                     91.81                     -                          1
+same strand (old)             93.94                     92.50                    0.33%                       4
+both, no filter               96.21                     93.32                   13.58%                     224
+both, cut 0.80                96.21                     94.50                    1.32%                     132
+both, cut 0.70 (release)      96.17                     94.61                    0.66%                      93
+both, cut 0.65                96.11                     94.52                    0.33%                      69
+both, cut 0.60                95.90                     94.14                    0.13%                      49
+hac calls (220 / 25 reads): S. dysgalactiae release 96.71 vs hac 97.42; S. pyogenes release 94.95 vs hac 97.85.
+The cutoff was chosen on this mix and is not yet checked on another one.
+
+5. Cost, KPC2 D=10, 25,085 reads, 4 physical cores, prototype code without the filter: same strand 297 s, 28.0 kJ; both strands 8 partners 470 s, 44.2 kJ; 16 partners 597 s, 56.3 kJ; peak 2.4 GB. The minimap2 search itself takes 17 s.
