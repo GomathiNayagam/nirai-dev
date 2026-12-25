@@ -1,0 +1,22 @@
+hac + merge vs sup, KPC2 D=10, 2026-12-24. Public hac = SRR28370696, public sup = SRR28370682 (NanoVarBench); 'hac (used so far)' = our own calls; merge = nirai 0.7.0, both strands. Truth genome used for scoring only.
+
+1. Per read (scripts/merge_vs_sup_accuracy.py). Partner groups are those of 'hac (used so far) + merge'
+14968 same reads
+fast                        90.95% | median read 92.03 | no error at all 0.0% of reads, >=99.9%: 0.0% | per 1,000 letters: wrong 41.12 extra 17.65 missing 31.73 | by partners 0 / <3 / 3-6 / 6+: 83.92 / 83.45 / 88.11 / 91.02
+fast + merge                97.40% | median read 97.80 | no error at all 0.0% of reads, >=99.9%: 0.0% | per 1,000 letters: wrong 4.76 extra 2.34 missing 18.92 | by partners 0 / <3 / 3-6 / 6+: 89.79 / 91.62 / 93.63 / 97.47
+hac (used so far)           97.32% | median read 98.25 | no error at all 0.6% of reads, >=99.9%: 0.7% | per 1,000 letters: wrong 12.21 extra 5.45 missing 9.11 | by partners 0 / <3 / 3-6 / 6+: 88.41 / 88.46 / 94.30 / 97.41
+hac (public)                96.36% | median read 97.31 | no error at all 0.2% of reads, >=99.9%: 0.2% | per 1,000 letters: wrong 16.08 extra 7.26 missing 13.04 | by partners 0 / <3 / 3-6 / 6+: 87.69 / 87.67 / 92.98 / 96.45
+sup (public)                97.88% | median read 98.72 | no error at all 1.4% of reads, >=99.9%: 1.7% | per 1,000 letters: wrong 9.82 extra 4.28 missing 7.12 | by partners 0 / <3 / 3-6 / 6+: 88.75 / 88.89 / 94.81 / 97.97
+hac (used so far) + merge   99.72% | median read 99.89 | no error at all 14.0% of reads, >=99.9%: 46.7% | per 1,000 letters: wrong 0.83 extra 0.31 missing 1.68 | by partners 0 / <3 / 3-6 / 6+: 88.41 / 89.48 / 97.02 / 99.82
+hac (public) + merge        99.49% | median read 99.70 | no error at all 3.8% of reads, >=99.9%: 10.3% | per 1,000 letters: wrong 0.95 extra 0.41 missing 3.77 | by partners 0 / <3 / 3-6 / 6+: 88.27 / 90.26 / 96.11 / 99.59
+sup (public) + merge        99.79% | median read 99.94 | no error at all 24.4% of reads, >=99.9%: 65.0% | per 1,000 letters: wrong 0.76 extra 0.30 missing 1.00 | by partners 0 / <3 / 3-6 / 6+: 89.07 / 90.32 / 97.66 / 99.89
+reads per partner group [np.int64(586), np.int64(134), np.int64(71), np.int64(14177)]
+read by read, hac + merge better than sup: 95.2% worse: 3.5%
+
+2. Assembly, Flye --nano-hq, one run per arm (scripts/merge_vs_sup_assembly.py; phac = public hac)
+hac                                contigs   4 total  5.68 Mb N50  5.40 Mb blocks   9 | covered 100.00% | per 100 kb: wrong letters     0.1, indels     0.4 | QV  52.9 |   127 s
+hac_merge                          contigs   5 total  5.68 Mb N50  5.40 Mb blocks   8 | covered 100.00% | per 100 kb: wrong letters     0.0, indels     2.0 | QV  46.7 |   102 s
+sup                                contigs   4 total  5.66 Mb N50  5.40 Mb blocks   8 | covered 100.00% | per 100 kb: wrong letters     0.1, indels     0.1 | QV  57.1 |   120 s
+sup_merge                          contigs   6 total  5.67 Mb N50  5.40 Mb blocks  10 | covered 100.00% | per 100 kb: wrong letters     0.1, indels     0.8 | QV  50.5 |   124 s
+phac                               contigs   4 total  5.68 Mb N50  5.40 Mb blocks   9 | covered 100.00% | per 100 kb: wrong letters     0.4, indels     2.6 | QV  45.0 |   101 s
+phac_merge                         contigs   4 total  5.66 Mb N50  5.40 Mb blocks   8 | covered 100.00% | per 100 kb: wrong letters     0.2, indels     6.1 | QV  41.8 |    81 s

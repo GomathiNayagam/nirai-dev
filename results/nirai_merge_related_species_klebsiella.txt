@@ -1,0 +1,46 @@
+nirai merge 0.7.0 on K. pneumoniae KPC2 (kp) + K. variicola AJ292 (kv), fast reads kept by triage of each run alone, 2026-12-24 (scripts/merge_related_species_klebsiella.py). 'cut' = relatedness cutoff, 0 = off, 0.7 = released (chosen earlier on another mix); 'alone' = the rare reads merged without the common species. First line = fastANI.
+pairs_ref/ajvar.fa	kpc2_truth/KPC2__202310/reference.fna	94.7984	1555	1815
+
+== common kp 25085 reads, rare kv 2500 reads
+0 {'reads': 27585, 'with_partner': 18930, 'mean_partners': 6.96718457825285, 'passed_through': 0, 'strands': 'both'}
+0.8 {'reads': 27585, 'with_partner': 18814, 'mean_partners': 6.874227538277657, 'passed_through': 0, 'strands': 'both'}
+0.7 {'reads': 27585, 'with_partner': 18693, 'mean_partners': 6.71952056311816, 'passed_through': 0, 'strands': 'both'}
+0.6 {'reads': 27585, 'with_partner': 18350, 'mean_partners': 6.258845319374009, 'passed_through': 0, 'strands': 'both'}
+rare alone {'reads': 2500, 'with_partner': 1506, 'mean_partners': 2.989301813276299, 'passed_through': 0, 'strands': 'both'}
+-- kp (common), 17114 reads placed in every arm
+   fast       90.85% | median read 91.93 | worse than fast by >0.5: 0.00% | closer to the other species: 342
+   cut 0      97.26% | median read 97.63 | worse than fast by >0.5: 0.09% | closer to the other species: 235
+   cut 0.8    97.22% | median read 97.62 | worse than fast by >0.5: 0.09% | closer to the other species: 307
+   cut 0.7    97.20% | median read 97.61 | worse than fast by >0.5: 0.08% | closer to the other species: 320
+   cut 0.6    96.82% | median read 97.48 | worse than fast by >0.5: 0.06% | closer to the other species: 331
+   hac        97.18% | median read 98.15 | worse than fast by >0.5: 0.23% | closer to the other species: 346
+-- kv (RARE), 1857 reads placed in every arm
+   fast       92.46% | median read 93.17 | worse than fast by >0.5: 0.00% | closer to the other species: 38
+   cut 0      95.07% | median read 95.28 | worse than fast by >0.5: 4.74% | closer to the other species: 577
+   cut 0.8    95.83% | median read 95.92 | worse than fast by >0.5: 1.99% | closer to the other species: 408
+   cut 0.7    96.36% | median read 96.45 | worse than fast by >0.5: 0.92% | closer to the other species: 210
+   cut 0.6    95.96% | median read 96.10 | worse than fast by >0.5: 0.48% | closer to the other species: 101
+   hac        98.24% | median read 98.79 | worse than fast by >0.5: 0.16% | closer to the other species: 36
+   alone 0.7  96.21% | median read 96.42 | worse than fast by >0.5: 0.00% | closer to the other species: 37
+
+== common kv 14694 reads, rare kp 2500 reads
+0 {'reads': 17194, 'with_partner': 11470, 'mean_partners': 6.935007779235117, 'passed_through': 0, 'strands': 'both'}
+0.8 {'reads': 17194, 'with_partner': 11369, 'mean_partners': 6.797335125970227, 'passed_through': 0, 'strands': 'both'}
+0.7 {'reads': 17194, 'with_partner': 11299, 'mean_partners': 6.58387543820806, 'passed_through': 0, 'strands': 'both'}
+0.6 {'reads': 17194, 'with_partner': 11067, 'mean_partners': 6.215383005312799, 'passed_through': 0, 'strands': 'both'}
+rare alone {'reads': 2500, 'with_partner': 1416, 'mean_partners': 2.3767728646065116, 'passed_through': 0, 'strands': 'both'}
+-- kv (common), 10855 reads placed in every arm
+   fast       92.48% | median read 93.18 | worse than fast by >0.5: 0.00% | closer to the other species: 212
+   cut 0      97.79% | median read 98.05 | worse than fast by >0.5: 0.09% | closer to the other species: 121
+   cut 0.8    97.79% | median read 98.05 | worse than fast by >0.5: 0.04% | closer to the other species: 174
+   cut 0.7    97.77% | median read 98.04 | worse than fast by >0.5: 0.04% | closer to the other species: 190
+   cut 0.6    97.65% | median read 97.96 | worse than fast by >0.5: 0.05% | closer to the other species: 203
+   hac        98.20% | median read 98.80 | worse than fast by >0.5: 0.22% | closer to the other species: 200
+-- kp (RARE), 1705 reads placed in every arm
+   fast       90.72% | median read 91.81 | worse than fast by >0.5: 0.00% | closer to the other species: 37
+   cut 0      93.87% | median read 94.17 | worse than fast by >0.5: 5.87% | closer to the other species: 716
+   cut 0.8    94.50% | median read 94.77 | worse than fast by >0.5: 1.70% | closer to the other species: 485
+   cut 0.7    94.83% | median read 95.18 | worse than fast by >0.5: 0.70% | closer to the other species: 224
+   cut 0.6    93.72% | median read 94.46 | worse than fast by >0.5: 0.41% | closer to the other species: 85
+   hac        97.10% | median read 98.09 | worse than fast by >0.5: 0.18% | closer to the other species: 40
+   alone 0.7  94.43% | median read 94.92 | worse than fast by >0.5: 0.00% | closer to the other species: 35
