@@ -39,3 +39,11 @@ hac calls (220 / 25 reads): S. dysgalactiae release 96.71 vs hac 97.42; S. pyoge
 The cutoff was chosen on this mix and is not yet checked on another one.
 
 5. Cost, KPC2 D=10, 25,085 reads, 4 physical cores, prototype code without the filter: same strand 297 s, 28.0 kJ; both strands 8 partners 470 s, 44.2 kJ; 16 partners 597 s, 56.3 kJ; peak 2.4 GB. The minimap2 search itself takes 17 s.
+
+6. Cost of the released merge (0.7.0, both strands, 8 partners, with the filter). KPC2 D=10, 25,085 reads, 2,374 M samples, 4 physical cores, CPU only, quiet machine, one run each, energy = CPU package (RAPL)
+                                   time        energy      peak RAM
+Dorado fast                       1,947 s     190.4 kJ     11.8 GB    measured
+merge                               386 s      35.9 kJ      2.4 GB    measured
+fast + merge                      2,333 s     226.4 kJ     11.8 GB
+hac                             ~30,200 s   ~3,030 kJ      ~40 GB     ESTIMATED from hac's measured rate on K. variicola (nirai energy test), not run on these reads
+Merge adds about 20% to the time and energy of fast. Fast + merge is about 13x below the hac estimate on a CPU. Triage is not counted; it adds about the same to both. A GPU was not tested, and these ratios must not be used for one.
